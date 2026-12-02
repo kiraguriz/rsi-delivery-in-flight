@@ -1,0 +1,22 @@
+{
+  "removed": [
+    {
+      "ref": "alexgshaw/custom-memory-heap-crash:20251031",
+      "id": "sha256:1895d7d6240d5fb2ec774d6bfdd1057d170f8d199c15c582e4585d3c63802557",
+      "task": "custom-memory-heap-crash",
+      "already_absent": false
+    },
+    {
+      "ref": "alexgshaw/mteb-retrieve:20251031",
+      "id": "sha256:99dd676a21fd3124b7b8164cd93e8f0c51f1fdab2f84a831c61049eff78d063d",
+      "task": "mteb-retrieve",
+      "already_absent": false
+    },
+    {
+      "ref": "alexgshaw/hf-model-inference:20251031",
+      "id": "sha256:f96dd7d3c85c7257b404fd63ba8d24ced2478cd90232c20e297c372f953fa607",
+      "task": "hf-model-inference",
+      "already_absent": false
+    }
+  ]
+}

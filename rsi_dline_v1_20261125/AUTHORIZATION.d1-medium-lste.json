@@ -1,0 +1,42 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "d1-medium-lste",
+ "user_approval_date": "2026-11-24",
+ "user_approval_text": "主句暂时先别改，论文先放着。接着推进实验。",
+ "user_approval_answers": "用户 11/24 看了论文草稿和待定的主句后说“主句暂时先别改，论文先放着。接着推进实验。” 11/25 用户要 Claude 比一比 Muse 和 Haiku 谁当检查员好、Muse 用哪个档位（“我发现Claude又给我发credit了，现在在当前的基础上又加了100，我觉得你后面可以拿一个用时短的题对比一下。就是说让muse做审查和Haiku做审查哪个效果好。以及muse做审查用哪个档位”）；Claude 问“Haiku 账本上限要不要随新额度提上去”，用户答“提”。之后用户没有再说话。检查员对照的结果、D 线的设计（只判带停止工具时在途送达是不是让组里多做对；四个点、28 块；这一轮 Haiku 账本硬上限设 $115）Claude 在 11/25 夜里的两次汇报里都告诉了用户，并写明“不同意请在开跑前告诉我，否则包审完、测试过了我就发起”；到写这份文件时用户还没有回应。",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究",
+  "renewed": {
+   "date": "2026-11-23",
+   "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究。至少接下来10天是这样的"
+  }
+ },
+ "reading": "用户 11/24 说的是接着推进实验。接着做哪个实验、怎么做是 Claude 按 11/10、11/23 的交托定的，用户没有逐项批准。D 线（设计 rsi_dline_design_v1_20261125/DESIGN.zh-CN.md）只回答一个问题：带停止工具时，在途送达（B，on_finish）对只给新开始的（A，new_only），一个组的 8 次尝试里是不是做对得更多；只判组内做对数，用时和 token 只报不判。整轮是四个题目点、总共 28 块、56 个组，每块 A、B 各一组；坏了的块照报、不补、不重跑。这一个单元是其中的 large-scale-text-editing × Luna medium，6 块（C 线 c4-medium-lste 里看到过差别：6 对，A 32／48、B 42／48；这次全用新数据）。执行者 Luna、写手 Luna high、检查员 Haiku high，做法照 C 线正式格的 A、B 两组，不改。四个单元的公开记录全部锁完之后才读分，只读一次。Haiku 账本上限：用户 11/25 对“要不要随新额度提上去”答“提”，数目是 Claude 按“加了 100”读成 $200 的，已告诉用户、用户没有再回话；这一轮只把账本硬上限设在 $115（开跑前账本 $91.89，加这一轮的 Haiku 上限 $18 和在途预留），用的是这个包里另放的一份配置，旧配置和旧包没有改。",
+ "limits_set_by": "Claude",
+ "cell_limits": {
+  "budget_usd": 10.0,
+  "max_requests": 20000,
+  "max_tokens": 300000000,
+  "work_seconds": 46800
+ },
+ "haiku_guard_usd": 7.0,
+ "limits_note": "保险上限只为防失控，不是预计花费。依据是 C 线 c4-medium-lste 那一格的实测（24 个组 16.2 小时、$6.13，其中检查员 $3.25；A、B 两种组合计约 6.4 小时的组用时）：12 个组预计约 8 小时、约 $3.1，其中检查员约 $1.6。时钟是块数 × 每块最坏情况（两个组，每组两波都做到时限）另加 30 分钟收尾，只保证最后一块不会因为剩余时间不够而开不了。检查员看守是估计的花费加四笔在途请求的预留（$4.32）再留余量。每一段开跑前检查：整轮已用的加上这个单元还剩的上限，不超过整轮上限。",
+ "round_caps": {
+  "hours": 36,
+  "budget_usd": 40.0,
+  "max_requests": 80000,
+  "max_tokens": 1200000000,
+  "haiku_usd": 18.0,
+  "of": "D 线整轮（四个单元的所有段）合计，只数 rsi-dline1- 开头的运行，Luna、Haiku 两本账都算。开跑前都是零"
+ },
+ "other_limits": {
+  "cleanup_minutes_per_leg": 30,
+  "luna_ceiling": "none",
+  "haiku_ceiling_usd_this_round": 115.0,
+  "haiku_profile_ceiling_usd": 200.0,
+  "haiku_ledger_before_this_round_usd": 91.89
+ }
+}

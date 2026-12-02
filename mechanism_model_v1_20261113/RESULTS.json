@@ -1,0 +1,1488 @@
+{
+ "pools": {
+  "medium": {
+   "p": 0.488,
+   "no_note_success_median": 507,
+   "no_note_failure_median": 834,
+   "n_success": 64,
+   "n_failure": 56,
+   "at_start": {
+    "n": 127,
+    "success": 119,
+    "median": 171
+   },
+   "mid_flight": {
+    "n": 73,
+    "success": 73,
+    "median_rest": 160
+   },
+   "writer_median": 14,
+   "note_sigma": 0.503
+  },
+  "low": {
+   "p": 0.349,
+   "no_note_success_median": 283,
+   "no_note_failure_median": 928,
+   "n_success": 23,
+   "n_failure": 33,
+   "at_start": {
+    "n": 40,
+    "success": 38,
+    "median": 161
+   },
+   "mid_flight": {
+    "n": 40,
+    "success": 38,
+    "median_rest": 126
+   },
+   "writer_median": 13,
+   "note_sigma": 0.45
+  },
+  "xhigh": {
+   "p": 1.0,
+   "no_note_success_median": 670,
+   "no_note_failure_median": 834,
+   "n_success": 12,
+   "n_failure": 56,
+   "at_start": {
+    "n": 20,
+    "success": 20,
+    "median": 390
+   },
+   "mid_flight": {
+    "n": 16,
+    "success": 16,
+    "median_rest": 418
+   },
+   "writer_median": 16,
+   "note_sigma": 0.169
+  }
+ },
+ "check": {
+  "medium": {
+   "model": {
+    "seconds": {
+     "round": 1877,
+     "refill_held": 1482,
+     "refill_new": 1683,
+     "on_finish": 1095
+    },
+    "successes": {
+     "round": 5.58,
+     "refill_held": 5.58,
+     "refill_new": 5.0,
+     "on_finish": 7.18
+    },
+    "ratio": 0.583,
+    "success_gain": 1.61,
+    "shares": {
+     "scheduling": 0.505,
+     "sharing": 0.495
+    },
+    "mid_flight": {
+     "longer": 0.536,
+     "successes": 2.185
+    }
+   },
+   "observed": {
+    "on_finish": {
+     "groups": 20,
+     "seconds": 995,
+     "successes": 7.45
+    },
+    "round": {
+     "groups": 20,
+     "seconds": 1971,
+     "successes": 5.35
+    },
+    "pooled_ratio": 0.505,
+    "pairs": 20
+   }
+  },
+  "low": {
+   "model": {
+    "seconds": {
+     "round": 1840,
+     "refill_held": 1449,
+     "refill_new": 1566,
+     "on_finish": 989
+    },
+    "successes": {
+     "round": 4.78,
+     "refill_held": 4.78,
+     "refill_new": 4.25,
+     "on_finish": 6.9
+    },
+    "ratio": 0.537,
+    "success_gain": 2.11,
+    "shares": {
+     "scheduling": 0.459,
+     "sharing": 0.541
+    },
+    "mid_flight": {
+     "longer": 0.584,
+     "successes": 2.644
+    }
+   },
+   "observed": {
+    "on_finish": {
+     "groups": 6,
+     "seconds": 805,
+     "successes": 7.33
+    },
+    "live": {
+     "groups": 5,
+     "seconds": 777,
+     "successes": 7.4
+    },
+    "round": {
+     "groups": 6,
+     "seconds": 2465,
+     "successes": 3
+    },
+    "pooled_ratio": 0.326,
+    "pairs": 6
+   }
+  },
+  "xhigh": {
+   "model": {
+    "seconds": {
+     "round": 2576,
+     "refill_held": 1958,
+     "refill_new": 2168,
+     "on_finish": 1761
+    },
+    "successes": {
+     "round": 8.0,
+     "refill_held": 8.0,
+     "refill_new": 8.0,
+     "on_finish": 8.0
+    },
+    "ratio": 0.683,
+    "success_gain": 0.0,
+    "shares": {
+     "scheduling": 0.758,
+     "sharing": 0.242
+    },
+    "mid_flight": {
+     "longer": 0.231,
+     "successes": 0.0
+    }
+   },
+   "observed": {
+    "on_finish": {
+     "groups": 2,
+     "seconds": 1381,
+     "successes": 8
+    },
+    "live": {
+     "groups": 2,
+     "seconds": 1923,
+     "successes": 8
+    },
+    "round": {
+     "groups": 2,
+     "seconds": 2531,
+     "successes": 8
+    },
+    "pooled_ratio": 0.546,
+    "pairs": 2
+   }
+  }
+ },
+ "sweep": {
+  "medium": [
+   {
+    "p": 0.0,
+    "seconds": {
+     "round": 3075,
+     "refill_held": 2461,
+     "refill_new": 2452,
+     "on_finish": 2469
+    },
+    "successes": {
+     "round": 0.0,
+     "refill_held": 0.0,
+     "refill_new": 0.0,
+     "on_finish": 0.0
+    },
+    "ratio": 0.803,
+    "success_gain": 0.0,
+    "shares": {
+     "scheduling": 1.013,
+     "sharing": -0.013
+    },
+    "mid_flight": {
+     "longer": -0.007,
+     "successes": 0.0
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.21933333333333332,
+      "successes": 0.0,
+      "both": 0.0
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.37666666666666665,
+      "successes": 0.0,
+      "both": 0.0
+     }
+    }
+   },
+   {
+    "p": 0.1,
+    "seconds": {
+     "round": 2682,
+     "refill_held": 2133,
+     "refill_new": 2227,
+     "on_finish": 1875
+    },
+    "successes": {
+     "round": 1.95,
+     "refill_held": 1.95,
+     "refill_new": 1.48,
+     "on_finish": 3.19
+    },
+    "ratio": 0.699,
+    "success_gain": 1.25,
+    "shares": {
+     "scheduling": 0.68,
+     "sharing": 0.32
+    },
+    "mid_flight": {
+     "longer": 0.188,
+     "successes": 1.712
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.19933333333333333,
+      "successes": 0.037333333333333336,
+      "both": 0.036
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.35,
+      "successes": 0.116,
+      "both": 0.114
+     }
+    }
+   },
+   {
+    "p": 0.2,
+    "seconds": {
+     "round": 2329,
+     "refill_held": 1848,
+     "refill_new": 2035,
+     "on_finish": 1496
+    },
+    "successes": {
+     "round": 3.35,
+     "refill_held": 3.35,
+     "refill_new": 2.67,
+     "on_finish": 5.1
+    },
+    "ratio": 0.642,
+    "success_gain": 1.75,
+    "shares": {
+     "scheduling": 0.577,
+     "sharing": 0.423
+    },
+    "mid_flight": {
+     "longer": 0.361,
+     "successes": 2.431
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.2773333333333333,
+      "successes": 0.15266666666666667,
+      "both": 0.146
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.47,
+      "successes": 0.266,
+      "both": 0.26066666666666666
+     }
+    }
+   },
+   {
+    "p": 0.3,
+    "seconds": {
+     "round": 2158,
+     "refill_held": 1706,
+     "refill_new": 1893,
+     "on_finish": 1296
+    },
+    "successes": {
+     "round": 4.3,
+     "refill_held": 4.3,
+     "refill_new": 3.6,
+     "on_finish": 6.19
+    },
+    "ratio": 0.601,
+    "success_gain": 1.9,
+    "shares": {
+     "scheduling": 0.524,
+     "sharing": 0.476
+    },
+    "mid_flight": {
+     "longer": 0.461,
+     "successes": 2.588
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.38133333333333336,
+      "successes": 0.25533333333333336,
+      "both": 0.23866666666666667
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.6113333333333333,
+      "successes": 0.42866666666666664,
+      "both": 0.4053333333333333
+     }
+    }
+   },
+   {
+    "p": 0.4,
+    "seconds": {
+     "round": 1997,
+     "refill_held": 1583,
+     "refill_new": 1774,
+     "on_finish": 1161
+    },
+    "successes": {
+     "round": 5.1,
+     "refill_held": 5.1,
+     "refill_new": 4.38,
+     "on_finish": 6.89
+    },
+    "ratio": 0.581,
+    "success_gain": 1.79,
+    "shares": {
+     "scheduling": 0.495,
+     "sharing": 0.505
+    },
+    "mid_flight": {
+     "longer": 0.528,
+     "successes": 2.508
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.498,
+      "successes": 0.3466666666666667,
+      "both": 0.32
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.7626666666666667,
+      "successes": 0.586,
+      "both": 0.558
+     }
+    }
+   },
+   {
+    "p": 0.5,
+    "seconds": {
+     "round": 1890,
+     "refill_held": 1489,
+     "refill_new": 1689,
+     "on_finish": 1081
+    },
+    "successes": {
+     "round": 5.64,
+     "refill_held": 5.64,
+     "refill_new": 5.06,
+     "on_finish": 7.23
+    },
+    "ratio": 0.572,
+    "success_gain": 1.58,
+    "shares": {
+     "scheduling": 0.496,
+     "sharing": 0.504
+    },
+    "mid_flight": {
+     "longer": 0.563,
+     "successes": 2.167
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.536,
+      "successes": 0.368,
+      "both": 0.3406666666666667
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.8126666666666666,
+      "successes": 0.6413333333333333,
+      "both": 0.6053333333333333
+     }
+    }
+   },
+   {
+    "p": 0.6,
+    "seconds": {
+     "round": 1795,
+     "refill_held": 1414,
+     "refill_new": 1594,
+     "on_finish": 1035
+    },
+    "successes": {
+     "round": 6.1,
+     "refill_held": 6.1,
+     "refill_new": 5.72,
+     "on_finish": 7.41
+    },
+    "ratio": 0.577,
+    "success_gain": 1.31,
+    "shares": {
+     "scheduling": 0.501,
+     "sharing": 0.499
+    },
+    "mid_flight": {
+     "longer": 0.54,
+     "successes": 1.689
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.5446666666666666,
+      "successes": 0.3006666666666667,
+      "both": 0.2826666666666667
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.824,
+      "successes": 0.594,
+      "both": 0.5646666666666667
+     }
+    }
+   },
+   {
+    "p": 0.7,
+    "seconds": {
+     "round": 1743,
+     "refill_held": 1368,
+     "refill_new": 1544,
+     "on_finish": 1002
+    },
+    "successes": {
+     "round": 6.56,
+     "refill_held": 6.56,
+     "refill_new": 6.24,
+     "on_finish": 7.59
+    },
+    "ratio": 0.575,
+    "success_gain": 1.03,
+    "shares": {
+     "scheduling": 0.506,
+     "sharing": 0.494
+    },
+    "mid_flight": {
+     "longer": 0.541,
+     "successes": 1.346
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.5153333333333333,
+      "successes": 0.18133333333333335,
+      "both": 0.172
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.796,
+      "successes": 0.4646666666666667,
+      "both": 0.43933333333333335
+     }
+    }
+   },
+   {
+    "p": 0.8,
+    "seconds": {
+     "round": 1676,
+     "refill_held": 1310,
+     "refill_new": 1469,
+     "on_finish": 967
+    },
+    "successes": {
+     "round": 6.98,
+     "refill_held": 6.98,
+     "refill_new": 6.78,
+     "on_finish": 7.69
+    },
+    "ratio": 0.577,
+    "success_gain": 0.7,
+    "shares": {
+     "scheduling": 0.516,
+     "sharing": 0.484
+    },
+    "mid_flight": {
+     "longer": 0.518,
+     "successes": 0.903
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.5153333333333333,
+      "successes": 0.084,
+      "both": 0.08066666666666666
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.802,
+      "successes": 0.296,
+      "both": 0.286
+     }
+    }
+   },
+   {
+    "p": 0.9,
+    "seconds": {
+     "round": 1636,
+     "refill_held": 1273,
+     "refill_new": 1407,
+     "on_finish": 944
+    },
+    "successes": {
+     "round": 7.35,
+     "refill_held": 7.35,
+     "refill_new": 7.32,
+     "on_finish": 7.76
+    },
+    "ratio": 0.577,
+    "success_gain": 0.41,
+    "shares": {
+     "scheduling": 0.524,
+     "sharing": 0.476
+    },
+    "mid_flight": {
+     "longer": 0.491,
+     "successes": 0.439
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.5133333333333333,
+      "successes": 0.024,
+      "both": 0.024
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.7953333333333333,
+      "successes": 0.09733333333333333,
+      "both": 0.094
+     }
+    }
+   },
+   {
+    "p": 1.0,
+    "seconds": {
+     "round": 1591,
+     "refill_held": 1234,
+     "refill_new": 1329,
+     "on_finish": 929
+    },
+    "successes": {
+     "round": 7.72,
+     "refill_held": 7.72,
+     "refill_new": 7.8,
+     "on_finish": 7.82
+    },
+    "ratio": 0.584,
+    "success_gain": 0.09,
+    "shares": {
+     "scheduling": 0.538,
+     "sharing": 0.462
+    },
+    "mid_flight": {
+     "longer": 0.431,
+     "successes": 0.02
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.49866666666666665,
+      "successes": 0.0,
+      "both": 0.0
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.7833333333333333,
+      "successes": 0.006666666666666667,
+      "both": 0.005333333333333333
+     }
+    }
+   }
+  ],
+  "low": [
+   {
+    "p": 0.0,
+    "seconds": {
+     "round": 2891,
+     "refill_held": 2418,
+     "refill_new": 2421,
+     "on_finish": 2436
+    },
+    "successes": {
+     "round": 0.0,
+     "refill_held": 0.0,
+     "refill_new": 0.0,
+     "on_finish": 0.0
+    },
+    "ratio": 0.843,
+    "success_gain": 0.0,
+    "shares": {
+     "scheduling": 1.038,
+     "sharing": -0.038
+    },
+    "mid_flight": {
+     "longer": -0.006,
+     "successes": 0.0
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.19066666666666668,
+      "successes": 0.0,
+      "both": 0.0
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.33466666666666667,
+      "successes": 0.0,
+      "both": 0.0
+     }
+    }
+   },
+   {
+    "p": 0.1,
+    "seconds": {
+     "round": 2495,
+     "refill_held": 2034,
+     "refill_new": 2078,
+     "on_finish": 1709
+    },
+    "successes": {
+     "round": 1.93,
+     "refill_held": 1.93,
+     "refill_new": 1.69,
+     "on_finish": 3.52
+    },
+    "ratio": 0.685,
+    "success_gain": 1.59,
+    "shares": {
+     "scheduling": 0.587,
+     "sharing": 0.413
+    },
+    "mid_flight": {
+     "longer": 0.216,
+     "successes": 1.827
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.202,
+      "successes": 0.05733333333333333,
+      "both": 0.056666666666666664
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.356,
+      "successes": 0.168,
+      "both": 0.16733333333333333
+     }
+    }
+   },
+   {
+    "p": 0.2,
+    "seconds": {
+     "round": 2165,
+     "refill_held": 1736,
+     "refill_new": 1839,
+     "on_finish": 1285
+    },
+    "successes": {
+     "round": 3.4,
+     "refill_held": 3.4,
+     "refill_new": 2.91,
+     "on_finish": 5.52
+    },
+    "ratio": 0.594,
+    "success_gain": 2.12,
+    "shares": {
+     "scheduling": 0.487,
+     "sharing": 0.513
+    },
+    "mid_flight": {
+     "longer": 0.431,
+     "successes": 2.603
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.338,
+      "successes": 0.22933333333333333,
+      "both": 0.22866666666666666
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.5966666666666667,
+      "successes": 0.366,
+      "both": 0.35933333333333334
+     }
+    }
+   },
+   {
+    "p": 0.3,
+    "seconds": {
+     "round": 1950,
+     "refill_held": 1547,
+     "refill_new": 1637,
+     "on_finish": 1065
+    },
+    "successes": {
+     "round": 4.37,
+     "refill_held": 4.37,
+     "refill_new": 3.93,
+     "on_finish": 6.53
+    },
+    "ratio": 0.546,
+    "success_gain": 2.16,
+    "shares": {
+     "scheduling": 0.456,
+     "sharing": 0.544
+    },
+    "mid_flight": {
+     "longer": 0.537,
+     "successes": 2.596
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.486,
+      "successes": 0.37466666666666665,
+      "both": 0.37133333333333335
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.744,
+      "successes": 0.5266666666666666,
+      "both": 0.5226666666666666
+     }
+    }
+   },
+   {
+    "p": 0.4,
+    "seconds": {
+     "round": 1766,
+     "refill_held": 1393,
+     "refill_new": 1506,
+     "on_finish": 935
+    },
+    "successes": {
+     "round": 5.12,
+     "refill_held": 5.12,
+     "refill_new": 4.62,
+     "on_finish": 7.07
+    },
+    "ratio": 0.529,
+    "success_gain": 1.95,
+    "shares": {
+     "scheduling": 0.45,
+     "sharing": 0.55
+    },
+    "mid_flight": {
+     "longer": 0.61,
+     "successes": 2.446
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.6213333333333333,
+      "successes": 0.4846666666666667,
+      "both": 0.474
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.846,
+      "successes": 0.7033333333333334,
+      "both": 0.6933333333333334
+     }
+    }
+   },
+   {
+    "p": 0.5,
+    "seconds": {
+     "round": 1623,
+     "refill_held": 1270,
+     "refill_new": 1402,
+     "on_finish": 869
+    },
+    "successes": {
+     "round": 5.71,
+     "refill_held": 5.71,
+     "refill_new": 5.25,
+     "on_finish": 7.37
+    },
+    "ratio": 0.535,
+    "success_gain": 1.67,
+    "shares": {
+     "scheduling": 0.468,
+     "sharing": 0.532
+    },
+    "mid_flight": {
+     "longer": 0.614,
+     "successes": 2.125
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.6066666666666667,
+      "successes": 0.46,
+      "both": 0.448
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.8686666666666667,
+      "successes": 0.754,
+      "both": 0.736
+     }
+    }
+   },
+   {
+    "p": 0.6,
+    "seconds": {
+     "round": 1516,
+     "refill_held": 1181,
+     "refill_new": 1290,
+     "on_finish": 823
+    },
+    "successes": {
+     "round": 6.15,
+     "refill_held": 6.15,
+     "refill_new": 5.84,
+     "on_finish": 7.54
+    },
+    "ratio": 0.543,
+    "success_gain": 1.39,
+    "shares": {
+     "scheduling": 0.483,
+     "sharing": 0.517
+    },
+    "mid_flight": {
+     "longer": 0.568,
+     "successes": 1.699
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.5533333333333333,
+      "successes": 0.35333333333333333,
+      "both": 0.3426666666666667
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.8606666666666667,
+      "successes": 0.6993333333333334,
+      "both": 0.6866666666666666
+     }
+    }
+   },
+   {
+    "p": 0.7,
+    "seconds": {
+     "round": 1400,
+     "refill_held": 1087,
+     "refill_new": 1196,
+     "on_finish": 810
+    },
+    "successes": {
+     "round": 6.6,
+     "refill_held": 6.6,
+     "refill_new": 6.32,
+     "on_finish": 7.58
+    },
+    "ratio": 0.579,
+    "success_gain": 0.98,
+    "shares": {
+     "scheduling": 0.531,
+     "sharing": 0.469
+    },
+    "mid_flight": {
+     "longer": 0.477,
+     "successes": 1.264
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.43133333333333335,
+      "successes": 0.2,
+      "both": 0.196
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.742,
+      "successes": 0.4726666666666667,
+      "both": 0.454
+     }
+    }
+   },
+   {
+    "p": 0.8,
+    "seconds": {
+     "round": 1274,
+     "refill_held": 989,
+     "refill_new": 1079,
+     "on_finish": 800
+    },
+    "successes": {
+     "round": 6.99,
+     "refill_held": 6.99,
+     "refill_new": 6.86,
+     "on_finish": 7.63
+    },
+    "ratio": 0.628,
+    "success_gain": 0.64,
+    "shares": {
+     "scheduling": 0.601,
+     "sharing": 0.399
+    },
+    "mid_flight": {
+     "longer": 0.349,
+     "successes": 0.767
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.2986666666666667,
+      "successes": 0.06866666666666667,
+      "both": 0.066
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.572,
+      "successes": 0.25266666666666665,
+      "both": 0.24
+     }
+    }
+   },
+   {
+    "p": 0.9,
+    "seconds": {
+     "round": 1127,
+     "refill_held": 878,
+     "refill_new": 942,
+     "on_finish": 784
+    },
+    "successes": {
+     "round": 7.41,
+     "refill_held": 7.41,
+     "refill_new": 7.34,
+     "on_finish": 7.65
+    },
+    "ratio": 0.695,
+    "success_gain": 0.24,
+    "shares": {
+     "scheduling": 0.725,
+     "sharing": 0.275
+    },
+    "mid_flight": {
+     "longer": 0.202,
+     "successes": 0.304
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.20733333333333334,
+      "successes": 0.008,
+      "both": 0.008
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.3873333333333333,
+      "successes": 0.034,
+      "both": 0.032
+     }
+    }
+   },
+   {
+    "p": 1.0,
+    "seconds": {
+     "round": 955,
+     "refill_held": 752,
+     "refill_new": 789,
+     "on_finish": 777
+    },
+    "successes": {
+     "round": 7.8,
+     "refill_held": 7.8,
+     "refill_new": 7.85,
+     "on_finish": 7.65
+    },
+    "ratio": 0.813,
+    "success_gain": -0.15,
+    "shares": {
+     "scheduling": 1.135,
+     "sharing": -0.135
+    },
+    "mid_flight": {
+     "longer": 0.015,
+     "successes": -0.203
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.12266666666666666,
+      "successes": 0.0,
+      "both": 0.0
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.19466666666666665,
+      "successes": 0.0,
+      "both": 0.0
+     }
+    }
+   }
+  ],
+  "xhigh": [
+   {
+    "p": 0.0,
+    "seconds": {
+     "round": 3081,
+     "refill_held": 2465,
+     "refill_new": 2452,
+     "on_finish": 2469
+    },
+    "successes": {
+     "round": 0.0,
+     "refill_held": 0.0,
+     "refill_new": 0.0,
+     "on_finish": 0.0
+    },
+    "ratio": 0.801,
+    "success_gain": 0.0,
+    "shares": {
+     "scheduling": 1.007,
+     "sharing": -0.007
+    },
+    "mid_flight": {
+     "longer": -0.007,
+     "successes": 0.0
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.19533333333333333,
+      "successes": 0.0,
+      "both": 0.0
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.384,
+      "successes": 0.0,
+      "both": 0.0
+     }
+    }
+   },
+   {
+    "p": 0.1,
+    "seconds": {
+     "round": 2890,
+     "refill_held": 2268,
+     "refill_new": 2390,
+     "on_finish": 2273
+    },
+    "successes": {
+     "round": 2.11,
+     "refill_held": 2.11,
+     "refill_new": 1.28,
+     "on_finish": 2.73
+    },
+    "ratio": 0.786,
+    "success_gain": 0.62,
+    "shares": {
+     "scheduling": 1.009,
+     "sharing": -0.009
+    },
+    "mid_flight": {
+     "longer": 0.051,
+     "successes": 1.445
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.17866666666666667,
+      "successes": 0.018666666666666668,
+      "both": 0.016666666666666666
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.31133333333333335,
+      "successes": 0.052,
+      "both": 0.046
+     }
+    }
+   },
+   {
+    "p": 0.2,
+    "seconds": {
+     "round": 2738,
+     "refill_held": 2123,
+     "refill_new": 2345,
+     "on_finish": 2096
+    },
+    "successes": {
+     "round": 3.51,
+     "refill_held": 3.51,
+     "refill_new": 2.43,
+     "on_finish": 4.62
+    },
+    "ratio": 0.765,
+    "success_gain": 1.11,
+    "shares": {
+     "scheduling": 0.958,
+     "sharing": 0.042
+    },
+    "mid_flight": {
+     "longer": 0.119,
+     "successes": 2.189
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.20333333333333334,
+      "successes": 0.07066666666666667,
+      "both": 0.056
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.374,
+      "successes": 0.13333333333333333,
+      "both": 0.10933333333333334
+     }
+    }
+   },
+   {
+    "p": 0.3,
+    "seconds": {
+     "round": 2667,
+     "refill_held": 2049,
+     "refill_new": 2280,
+     "on_finish": 2015
+    },
+    "successes": {
+     "round": 4.51,
+     "refill_held": 4.51,
+     "refill_new": 3.43,
+     "on_finish": 5.55
+    },
+    "ratio": 0.756,
+    "success_gain": 1.03,
+    "shares": {
+     "scheduling": 0.949,
+     "sharing": 0.051
+    },
+    "mid_flight": {
+     "longer": 0.132,
+     "successes": 2.119
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.22533333333333333,
+      "successes": 0.08933333333333333,
+      "both": 0.07066666666666667
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.38066666666666665,
+      "successes": 0.13733333333333334,
+      "both": 0.10866666666666666
+     }
+    }
+   },
+   {
+    "p": 0.4,
+    "seconds": {
+     "round": 2602,
+     "refill_held": 1985,
+     "refill_new": 2252,
+     "on_finish": 1907
+    },
+    "successes": {
+     "round": 5.26,
+     "refill_held": 5.26,
+     "refill_new": 4.32,
+     "on_finish": 6.42
+    },
+    "ratio": 0.733,
+    "success_gain": 1.16,
+    "shares": {
+     "scheduling": 0.887,
+     "sharing": 0.113
+    },
+    "mid_flight": {
+     "longer": 0.181,
+     "successes": 2.098
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.2793333333333333,
+      "successes": 0.13866666666666666,
+      "both": 0.10866666666666666
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.5113333333333333,
+      "successes": 0.28,
+      "both": 0.23133333333333334
+     }
+    }
+   },
+   {
+    "p": 0.5,
+    "seconds": {
+     "round": 2549,
+     "refill_held": 1940,
+     "refill_new": 2214,
+     "on_finish": 1876
+    },
+    "successes": {
+     "round": 5.88,
+     "refill_held": 5.88,
+     "refill_new": 5.03,
+     "on_finish": 6.91
+    },
+    "ratio": 0.736,
+    "success_gain": 1.03,
+    "shares": {
+     "scheduling": 0.905,
+     "sharing": 0.095
+    },
+    "mid_flight": {
+     "longer": 0.18,
+     "successes": 1.881
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.29,
+      "successes": 0.132,
+      "both": 0.10333333333333333
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.4886666666666667,
+      "successes": 0.28733333333333333,
+      "both": 0.226
+     }
+    }
+   },
+   {
+    "p": 0.6,
+    "seconds": {
+     "round": 2540,
+     "refill_held": 1923,
+     "refill_new": 2209,
+     "on_finish": 1821
+    },
+    "successes": {
+     "round": 6.33,
+     "refill_held": 6.33,
+     "refill_new": 5.77,
+     "on_finish": 7.25
+    },
+    "ratio": 0.717,
+    "success_gain": 0.92,
+    "shares": {
+     "scheduling": 0.859,
+     "sharing": 0.141
+    },
+    "mid_flight": {
+     "longer": 0.213,
+     "successes": 1.481
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.30866666666666664,
+      "successes": 0.13866666666666666,
+      "both": 0.10466666666666667
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.5626666666666666,
+      "successes": 0.3273333333333333,
+      "both": 0.2633333333333333
+     }
+    }
+   },
+   {
+    "p": 0.7,
+    "seconds": {
+     "round": 2526,
+     "refill_held": 1907,
+     "refill_new": 2183,
+     "on_finish": 1801
+    },
+    "successes": {
+     "round": 6.81,
+     "refill_held": 6.81,
+     "refill_new": 6.35,
+     "on_finish": 7.51
+    },
+    "ratio": 0.713,
+    "success_gain": 0.7,
+    "shares": {
+     "scheduling": 0.853,
+     "sharing": 0.147
+    },
+    "mid_flight": {
+     "longer": 0.212,
+     "successes": 1.155
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.322,
+      "successes": 0.09066666666666667,
+      "both": 0.06466666666666666
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.5633333333333334,
+      "successes": 0.23466666666666666,
+      "both": 0.19133333333333333
+     }
+    }
+   },
+   {
+    "p": 0.8,
+    "seconds": {
+     "round": 2546,
+     "refill_held": 1930,
+     "refill_new": 2158,
+     "on_finish": 1786
+    },
+    "successes": {
+     "round": 7.22,
+     "refill_held": 7.22,
+     "refill_new": 6.94,
+     "on_finish": 7.72
+    },
+    "ratio": 0.701,
+    "success_gain": 0.5,
+    "shares": {
+     "scheduling": 0.811,
+     "sharing": 0.189
+    },
+    "mid_flight": {
+     "longer": 0.208,
+     "successes": 0.78
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.37666666666666665,
+      "successes": 0.034,
+      "both": 0.03
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.5993333333333334,
+      "successes": 0.14133333333333334,
+      "both": 0.12266666666666666
+     }
+    }
+   },
+   {
+    "p": 0.9,
+    "seconds": {
+     "round": 2578,
+     "refill_held": 1953,
+     "refill_new": 2147,
+     "on_finish": 1763
+    },
+    "successes": {
+     "round": 7.6,
+     "refill_held": 7.6,
+     "refill_new": 7.48,
+     "on_finish": 7.86
+    },
+    "ratio": 0.684,
+    "success_gain": 0.26,
+    "shares": {
+     "scheduling": 0.766,
+     "sharing": 0.234
+    },
+    "mid_flight": {
+     "longer": 0.218,
+     "successes": 0.381
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.394,
+      "successes": 0.006,
+      "both": 0.006
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.6426666666666667,
+      "successes": 0.034,
+      "both": 0.03133333333333333
+     }
+    }
+   },
+   {
+    "p": 1.0,
+    "seconds": {
+     "round": 2577,
+     "refill_held": 1956,
+     "refill_new": 2137,
+     "on_finish": 1774
+    },
+    "successes": {
+     "round": 8.0,
+     "refill_held": 8.0,
+     "refill_new": 8.0,
+     "on_finish": 8.0
+    },
+    "ratio": 0.688,
+    "success_gain": 0.0,
+    "shares": {
+     "scheduling": 0.773,
+     "sharing": 0.227
+    },
+    "mid_flight": {
+     "longer": 0.205,
+     "successes": 0.0
+    },
+    "power": {
+     "6": {
+      "pairs": 6,
+      "time": 0.352,
+      "successes": 0.0,
+      "both": 0.0
+     },
+     "8": {
+      "pairs": 8,
+      "time": 0.586,
+      "successes": 0.0,
+      "both": 0.0
+     }
+    }
+   }
+  ]
+ }
+}

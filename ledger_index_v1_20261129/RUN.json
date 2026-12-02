@@ -1,0 +1,73 @@
+{
+ "utc_start": "2026-11-29T14:19:09.489480+00:00",
+ "held_global_lock": true,
+ "before_seconds": {
+  "luna": [
+   10.033,
+   0.06,
+   0.061,
+   0.06
+  ],
+  "haiku": [
+   0.563,
+   0.021,
+   0.021,
+   0.021
+  ]
+ },
+ "release": {
+  "run": "rsi-gline1-gs-low-mteb-1-1",
+  "released": [
+   {
+    "id": "8583f6f0ebcd4720b683cbf98abb5626",
+    "run_id": "rsi-gline1-gs-low-mteb-1-1",
+    "was": "pending",
+    "reserved_tokens": 1178000,
+    "reserved_usd": 0.306
+   }
+  ]
+ },
+ "indexes": {
+  "luna": {
+   "created": [
+    "calls_run_state",
+    "calls_state",
+    "calls_charge"
+   ],
+   "totals": [
+    140709,
+    127.42988468,
+    2801197522
+   ],
+   "seconds": 0.4
+  },
+  "haiku": {
+   "created": [
+    "calls_run_state",
+    "calls_state",
+    "calls_charge"
+   ],
+   "totals": [
+    108836,
+    110.80615679,
+    1352252879
+   ],
+   "seconds": 0.2
+  }
+ },
+ "after_seconds": {
+  "luna": [
+   0.003,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "haiku": [
+   0.002,
+   0.0,
+   0.0,
+   0.0
+  ]
+ },
+ "utc_end": "2026-11-29T14:19:21.007166+00:00"
+}

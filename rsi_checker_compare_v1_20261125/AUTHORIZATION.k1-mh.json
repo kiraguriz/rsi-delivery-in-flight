@@ -1,0 +1,45 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "k1-mh",
+ "user_approval_date": "2026-11-25",
+ "user_approval_text": "我发现Claude又给我发credit了，现在在当前的基础上又加了100，我觉得你后面可以拿一个用时短的题对比一下。就是说让muse做审查和Haiku做审查哪个效果好。以及muse做审查用哪个档位",
+ "user_approval_answers": "Claude 之前告诉用户：Muse 两个试跑组接法能用，但放行的 8 次里只有 3 次做对，Haiku 的同类组是 44 次里 40 次；Haiku 用完后怎么办要用户拿主意。11/25 正式格 c4-medium-lste 跑着的时候用户问“我们现在用的检察员是谁”，Claude 答是 Haiku high、Muse 只试跑过两个组。之后用户发来上面这句话。Muse 的花费上限是用户 2026-11-18 定的（“muse 上限定 140”）；Muse 的请求遇到服务器报错可以重发是用户 2026-11-24 定的（“Muse 也照 Haiku 的做法，遇到服务器报错（500/502/503/529）可以重发。”）。",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究",
+  "renewed": {
+   "date": "2026-11-23",
+   "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究。至少接下来10天是这样的"
+  }
+ },
+ "reading": "用户 11/25 要的是拿一道用时短的题比一比 Muse 和 Haiku 谁当检查员更好、Muse 用哪个档位。用哪道题、比哪几个档位、跑多少、预算多少，是 Claude 按 11/10 的交托定的，写在 checker_compare_design_v1_20261125/DESIGN.zh-CN.md 和它的补充 1 里，用户没有逐项批准。整轮是 largest-eigenval × low 上总共 4 块、每块四种检查员（Haiku high、Muse low、Muse high、Muse max）各一个组，共 16 个组；坏了的照报、不补、不重跑。这一个单元是第 1 块里检查员为 Muse Ember（档位 high）的那一个组：8 次尝试，最多 4 个同时做，不带停止工具，笔记只给之后才开始的；执行者 Luna low、写手 Luna high 不变。用户说 Claude 的额度加了 $100，但没有说 Haiku 账本上限改不改，这一轮仍按 $100 以内（包里的硬上限 $99）。",
+ "limits_set_by": "Claude",
+ "cell_limits": {
+  "budget_usd": 10.0,
+  "max_requests": 4000,
+  "max_tokens": 60000000,
+  "work_seconds": 7200
+ },
+ "checker_guard_usd": 2.0,
+ "limits_note": "保险上限只为防失控，不是预计花费。一个组预计 20–30 分钟、约 $0.3–0.5，其中检查员 Haiku 约 $0.1–0.4、Muse 约 $0.05–0.3。检查员看守按在途预留定：Haiku 一笔生成请求预留 $1.08，四个尝试同时在途 $4.32，所以 Haiku 单元 $5.5；Muse 一笔预留 $0.348，四笔 $1.39，所以 Muse 单元 $2。",
+ "round_caps": {
+  "hours": 16,
+  "budget_usd": 20.0,
+  "max_requests": 40000,
+  "max_tokens": 500000000,
+  "haiku_usd": 8.0,
+  "muse_usd": 6.0,
+  "of": "检查员对照这一轮合计，只数 rsi-ckcmp1- 开头的运行，Luna、Haiku、Muse 三本账都算"
+ },
+ "other_limits": {
+  "cleanup_minutes_per_leg": 30,
+  "luna_ceiling": "none",
+  "haiku_ceiling_usd_this_round": 99.0,
+  "haiku_ceiling_usd_overall": 100.0,
+  "haiku_ledger_before_this_round_usd": 91.37,
+  "muse_ceiling_usd_overall": 140.0,
+  "muse_ledger_before_this_round_usd": 0.12
+ }
+}

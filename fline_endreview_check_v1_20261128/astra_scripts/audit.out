@@ -1,0 +1,36 @@
+group comparison []
+s single [('64/729', 0.20125), ('8/1594323', 0.5555555555555556)] joint 1888/1162261467 5449/14400
+s2 single [('3473/26244', 0.215), ('8/1594323', 0.5555555555555556)] joint 2207818/94143178827 1387/3600
+time eig 0.5126469435207707 7
+time sched 0.24172624445532748 0
+joint time 0.35202303957096087 0
+CI s [(0.0258, 0.3728), (0.36, 0.75), (0.2459, 0.5077)]
+CI s2 [(-0.0227, 0.4564), (0.36, 0.75), (0.2319, 0.5417)]
+CI t [(0.3653, 0.7092), (0.1703, 0.3283), (0.275, 0.4383)]
+eig all (160, 132, 127) Counter({('done', 1): 108, ('safety_ceiling', 1): 23, ('done', 0): 18, ('safety_ceiling', 0): 10, ('other', 1): 1}) wait Counter({(1, 4): 18, (0, 0): 1, (0, 2): 1})
+replies [(5, 2), (10, 2)]
+eig d n first second (25, 23, 21) flip Counter({(1, 0): 3, (0, 1): 1}) raw 213.2643169116974 143.1080949306488 ages 38.80146813392639 828.0005481243134 request delay 0.03978610038757324 6.883899450302124 81.42995810508728 19
+end dist [('done', (21, 20, 18), 146.72, 123.25, 18.0), ('safety_ceiling', (3, 2, 2), 539.85, 64.78, 427.0), ('other', (1, 1, 1), 630.88, 25.24, 630.9)] met,chain 24 5 no note (5, 5, 4)
+by horizons elapsed, done/correct, RMST [(60, 4, 55.4, 0), (90, 4, 80.6, 0), (120, 7, 103.3, 0), (180, 14, 133.5, 0), (300, 19, 169.8, 0)]
+time at limit [(901.4, 904.3)] native-correct mean 198.8594534708106 src false (5, 4, 4)
+eig w n first second (32, 23, 20) flip Counter({(1, 0): 6, (0, 1): 3}) raw 416.00621949881315 480.7931213378906 ages 52.12959885597229 747.9828631877899 request delay 0.13172507286071777 4.33734393119812 133.23657178878784 28
+end dist [('done', (15, 12, 11), 365.11, 171.15, 63.7), ('safety_ceiling', (17, 11, 9), 460.91, 244.86, 159.1)] met,chain 30 25 no note (1, 1, 0)
+by horizons elapsed, done/correct, RMST [(60, 0, 60, 0), (90, 1, 89.2, 0), (120, 1, 118.2, 0), (180, 3, 173.3, 2), (300, 4, 268.8, 2)]
+time at limit [(900.8, 960.6)] native-correct mean 417.21423118010813 src false (6, 4, 4)
+forecast delay opportunities [(60, 29, 8, 3, 26), (120, 28, 8, 1, 27), (180, 25, 7, 0, 25), (300, 20, 6, 0, 20)]
+between mixed group sd 1.0462967275611939 0.3317474349526751
+wrong source flips [(1, 1), (3, 1), (13, 1), (14, 0)]
+sched all (160, 145, 145) Counter({('done', 1): 144, ('safety_ceiling', 0): 15, ('safety_ceiling', 1): 1}) wait Counter({(1, 4): 20})
+replies []
+sched d n first second (33, 33, 33) flip Counter() raw 255.93435776594913 147.19992876052856 ages 115.82110404968262 1288.7653350830078 request delay 0.3972811698913574 10.521652936935425 598.9875531196594 20
+end dist [('done', (33, 33, 33), 255.93, 255.93, 35.3)] met,chain 33 12 no note (1, 1, 1)
+by horizons elapsed, done/correct, RMST [(60, 1, 59.3, 0), (90, 4, 86.4, 0), (120, 13, 109.5, 0), (180, 19, 140.3, 0), (300, 23, 182.9, 0)]
+time at limit [] native-correct mean 255.93435776594913 src false (0, 0, 0)
+sched w n first second (27, 12, 12) flip Counter() raw 1058.7777026141132 1287.6977882385254 ages 75.81244683265686 1168.7339289188385 request delay 1.5149359703063965 11.255862712860107 409.4567220211029 16
+end dist [('done', (11, 11, 11), 476.03, 193.94, 50.4), ('safety_ceiling', (16, 1, 1), 1459.42, 864.84, 697.1)] met,chain 27 23 no note (1, 1, 1)
+by horizons elapsed, done/correct, RMST [(60, 1, 59.6, 0), (90, 2, 87.7, 0), (120, 2, 115.5, 0), (180, 3, 169.1, 0), (300, 5, 271.0, 0)]
+time at limit [(1800.7, 2146.4)] native-correct mean 543.6703820228577 src false (0, 0, 0)
+forecast delay opportunities [(60, 25, 15, 10, 15), (120, 24, 15, 8, 16), (180, 24, 15, 6, 18), (300, 22, 15, 3, 19)]
+between mixed group sd 0.6386663736585051 0.3935474890847826
+wrong source flips []
+split good/equal/bad Counter({0: 20, 1: 19, -1: 1})

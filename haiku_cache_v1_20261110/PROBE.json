@@ -1,0 +1,44 @@
+{
+ "utc": "2026-11-10T17:59:06Z",
+ "run_id": "haiku-cache-probe1",
+ "limits": {
+  "budget_usd": 1.5,
+  "max_requests": 12,
+  "max_tokens": 3000000,
+  "max_seconds": 300
+ },
+ "passed": true,
+ "rows": {
+  "first": {
+   "request_id": "cb5592d4d3cb43c392c76b54f53a41b1",
+   "stop_reason": "tool_use",
+   "input_tokens": 4,
+   "cache_read": 0,
+   "cache_written": 2723,
+   "output_tokens": 68,
+   "total_tokens": 2795,
+   "estimated_usd": 0.000374775
+  },
+  "second_same_conversation": {
+   "request_id": "30e9c3c977c64d469d29061ce5cd4f3c",
+   "stop_reason": "end_turn",
+   "input_tokens": 2,
+   "cache_read": 2723,
+   "cache_written": 80,
+   "output_tokens": 11,
+   "total_tokens": 2816,
+   "estimated_usd": 4.293e-05
+  },
+  "other_conversation": {
+   "request_id": "62a9ecc3df6f4819ac5220c0656c2041",
+   "stop_reason": "tool_use",
+   "input_tokens": 4,
+   "cache_read": 2630,
+   "cache_written": 91,
+   "output_tokens": 66,
+   "total_tokens": 2791,
+   "estimated_usd": 7.1075e-05
+  }
+ },
+ "spent_usd": 0.000489
+}

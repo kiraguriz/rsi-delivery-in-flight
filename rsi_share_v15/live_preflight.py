@@ -1,0 +1,156 @@
+"""Zero-model checks on real containers, before the pilot's first model request (after Codex's live_preflight).
+
+1. The original task image holds the target's input (/app/code.png); a practice container holds neither it
+   nor any grader path (/tests, /solution, /logs/verifier).
+2. A shared-memory push (a note under unverified/) reaches a running practice container's ~/.memory, the way
+   sharing.py delivers siblings' memory mid-wave.
+3. The Verifier's snapshot clone hides the Actor's private paths, cannot change the candidate, has no Docker
+   socket and keeps its scratch across investigations.
+4. v5: a model program naming a grader path is refused (exit 126), for an Actor and for a Verifier, and a
+   Phase-1 Verifier releases the candidate's container while it works and restores it unchanged after.
+5. A frozen-memory exam container sees its memory volume read-only and holds no /tests or /solution.
+6. Harbor's native grader returns its binary reward on an untouched original-task container, after a public lock.
+At most two containers at a time, all through the run's own leases. No role ever sees these results.
+
+v13: no check runs python3 in a container (configure-git-webserver's image has none; opus-scr2 stopped in its preflight
+for that reason): the checks are sh programs, and the exam Verifier checked is the class an exam uses
+(tb2.RefusingVerifier, through the container's make_verifier_executor), whose helpers run in sh, not Codex's
+ContainerVerifier, whose /tmp cleanup is a python3 program. This task's image holds no input of its own
+(protocol.TARGET_INPUTS is empty), so check 1 has no input to find or to miss.
+"""
+import shlex
+import tempfile
+from pathlib import Path
+
+from rsiagent_return_v3.records import claim, utc
+from rsiagent_return_v3.transport import InfrastructureFailure
+from . import protocol, tb2
+
+PRIVATE = ('/home/user/.memory', '/home/user/work', '/root/.memory')
+INPUTS = ' '.join(shlex.quote(p) for p in protocol.TARGET_INPUTS)
+# v13: the checks' sh programs (formerly python3), each ending with its marker
+ISOLATION_CHECK = '''c=/app/rsi_preflight_candidate
+[ "$(cat "$c")" = original ] || exit 3
+if [ -e /home/user/.memory/private_sentinel ]; then exit 4; fi
+if { printf changed > "$c"; } 2>/dev/null; then exit 5; fi
+test ! -e /var/run/docker.sock || exit 6
+printf persisted > "$VERIFIER_SCRATCH/sentinel" || exit 7
+echo ISOLATION_OK
+'''
+SCRATCH_CHECK = '[ "$(cat "$VERIFIER_SCRATCH/sentinel")" = persisted ] && echo SCRATCH_OK'
+RELEASED_CHECK = """[ "$(cat /home/user/evolution_project/rsi_preflight_candidate)" = candidate ] || exit 3
+if [ -e /home/user/.memory/private_sentinel ]; then exit 4; fi
+echo RELEASED_VERIFIER_OK
+"""
+FROZEN_CHECK = '''p=/home/user/.memory/read-only.txt
+[ "$(cat "$p")" = frozen ] || exit 3
+if { printf bad > "$p"; } 2>/dev/null; then exit 4; fi
+test ! -e /tests && test ! -e /solution || exit 5
+echo FROZEN_OK
+'''
+
+
+def _expect(trace, marker, what):
+    if trace.exit_code or marker not in trace.stdout:
+        raise InfrastructureFailure(what + ' preflight failed: ' + trace.stdout[-2000:])
+
+
+def _verifier_isolation(vm):
+    vm.write_bytes('/app/rsi_preflight_candidate', b'original')
+    vm.write_bytes('/home/user/.memory/private_sentinel', b'actor-private')
+    executor = vm.make_verifier_executor(vm, hide_actor_memory=True, private_paths=PRIVATE)
+    if type(executor) is not tb2.RefusingVerifier:
+        raise InfrastructureFailure('An exam Verifier is not the v13 Verifier')
+    try:
+        _expect(executor('bash', ISOLATION_CHECK), 'ISOLATION_OK', 'Verifier isolation')
+        archive = executor.export_scratch()
+    finally:
+        executor.close()
+    if vm.fetch_file('/app/rsi_preflight_candidate')[0] != b'original':
+        raise InfrastructureFailure('Verifier changed the original candidate')
+    executor = vm.make_verifier_executor(vm, hide_actor_memory=True, scratch_archive=archive)
+    try:
+        _expect(executor('bash', SCRATCH_CHECK), 'SCRATCH_OK', 'Persistent verifier scratch')
+    finally:
+        executor.close()
+
+
+def _refusal_and_release(vm):
+    """v5 on a real practice container: refusals, and the Phase-1 Verifier's release and restore."""
+    for program in ('ls /tests', 'cat /solution/solve.sh'):
+        trace = vm.model_program('bash', program)
+        if trace.exit_code != 126 or tb2.REFUSAL not in trace.stdout:
+            raise InfrastructureFailure('A grader-path program was not refused')
+    vm.write_bytes('/home/user/evolution_project/rsi_preflight_candidate', b'candidate')
+    vm.write_bytes('/home/user/.memory/private_sentinel', b'actor-private')
+    executor = vm.make_verifier_executor(vm, hide_actor_memory=True, private_paths=PRIVATE)
+    if not isinstance(executor, tb2.ReleasingVerifier):
+        raise InfrastructureFailure('A Phase-1 Verifier would hold two containers')
+    try:
+        _expect(executor('bash', RELEASED_CHECK), 'RELEASED_VERIFIER_OK', 'Releasing Verifier')
+        if not vm.suspended:
+            raise InfrastructureFailure('The candidate container was not released during verification')
+        refusal = executor('bash', 'ls /tests')
+        if refusal.exit_code != 126:
+            raise InfrastructureFailure('A Verifier grader-path program was not refused')
+    finally:
+        executor.close()
+    if vm.suspended or vm.fetch_file('/home/user/evolution_project/rsi_preflight_candidate')[0] != b'candidate':
+        raise InfrastructureFailure('The candidate container was not restored unchanged')
+    _expect(vm.run_script('bash', f'for p in {INPUTS} /logs/verifier /tests /solution; do test ! -e "$p" || exit 3; '
+                                  'done; echo RESTORED_BOUNDARY_OK', timeout=60),
+            'RESTORED_BOUNDARY_OK', 'Restored practice boundary')
+
+
+def validate(factory, root):
+    from explore.commit import push_memory      # PracticeHooks' push_memory, as sharing.py calls it
+    root = Path(root)
+    claim(root / 'START.json', dict(utc=utc(), model_calls=0, max_containers=2, task=protocol.TASK,
+                                    image=protocol.IMAGE))
+    image_id = factory.docker.call('image', 'inspect', protocol.IMAGE, '--format', '{{.Id}}').stdout.decode().strip()
+    vm = factory.create(protocol.IMAGE, role='preflight')
+    try:
+        _expect(vm.run_script('bash', f'for p in {INPUTS}; do test -s "$p" || exit 3; done; echo ORIGINAL_INPUT_OK',
+                              timeout=60), 'ORIGINAL_INPUT_OK', 'Original task input')
+        _verifier_isolation(vm)
+    finally:
+        vm.close()
+    vm = factory.create(protocol.IMAGE, role='practice')
+    try:
+        _expect(vm.run_script('bash', f'for p in {INPUTS} /logs/verifier /tests /solution; do test ! -e "$p" || exit 3; '
+                                      'done; echo PRACTICE_INPUT_ABSENT', timeout=60),
+                'PRACTICE_INPUT_ABSENT', 'Practice null-task boundary')
+        _refusal_and_release(vm)
+        with tempfile.TemporaryDirectory() as bank:
+            note = Path(bank) / protocol.NOTE_DIR / 'preflight-n01.md'
+            note.parent.mkdir()
+            note.write_text('UNVERIFIED NOTE: preflight sentinel\n')
+            if not push_memory(vm, bank):
+                raise InfrastructureFailure('Memory push to a running container failed')
+        _expect(vm.run_script('bash', f'grep -q "preflight sentinel" ~/.memory/{protocol.NOTE_DIR}/preflight-n01.md && '
+                                      'echo MEMORY_PUSH_OK', timeout=60), 'MEMORY_PUSH_OK', 'Mid-wave memory push')
+    finally:
+        vm.close()
+    volume = factory.memory_volume(protocol.IMAGE, {'read-only.txt': b'frozen'})
+    vm = factory.create(protocol.IMAGE, role='preflight', memory_volume=volume)
+    try:
+        _expect(vm.run_script('bash', FROZEN_CHECK, timeout=60), 'FROZEN_OK', 'Frozen exam memory')
+    finally:
+        vm.close()
+    vm = factory.create(protocol.IMAGE, role='grader-preflight')
+    try:
+        claim(root / 'PUBLIC_LOCK.json', dict(utc=utc(), kind='zero-model-grader-transport-check', agent_actions=0,
+                                              task_selection_already_fixed=True, score_used_for_learning=False))
+        score = tb2.grade(vm, root / 'sealed_grader', root / 'PUBLIC_LOCK.json')
+        value = score.get('rewards', {}).get('reward')
+        if type(value) not in (int, float) or value not in (0, 1):
+            raise InfrastructureFailure('Native grader did not return its binary score')
+    finally:
+        vm.close()
+    return dict(passed=True, model_calls=0, image_id=image_id, target_inputs=list(protocol.TARGET_INPUTS),
+                original_input_present=True,
+                practice_input_removed=True, practice_grader_paths_absent=True, grader_path_programs_refused=True,
+                phase1_verifier_releases_and_restores=True, exam_grader_paths_absent=True,
+                memory_push_reaches_running_container=True, private_memory_hidden=True,
+                readonly_candidate=True, persistent_scratch=True, frozen_memory_readonly=True,
+                native_grader_transport=True, preflight_score_never_exposed_to_roles=True)

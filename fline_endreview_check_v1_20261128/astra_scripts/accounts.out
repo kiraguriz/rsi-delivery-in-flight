@@ -1,0 +1,31 @@
+ledger rsi-fline1-f1-low-eig-1 haiku (0, 0, 0, 0, Counter())
+ledger rsi-fline1-f1-low-eig-2 haiku (4790, 2395, 64936598, 2.82995338, Counter({'known': 4790}))
+ledger rsi-fline1-f1-low-sched-1 haiku (2634, 1317, 24942059, 1.591176615, Counter({'known': 2634}))
+ledger rsi-fline1-f1-low-eig-1 luna (0, 0, 0, 0, Counter())
+ledger rsi-fline1-f1-low-eig-2 luna (6169, 0, 118215026, 2.62891708, Counter({'known': 6168, 'unknown_released': 1}))
+ledger rsi-fline1-f1-low-sched-1 luna (3580, 0, 98949252, 3.06305752, Counter({'known': 3575, 'rejected': 3, 'unknown_released': 2}))
+f1-low-eig tokens [1453921.08, 2479355.25]
+LUNA_RESENDS Counter({'luna_request_without_result': 1})
+CPA_REFUSALS Counter()
+CAP_TRUNCATIONS Counter({'cap_truncation': 3, 'cap_truncation_exhausted': 1})
+LUNA_WITHOUT_TOOL_CALL Counter({'luna_reply_without_tool_call': 39})
+PRESSURE_STALE_WAITS Counter({'pressure_stale_wait': 105})
+HAIKU_ERROR_RESENDS Counter()
+LUNA_UNSENT_RETRIES Counter()
+LUNA_INCOMPLETE_RESENDS Counter()
+f1-low-sched tokens [999427.5454545454, 1822333.962962963]
+LUNA_RESENDS Counter({'luna_request_without_result': 2})
+CPA_REFUSALS Counter({'cpa_refusal': 3})
+CAP_TRUNCATIONS Counter({'cap_truncation': 2, 'cap_truncation_resampled': 2})
+LUNA_WITHOUT_TOOL_CALL Counter({'luna_reply_without_tool_call': 27})
+PRESSURE_STALE_WAITS Counter({'pressure_stale_wait': 37})
+HAIKU_ERROR_RESENDS Counter()
+LUNA_UNSENT_RETRIES Counter()
+LUNA_INCOMPLETE_RESENDS Counter()
+age/source discrepancy e1-low-eig b01-sp-a6 19.921422004699707 -9.298435926437378
+e1-low-eig age>=25 [('deliver', 17, 15, 282.84), ('withhold', 11, 4, 100.42)]
+e1-low-eig start<=source_end [('deliver', 17, 15, 282.84), ('withhold', 12, 4, 108.45)]
+e1-low-sched age>=25 [('deliver', 21, 21, 221.48), ('withhold', 17, 10, 530.65)]
+e1-low-sched start<=source_end [('deliver', 21, 21, 221.48), ('withhold', 17, 10, 530.65)]
+e1-low-chess age>=25 [('deliver', 19, 16, 253.72), ('withhold', 17, 13, 290.36)]
+e1-low-chess start<=source_end [('deliver', 19, 16, 253.72), ('withhold', 17, 13, 290.36)]

@@ -1,0 +1,5514 @@
+{
+ "sources": {
+  "medium": "/Volumes/Apple/ResearchRuntime/live-round-v1/opus-live-round1",
+  "low": "rsi_ladder_low_sched_first9_20261111/ANALYSIS.json",
+  "xhigh": "rsi_ladder_xhigh_trial_result_v2_20261113/ANALYSIS.json"
+ },
+ "limit_seconds": 1800,
+ "groups": [
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b1-L",
+   "block": 1,
+   "arm": "on_finish",
+   "seconds": 584.5190618038177,
+   "note_ready": 174.6914839744568,
+   "source": "lr-b1-L-a1",
+   "source_end": 163.63862586021423,
+   "writer_seconds": 11.053,
+   "attempts": [
+    {
+     "id": "lr-b1-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 163.63862586021423,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b1-L-a2",
+     "k": 2,
+     "start": 40.01284098625183,
+     "end": 277.1991398334503,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 174.89301204681396
+    },
+    {
+     "id": "lr-b1-L-a3",
+     "k": 3,
+     "start": 80.02375388145447,
+     "end": 423.93893098831177,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 176.27213883399963
+    },
+    {
+     "id": "lr-b1-L-a4",
+     "k": 4,
+     "start": 120.03745484352112,
+     "end": 359.2871959209442,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 176.4334638118744
+    },
+    {
+     "id": "lr-b1-L-a5",
+     "k": 5,
+     "start": 163.64320492744446,
+     "end": 325.7219648361206,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 181.88305687904358
+    },
+    {
+     "id": "lr-b1-L-a6",
+     "k": 6,
+     "start": 277.2047019004822,
+     "end": 400.58200788497925,
+     "status": "done",
+     "success": 0.0,
+     "note_seen": 277.60165095329285
+    },
+    {
+     "id": "lr-b1-L-a7",
+     "k": 7,
+     "start": 325.7265148162842,
+     "end": 446.9208028316498,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 331.3835258483887
+    },
+    {
+     "id": "lr-b1-L-a8",
+     "k": 8,
+     "start": 365.73632073402405,
+     "end": 584.5190618038177,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 366.10306572914124
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b1-R",
+   "block": 1,
+   "arm": "round",
+   "seconds": 4019.5928666591644,
+   "note_ready": null,
+   "source": null,
+   "source_end": null,
+   "writer_seconds": null,
+   "attempts": [
+    {
+     "id": "lr-b1-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 410.4935088157654,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b1-R-a2",
+     "k": 2,
+     "start": 40.004942655563354,
+     "end": 631.6764159202576,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b1-R-a3",
+     "k": 3,
+     "start": 80.02272582054138,
+     "end": 822.5242397785187,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b1-R-a4",
+     "k": 4,
+     "start": 120.03545069694519,
+     "end": 1968.0552158355713,
+     "status": "safety_ceiling",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b1-R-a5",
+     "k": 5,
+     "start": 1968.0602538585663,
+     "end": 2146.3599638938904,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b1-R-a6",
+     "k": 6,
+     "start": 2008.0749847888947,
+     "end": 3262.309106826782,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b1-R-a7",
+     "k": 7,
+     "start": 2048.091145992279,
+     "end": 2325.8724417686462,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b1-R-a8",
+     "k": 8,
+     "start": 2088.1065578460693,
+     "end": 4019.5928666591644,
+     "status": "safety_ceiling",
+     "success": 0.0,
+     "note_seen": null
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b2-L",
+   "block": 2,
+   "arm": "on_finish",
+   "seconds": 956.9970440864563,
+   "note_ready": 386.72129797935486,
+   "source": "lr-b2-L-a3",
+   "source_end": 367.8097538948059,
+   "writer_seconds": 18.912,
+   "attempts": [
+    {
+     "id": "lr-b2-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 956.9970440864563,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 406.26944494247437
+    },
+    {
+     "id": "lr-b2-L-a2",
+     "k": 2,
+     "start": 40.01124691963196,
+     "end": 560.9690849781036,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 408.0223231315613
+    },
+    {
+     "id": "lr-b2-L-a3",
+     "k": 3,
+     "start": 80.02424621582031,
+     "end": 367.8097538948059,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b2-L-a4",
+     "k": 4,
+     "start": 120.03468704223633,
+     "end": 624.5589499473572,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 536.0029761791229
+    },
+    {
+     "id": "lr-b2-L-a5",
+     "k": 5,
+     "start": 367.8164300918579,
+     "end": 497.14261412620544,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 396.29455494880676
+    },
+    {
+     "id": "lr-b2-L-a6",
+     "k": 6,
+     "start": 497.14681601524353,
+     "end": 672.7922370433807,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 497.54336404800415
+    },
+    {
+     "id": "lr-b2-L-a7",
+     "k": 7,
+     "start": 560.9736762046814,
+     "end": 773.0984320640564,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 561.3859541416168
+    },
+    {
+     "id": "lr-b2-L-a8",
+     "k": 8,
+     "start": 624.5632331371307,
+     "end": 768.1807289123535,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 624.9644930362701
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b2-R",
+   "block": 2,
+   "arm": "round",
+   "seconds": 2105.8666927814484,
+   "note_ready": 1475.5343298912048,
+   "source": "lr-b2-R-a2",
+   "source_end": 994.2016589641571,
+   "writer_seconds": 14.977,
+   "attempts": [
+    {
+     "id": "lr-b2-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 939.1507856845856,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b2-R-a2",
+     "k": 2,
+     "start": 40.01089382171631,
+     "end": 994.2016589641571,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b2-R-a3",
+     "k": 3,
+     "start": 80.02167773246765,
+     "end": 1166.7877917289734,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b2-R-a4",
+     "k": 4,
+     "start": 120.03117394447327,
+     "end": 1460.557229757309,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b2-R-a5",
+     "k": 5,
+     "start": 1475.5357058048248,
+     "end": 1600.7204267978668,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1475.9533867835999
+    },
+    {
+     "id": "lr-b2-R-a6",
+     "k": 6,
+     "start": 1515.54749584198,
+     "end": 1682.1871418952942,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1515.859406709671
+    },
+    {
+     "id": "lr-b2-R-a7",
+     "k": 7,
+     "start": 1555.5536568164825,
+     "end": 1840.5183057785034,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1555.860501050949
+    },
+    {
+     "id": "lr-b2-R-a8",
+     "k": 8,
+     "start": 1595.5621299743652,
+     "end": 2105.8666927814484,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1595.8903639316559
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b3-L",
+   "block": 3,
+   "arm": "on_finish",
+   "seconds": 942.6401097774506,
+   "note_ready": 243.55752873420715,
+   "source": "lr-b3-L-a3",
+   "source_end": 229.2478699684143,
+   "writer_seconds": 14.311,
+   "attempts": [
+    {
+     "id": "lr-b3-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 942.6401097774506,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 744.3422758579254
+    },
+    {
+     "id": "lr-b3-L-a2",
+     "k": 2,
+     "start": 40.015669107437134,
+     "end": 375.82718801498413,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 247.30026769638062
+    },
+    {
+     "id": "lr-b3-L-a3",
+     "k": 3,
+     "start": 80.03127670288086,
+     "end": 229.2478699684143,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b3-L-a4",
+     "k": 4,
+     "start": 120.03534603118896,
+     "end": 342.9607949256897,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 257.96926498413086
+    },
+    {
+     "id": "lr-b3-L-a5",
+     "k": 5,
+     "start": 229.2526547908783,
+     "end": 770.1786351203918,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 244.0170829296112
+    },
+    {
+     "id": "lr-b3-L-a6",
+     "k": 6,
+     "start": 342.96559596061707,
+     "end": 528.4319350719452,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 343.37005281448364
+    },
+    {
+     "id": "lr-b3-L-a7",
+     "k": 7,
+     "start": 382.9683690071106,
+     "end": 513.2031209468842,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 383.3483238220215
+    },
+    {
+     "id": "lr-b3-L-a8",
+     "k": 8,
+     "start": 513.2082738876343,
+     "end": 684.3076407909393,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 513.667882680893
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b3-R",
+   "block": 3,
+   "arm": "round",
+   "seconds": 2018.1950562000275,
+   "note_ready": 1787.3544821739197,
+   "source": "lr-b3-R-a1",
+   "source_end": 1768.8999469280243,
+   "writer_seconds": 18.454,
+   "attempts": [
+    {
+     "id": "lr-b3-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 1768.8999469280243,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b3-R-a2",
+     "k": 2,
+     "start": 40.011298179626465,
+     "end": 1039.9416723251343,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b3-R-a3",
+     "k": 3,
+     "start": 80.02767300605774,
+     "end": 1304.1576952934265,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b3-R-a4",
+     "k": 4,
+     "start": 120.03848433494568,
+     "end": 704.8797171115875,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b3-R-a5",
+     "k": 5,
+     "start": 1787.3575060367584,
+     "end": 1921.0632121562958,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1787.6690301895142
+    },
+    {
+     "id": "lr-b3-R-a6",
+     "k": 6,
+     "start": 1827.3699550628662,
+     "end": 1952.5922112464905,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1827.676404953003
+    },
+    {
+     "id": "lr-b3-R-a7",
+     "k": 7,
+     "start": 1867.3795521259308,
+     "end": 2018.1950562000275,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1867.6585221290588
+    },
+    {
+     "id": "lr-b3-R-a8",
+     "k": 8,
+     "start": 1907.387380361557,
+     "end": 2006.3363780975342,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1907.6895971298218
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b4-L",
+   "block": 4,
+   "arm": "on_finish",
+   "seconds": 738.8979547023773,
+   "note_ready": 213.7014091014862,
+   "source": "lr-b4-L-a2",
+   "source_end": 197.97998595237732,
+   "writer_seconds": 15.723,
+   "attempts": [
+    {
+     "id": "lr-b4-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 341.2738838195801,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 216.50373673439026
+    },
+    {
+     "id": "lr-b4-L-a2",
+     "k": 2,
+     "start": 40.01286768913269,
+     "end": 197.97998595237732,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b4-L-a3",
+     "k": 3,
+     "start": 80.01817870140076,
+     "end": 738.8979547023773,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 223.61828994750977
+    },
+    {
+     "id": "lr-b4-L-a4",
+     "k": 4,
+     "start": 120.03411483764648,
+     "end": 372.0546178817749,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 216.80463480949402
+    },
+    {
+     "id": "lr-b4-L-a5",
+     "k": 5,
+     "start": 197.98532366752625,
+     "end": 310.62387681007385,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 215.36675190925598
+    },
+    {
+     "id": "lr-b4-L-a6",
+     "k": 6,
+     "start": 310.62990069389343,
+     "end": 448.4302599430084,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 311.00348806381226
+    },
+    {
+     "id": "lr-b4-L-a7",
+     "k": 7,
+     "start": 350.63330578804016,
+     "end": 456.02019691467285,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 351.0459189414978
+    },
+    {
+     "id": "lr-b4-L-a8",
+     "k": 8,
+     "start": 390.64476585388184,
+     "end": 505.032958984375,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 390.95011377334595
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b4-R",
+   "block": 4,
+   "arm": "round",
+   "seconds": 996.8252592086792,
+   "note_ready": 447.8164129257202,
+   "source": "lr-b4-R-a3",
+   "source_end": 432.75850915908813,
+   "writer_seconds": 15.056,
+   "attempts": [
+    {
+     "id": "lr-b4-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 365.05367612838745,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b4-R-a2",
+     "k": 2,
+     "start": 40.01436901092529,
+     "end": 326.117723941803,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b4-R-a3",
+     "k": 3,
+     "start": 80.02145791053772,
+     "end": 432.75850915908813,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b4-R-a4",
+     "k": 4,
+     "start": 120.02674913406372,
+     "end": 388.2951490879059,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b4-R-a5",
+     "k": 5,
+     "start": 447.81792521476746,
+     "end": 625.3410491943359,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 448.2186760902405
+    },
+    {
+     "id": "lr-b4-R-a6",
+     "k": 6,
+     "start": 487.8323652744293,
+     "end": 676.4837210178375,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 488.15560603141785
+    },
+    {
+     "id": "lr-b4-R-a7",
+     "k": 7,
+     "start": 527.8438551425934,
+     "end": 623.0881290435791,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 528.150398015976
+    },
+    {
+     "id": "lr-b4-R-a8",
+     "k": 8,
+     "start": 567.8565130233765,
+     "end": 996.8252592086792,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 568.1778721809387
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b5-L",
+   "block": 5,
+   "arm": "on_finish",
+   "seconds": 976.369090795517,
+   "note_ready": 533.4961416721344,
+   "source": "lr-b5-L-a3",
+   "source_end": 523.5598928928375,
+   "writer_seconds": 9.937,
+   "attempts": [
+    {
+     "id": "lr-b5-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 772.1443479061127,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 685.9836449623108
+    },
+    {
+     "id": "lr-b5-L-a2",
+     "k": 2,
+     "start": 40.01406168937683,
+     "end": 976.369090795517,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 917.7015056610107
+    },
+    {
+     "id": "lr-b5-L-a3",
+     "k": 3,
+     "start": 80.02137780189514,
+     "end": 523.5598928928375,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b5-L-a4",
+     "k": 4,
+     "start": 120.0321638584137,
+     "end": 686.6215608119965,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 538.4612097740173
+    },
+    {
+     "id": "lr-b5-L-a5",
+     "k": 5,
+     "start": 523.564181804657,
+     "end": 696.3453638553619,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 543.6596028804779
+    },
+    {
+     "id": "lr-b5-L-a6",
+     "k": 6,
+     "start": 686.6259689331055,
+     "end": 898.5748858451843,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 687.0452048778534
+    },
+    {
+     "id": "lr-b5-L-a7",
+     "k": 7,
+     "start": 726.6298508644104,
+     "end": 836.2179520130157,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 726.9510216712952
+    },
+    {
+     "id": "lr-b5-L-a8",
+     "k": 8,
+     "start": 772.1487319469452,
+     "end": 953.0132718086243,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 772.561794757843
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b5-R",
+   "block": 5,
+   "arm": "round",
+   "seconds": 1040.70889878273,
+   "note_ready": 811.9824287891388,
+   "source": "lr-b5-R-a2",
+   "source_end": 297.92191791534424,
+   "writer_seconds": 11.517,
+   "attempts": [
+    {
+     "id": "lr-b5-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 800.4627966880798,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b5-R-a2",
+     "k": 2,
+     "start": 40.0035138130188,
+     "end": 297.92191791534424,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b5-R-a3",
+     "k": 3,
+     "start": 80.0179169178009,
+     "end": 583.8242497444153,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b5-R-a4",
+     "k": 4,
+     "start": 120.03200888633728,
+     "end": 424.6834030151367,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b5-R-a5",
+     "k": 5,
+     "start": 811.9840197563171,
+     "end": 934.0304236412048,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 812.4511008262634
+    },
+    {
+     "id": "lr-b5-R-a6",
+     "k": 6,
+     "start": 852.0009636878967,
+     "end": 969.465060710907,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 852.3456976413727
+    },
+    {
+     "id": "lr-b5-R-a7",
+     "k": 7,
+     "start": 892.0043177604675,
+     "end": 1014.40234375,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 892.2903816699982
+    },
+    {
+     "id": "lr-b5-R-a8",
+     "k": 8,
+     "start": 932.0182547569275,
+     "end": 1040.70889878273,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 932.3424088954926
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b6-L",
+   "block": 6,
+   "arm": "on_finish",
+   "seconds": 1163.0662190914154,
+   "note_ready": 629.4727690219879,
+   "source": "lr-b6-L-a4",
+   "source_end": 616.0848932266235,
+   "writer_seconds": 13.389,
+   "attempts": [
+    {
+     "id": "lr-b6-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 741.3327672481537,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 637.6452920436859
+    },
+    {
+     "id": "lr-b6-L-a2",
+     "k": 2,
+     "start": 40.014528036117554,
+     "end": 320.87804794311523,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b6-L-a3",
+     "k": 3,
+     "start": 80.01691007614136,
+     "end": 575.6106240749359,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b6-L-a4",
+     "k": 4,
+     "start": 120.02998399734497,
+     "end": 616.0848932266235,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b6-L-a5",
+     "k": 5,
+     "start": 320.8882751464844,
+     "end": 1163.0662190914154,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1104.4506781101227
+    },
+    {
+     "id": "lr-b6-L-a6",
+     "k": 6,
+     "start": 575.6164181232452,
+     "end": 746.1259870529175,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 636.5804941654205
+    },
+    {
+     "id": "lr-b6-L-a7",
+     "k": 7,
+     "start": 616.0903732776642,
+     "end": 731.7510282993317,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 636.3541111946106
+    },
+    {
+     "id": "lr-b6-L-a8",
+     "k": 8,
+     "start": 731.7575170993805,
+     "end": 908.338100194931,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 732.1972920894623
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b6-R",
+   "block": 6,
+   "arm": "round",
+   "seconds": 1323.9665269851685,
+   "note_ready": 1034.757523059845,
+   "source": "lr-b6-R-a2",
+   "source_end": 223.8890631198883,
+   "writer_seconds": 35.902,
+   "attempts": [
+    {
+     "id": "lr-b6-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 998.8569328784943,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b6-R-a2",
+     "k": 2,
+     "start": 40.004887104034424,
+     "end": 223.8890631198883,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b6-R-a3",
+     "k": 3,
+     "start": 80.01987218856812,
+     "end": 981.4371201992035,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b6-R-a4",
+     "k": 4,
+     "start": 120.02907013893127,
+     "end": 626.7199771404266,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b6-R-a5",
+     "k": 5,
+     "start": 1034.7593941688538,
+     "end": 1150.0744478702545,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1035.2547039985657
+    },
+    {
+     "id": "lr-b6-R-a6",
+     "k": 6,
+     "start": 1074.769679069519,
+     "end": 1200.5056071281433,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1075.089251279831
+    },
+    {
+     "id": "lr-b6-R-a7",
+     "k": 7,
+     "start": 1114.780179977417,
+     "end": 1239.8529250621796,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1115.120866060257
+    },
+    {
+     "id": "lr-b6-R-a8",
+     "k": 8,
+     "start": 1154.7815291881561,
+     "end": 1323.9665269851685,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1155.1429681777954
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b7-L",
+   "block": 7,
+   "arm": "on_finish",
+   "seconds": 1064.6761157512665,
+   "note_ready": 671.3218939304352,
+   "source": "lr-b7-L-a3",
+   "source_end": 650.9762878417969,
+   "writer_seconds": 20.347,
+   "attempts": [
+    {
+     "id": "lr-b7-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 925.4230749607086,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 801.0024559497833
+    },
+    {
+     "id": "lr-b7-L-a2",
+     "k": 2,
+     "start": 40.011281967163086,
+     "end": 882.0963799953461,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 820.3948819637299
+    },
+    {
+     "id": "lr-b7-L-a3",
+     "k": 3,
+     "start": 80.02233695983887,
+     "end": 650.9762878417969,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b7-L-a4",
+     "k": 4,
+     "start": 120.03161478042603,
+     "end": 999.2012510299683,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 871.9917831420898
+    },
+    {
+     "id": "lr-b7-L-a5",
+     "k": 5,
+     "start": 650.9820990562439,
+     "end": 828.6164939403534,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 687.5870089530945
+    },
+    {
+     "id": "lr-b7-L-a6",
+     "k": 6,
+     "start": 828.6212210655212,
+     "end": 1027.124832868576,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 829.035710811615
+    },
+    {
+     "id": "lr-b7-L-a7",
+     "k": 7,
+     "start": 882.1014628410339,
+     "end": 983.0728559494019,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 882.4969890117645
+    },
+    {
+     "id": "lr-b7-L-a8",
+     "k": 8,
+     "start": 925.4277908802032,
+     "end": 1064.6761157512665,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 925.8518879413605
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b7-R",
+   "block": 7,
+   "arm": "round",
+   "seconds": 1838.071371793747,
+   "note_ready": 1281.3870179653168,
+   "source": "lr-b7-R-a4",
+   "source_end": 383.3023419380188,
+   "writer_seconds": 12.419,
+   "attempts": [
+    {
+     "id": "lr-b7-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 436.5252118110657,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b7-R-a2",
+     "k": 2,
+     "start": 40.01307988166809,
+     "end": 735.4725918769836,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b7-R-a3",
+     "k": 3,
+     "start": 80.0192289352417,
+     "end": 1268.9619410037994,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b7-R-a4",
+     "k": 4,
+     "start": 120.03545784950256,
+     "end": 383.3023419380188,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b7-R-a5",
+     "k": 5,
+     "start": 1281.388767004013,
+     "end": 1538.8495168685913,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1281.8966898918152
+    },
+    {
+     "id": "lr-b7-R-a6",
+     "k": 6,
+     "start": 1321.3951330184937,
+     "end": 1838.071371793747,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1321.743912935257
+    },
+    {
+     "id": "lr-b7-R-a7",
+     "k": 7,
+     "start": 1361.4120247364044,
+     "end": 1472.714597940445,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1361.740684747696
+    },
+    {
+     "id": "lr-b7-R-a8",
+     "k": 8,
+     "start": 1401.416669845581,
+     "end": 1566.3674998283386,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1401.744714975357
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b8-L",
+   "block": 8,
+   "arm": "on_finish",
+   "seconds": 839.6515507698059,
+   "note_ready": 331.27371406555176,
+   "source": "lr-b8-L-a3",
+   "source_end": 317.2641990184784,
+   "writer_seconds": 14.01,
+   "attempts": [
+    {
+     "id": "lr-b8-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 839.6515507698059,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 753.7856810092926
+    },
+    {
+     "id": "lr-b8-L-a2",
+     "k": 2,
+     "start": 40.01404595375061,
+     "end": 434.7806088924408,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 340.77362871170044
+    },
+    {
+     "id": "lr-b8-L-a3",
+     "k": 3,
+     "start": 80.03021883964539,
+     "end": 317.2641990184784,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b8-L-a4",
+     "k": 4,
+     "start": 120.0441460609436,
+     "end": 550.8544380664825,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 471.8073308467865
+    },
+    {
+     "id": "lr-b8-L-a5",
+     "k": 5,
+     "start": 317.27035689353943,
+     "end": 683.9857788085938,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 342.76963901519775
+    },
+    {
+     "id": "lr-b8-L-a6",
+     "k": 6,
+     "start": 434.7850821018219,
+     "end": 590.313010931015,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 435.25960898399353
+    },
+    {
+     "id": "lr-b8-L-a7",
+     "k": 7,
+     "start": 550.8597757816315,
+     "end": 661.2012877464294,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 551.2732319831848
+    },
+    {
+     "id": "lr-b8-L-a8",
+     "k": 8,
+     "start": 590.8696219921112,
+     "end": 707.2559118270874,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 591.2702267169952
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b8-R",
+   "block": 8,
+   "arm": "round",
+   "seconds": 1078.8349788188934,
+   "note_ready": 864.9741549491882,
+   "source": "lr-b8-R-a2",
+   "source_end": 271.4565918445587,
+   "writer_seconds": 14.186,
+   "attempts": [
+    {
+     "id": "lr-b8-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 179.91930079460144,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b8-R-a2",
+     "k": 2,
+     "start": 40.0158007144928,
+     "end": 271.4565918445587,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b8-R-a3",
+     "k": 3,
+     "start": 80.02604699134827,
+     "end": 850.7863428592682,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b8-R-a4",
+     "k": 4,
+     "start": 120.03579688072205,
+     "end": 662.8310647010803,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b8-R-a5",
+     "k": 5,
+     "start": 864.976640701294,
+     "end": 995.2809407711029,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 865.616132736206
+    },
+    {
+     "id": "lr-b8-R-a6",
+     "k": 6,
+     "start": 904.9895458221436,
+     "end": 1025.3555467128754,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 905.3007447719574
+    },
+    {
+     "id": "lr-b8-R-a7",
+     "k": 7,
+     "start": 945.0065286159515,
+     "end": 1058.8454887866974,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 945.3275697231293
+    },
+    {
+     "id": "lr-b8-R-a8",
+     "k": 8,
+     "start": 985.0215017795563,
+     "end": 1078.8349788188934,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 985.3360776901245
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b9-L",
+   "block": 9,
+   "arm": "on_finish",
+   "seconds": 1899.7183859348297,
+   "note_ready": 642.7943329811096,
+   "source": "lr-b9-L-a2",
+   "source_end": 628.8082869052887,
+   "writer_seconds": 13.986,
+   "attempts": [
+    {
+     "id": "lr-b9-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 847.715137720108,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 741.1908469200134
+    },
+    {
+     "id": "lr-b9-L-a2",
+     "k": 2,
+     "start": 40.013128995895386,
+     "end": 628.8082869052887,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b9-L-a3",
+     "k": 3,
+     "start": 80.02969098091125,
+     "end": 790.6806328296661,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 683.6711449623108
+    },
+    {
+     "id": "lr-b9-L-a4",
+     "k": 4,
+     "start": 120.0443868637085,
+     "end": 767.4991459846497,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 647.8807899951935
+    },
+    {
+     "id": "lr-b9-L-a5",
+     "k": 5,
+     "start": 628.8137290477753,
+     "end": 761.3935058116913,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 655.3052890300751
+    },
+    {
+     "id": "lr-b9-L-a6",
+     "k": 6,
+     "start": 761.3989560604095,
+     "end": 877.7320220470428,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 761.7882828712463
+    },
+    {
+     "id": "lr-b9-L-a7",
+     "k": 7,
+     "start": 801.4012176990509,
+     "end": 1899.7183859348297,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 801.9296610355377
+    },
+    {
+     "id": "lr-b9-L-a8",
+     "k": 8,
+     "start": 841.4056928157806,
+     "end": 951.6240227222443,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 841.7260160446167
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b9-R",
+   "block": 9,
+   "arm": "round",
+   "seconds": 3304.7226960659027,
+   "note_ready": null,
+   "source": null,
+   "source_end": null,
+   "writer_seconds": null,
+   "attempts": [
+    {
+     "id": "lr-b9-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 990.4135959148407,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b9-R-a2",
+     "k": 2,
+     "start": 40.014350175857544,
+     "end": 983.3001210689545,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b9-R-a3",
+     "k": 3,
+     "start": 80.02618288993835,
+     "end": 1497.7026879787445,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b9-R-a4",
+     "k": 4,
+     "start": 120.03914284706116,
+     "end": 520.9909341335297,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b9-R-a5",
+     "k": 5,
+     "start": 1497.7123699188232,
+     "end": 3304.7226960659027,
+     "status": "safety_ceiling",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b9-R-a6",
+     "k": 6,
+     "start": 1537.723802804947,
+     "end": 3280.9450929164886,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b9-R-a7",
+     "k": 7,
+     "start": 1577.7364840507507,
+     "end": 2411.4381189346313,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b9-R-a8",
+     "k": 8,
+     "start": 1617.7493529319763,
+     "end": 2579.4768030643463,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b10-L",
+   "block": 10,
+   "arm": "on_finish",
+   "seconds": 972.4558260440826,
+   "note_ready": 635.1702971458435,
+   "source": "lr-b10-L-a2",
+   "source_end": 622.0358021259308,
+   "writer_seconds": 13.135,
+   "attempts": [
+    {
+     "id": "lr-b10-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 795.4422430992126,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 684.0389602184296
+    },
+    {
+     "id": "lr-b10-L-a2",
+     "k": 2,
+     "start": 40.01455497741699,
+     "end": 622.0358021259308,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b10-L-a3",
+     "k": 3,
+     "start": 80.02056813240051,
+     "end": 927.8285419940948,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 857.8350522518158
+    },
+    {
+     "id": "lr-b10-L-a4",
+     "k": 4,
+     "start": 120.03217315673828,
+     "end": 637.4648361206055,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b10-L-a5",
+     "k": 5,
+     "start": 622.0437841415405,
+     "end": 763.3940451145172,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 635.5111780166626
+    },
+    {
+     "id": "lr-b10-L-a6",
+     "k": 6,
+     "start": 662.0466392040253,
+     "end": 825.9239733219147,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 662.4161531925201
+    },
+    {
+     "id": "lr-b10-L-a7",
+     "k": 7,
+     "start": 763.3989770412445,
+     "end": 880.1655011177063,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 763.9020330905914
+    },
+    {
+     "id": "lr-b10-L-a8",
+     "k": 8,
+     "start": 803.4031181335449,
+     "end": 972.4558260440826,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 803.8026041984558
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b10-R",
+   "block": 10,
+   "arm": "round",
+   "seconds": 1739.1710209846497,
+   "note_ready": 1037.4637649059296,
+   "source": "lr-b10-R-a1",
+   "source_end": 309.87626695632935,
+   "writer_seconds": 14.385,
+   "attempts": [
+    {
+     "id": "lr-b10-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 309.87626695632935,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b10-R-a2",
+     "k": 2,
+     "start": 40.012956857681274,
+     "end": 717.733158826828,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b10-R-a3",
+     "k": 3,
+     "start": 80.02011895179749,
+     "end": 1023.0727910995483,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b10-R-a4",
+     "k": 4,
+     "start": 120.02428603172302,
+     "end": 482.243714094162,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b10-R-a5",
+     "k": 5,
+     "start": 1037.46635389328,
+     "end": 1739.1710209846497,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1037.9819920063019
+    },
+    {
+     "id": "lr-b10-R-a6",
+     "k": 6,
+     "start": 1077.4760339260101,
+     "end": 1212.0595698356628,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1077.7758619785309
+    },
+    {
+     "id": "lr-b10-R-a7",
+     "k": 7,
+     "start": 1117.4868998527527,
+     "end": 1297.1608471870422,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1117.8281829357147
+    },
+    {
+     "id": "lr-b10-R-a8",
+     "k": 8,
+     "start": 1157.4912350177765,
+     "end": 1289.4692521095276,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1157.807580947876
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b11-L",
+   "block": 11,
+   "arm": "on_finish",
+   "seconds": 1077.794516801834,
+   "note_ready": 459.5825340747833,
+   "source": "lr-b11-L-a4",
+   "source_end": 446.6913011074066,
+   "writer_seconds": 12.892,
+   "attempts": [
+    {
+     "id": "lr-b11-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 1077.794516801834,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 946.7668879032135
+    },
+    {
+     "id": "lr-b11-L-a2",
+     "k": 2,
+     "start": 40.01333808898926,
+     "end": 701.4351887702942,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 612.1147329807281
+    },
+    {
+     "id": "lr-b11-L-a3",
+     "k": 3,
+     "start": 80.02980899810791,
+     "end": 531.0542750358582,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 461.4641377925873
+    },
+    {
+     "id": "lr-b11-L-a4",
+     "k": 4,
+     "start": 120.04311490058899,
+     "end": 446.6913011074066,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b11-L-a5",
+     "k": 5,
+     "start": 446.698499917984,
+     "end": 591.3422498703003,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 466.6461479663849
+    },
+    {
+     "id": "lr-b11-L-a6",
+     "k": 6,
+     "start": 531.0597417354584,
+     "end": 646.2669417858124,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 531.4732749462128
+    },
+    {
+     "id": "lr-b11-L-a7",
+     "k": 7,
+     "start": 591.3495638370514,
+     "end": 812.2853391170502,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 591.8367068767548
+    },
+    {
+     "id": "lr-b11-L-a8",
+     "k": 8,
+     "start": 646.2738127708435,
+     "end": 785.2755477428436,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 646.7199578285217
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b11-R",
+   "block": 11,
+   "arm": "round",
+   "seconds": 1437.411733865738,
+   "note_ready": 1033.3026716709137,
+   "source": "lr-b11-R-a1",
+   "source_end": 343.2426857948303,
+   "writer_seconds": 16.057,
+   "attempts": [
+    {
+     "id": "lr-b11-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 343.2426857948303,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b11-R-a2",
+     "k": 2,
+     "start": 40.020206689834595,
+     "end": 1017.242990732193,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b11-R-a3",
+     "k": 3,
+     "start": 80.0305438041687,
+     "end": 913.3221859931946,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b11-R-a4",
+     "k": 4,
+     "start": 120.04711985588074,
+     "end": 879.228209733963,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b11-R-a5",
+     "k": 5,
+     "start": 1033.3047819137573,
+     "end": 1147.8466458320618,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1033.8166608810425
+    },
+    {
+     "id": "lr-b11-R-a6",
+     "k": 6,
+     "start": 1073.3089017868042,
+     "end": 1185.4672429561615,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1073.6159019470215
+    },
+    {
+     "id": "lr-b11-R-a7",
+     "k": 7,
+     "start": 1113.3238320350647,
+     "end": 1219.0686008930206,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1113.6336069107056
+    },
+    {
+     "id": "lr-b11-R-a8",
+     "k": 8,
+     "start": 1153.3291850090027,
+     "end": 1437.411733865738,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1153.6816146373749
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b12-L",
+   "block": 12,
+   "arm": "on_finish",
+   "seconds": 1105.6058580875397,
+   "note_ready": 551.8434550762177,
+   "source": "lr-b12-L-a2",
+   "source_end": 537.3906161785126,
+   "writer_seconds": 14.454,
+   "attempts": [
+    {
+     "id": "lr-b12-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 665.4326043128967,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 561.5609259605408
+    },
+    {
+     "id": "lr-b12-L-a2",
+     "k": 2,
+     "start": 40.01372313499451,
+     "end": 537.3906161785126,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b12-L-a3",
+     "k": 3,
+     "start": 80.01966214179993,
+     "end": 1105.6058580875397,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 774.1112642288208
+    },
+    {
+     "id": "lr-b12-L-a4",
+     "k": 4,
+     "start": 120.03035235404968,
+     "end": 654.4061172008514,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 607.8949263095856
+    },
+    {
+     "id": "lr-b12-L-a5",
+     "k": 5,
+     "start": 537.398499250412,
+     "end": 640.8419332504272,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 552.1607961654663
+    },
+    {
+     "id": "lr-b12-L-a6",
+     "k": 6,
+     "start": 640.848738193512,
+     "end": 758.7571053504944,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 641.3382883071899
+    },
+    {
+     "id": "lr-b12-L-a7",
+     "k": 7,
+     "start": 680.8500051498413,
+     "end": 835.1097853183746,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 681.409294128418
+    },
+    {
+     "id": "lr-b12-L-a8",
+     "k": 8,
+     "start": 720.8572151660919,
+     "end": 948.5824062824249,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 721.2379760742188
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b12-R",
+   "block": 12,
+   "arm": "round",
+   "seconds": 1305.3044118881226,
+   "note_ready": 1000.8068919181824,
+   "source": "lr-b12-R-a2",
+   "source_end": 272.2716739177704,
+   "writer_seconds": 16.006,
+   "attempts": [
+    {
+     "id": "lr-b12-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 984.7954409122467,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b12-R-a2",
+     "k": 2,
+     "start": 40.011016845703125,
+     "end": 272.2716739177704,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b12-R-a3",
+     "k": 3,
+     "start": 80.02268075942993,
+     "end": 598.3549048900604,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b12-R-a4",
+     "k": 4,
+     "start": 120.03801488876343,
+     "end": 707.9401378631592,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b12-R-a5",
+     "k": 5,
+     "start": 1000.8093528747559,
+     "end": 1160.9316427707672,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1001.3876028060913
+    },
+    {
+     "id": "lr-b12-R-a6",
+     "k": 6,
+     "start": 1040.8230378627777,
+     "end": 1184.793361902237,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1041.226755142212
+    },
+    {
+     "id": "lr-b12-R-a7",
+     "k": 7,
+     "start": 1080.8326420783997,
+     "end": 1266.689190864563,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1081.2172558307648
+    },
+    {
+     "id": "lr-b12-R-a8",
+     "k": 8,
+     "start": 1120.8391869068146,
+     "end": 1305.3044118881226,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1121.2012159824371
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b13-L",
+   "block": 13,
+   "arm": "on_finish",
+   "seconds": 1336.487627029419,
+   "note_ready": 990.6300988197327,
+   "source": "lr-b13-L-a2",
+   "source_end": 977.0446009635925,
+   "writer_seconds": 13.586,
+   "attempts": [
+    {
+     "id": "lr-b13-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 767.371081829071,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b13-L-a2",
+     "k": 2,
+     "start": 40.013051986694336,
+     "end": 977.0446009635925,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b13-L-a3",
+     "k": 3,
+     "start": 80.0192379951477,
+     "end": 1157.1667938232422,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1006.3418560028076
+    },
+    {
+     "id": "lr-b13-L-a4",
+     "k": 4,
+     "start": 120.03214597702026,
+     "end": 1336.487627029419,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1236.5432591438293
+    },
+    {
+     "id": "lr-b13-L-a5",
+     "k": 5,
+     "start": 767.3787450790405,
+     "end": 1117.6730179786682,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1000.1613299846649
+    },
+    {
+     "id": "lr-b13-L-a6",
+     "k": 6,
+     "start": 977.053554058075,
+     "end": 1318.8935227394104,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 996.8794631958008
+    },
+    {
+     "id": "lr-b13-L-a7",
+     "k": 7,
+     "start": 1117.681735754013,
+     "end": 1259.2623300552368,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1118.1845920085907
+    },
+    {
+     "id": "lr-b13-L-a8",
+     "k": 8,
+     "start": 1157.6845479011536,
+     "end": 1319.4833431243896,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1158.113737821579
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b13-R",
+   "block": 13,
+   "arm": "round",
+   "seconds": 1064.1245069503784,
+   "note_ready": 788.5321118831635,
+   "source": "lr-b13-R-a2",
+   "source_end": 343.17473101615906,
+   "writer_seconds": 14.27,
+   "attempts": [
+    {
+     "id": "lr-b13-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 356.1501159667969,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b13-R-a2",
+     "k": 2,
+     "start": 40.00974798202515,
+     "end": 343.17473101615906,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b13-R-a3",
+     "k": 3,
+     "start": 80.02263307571411,
+     "end": 774.2624101638794,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b13-R-a4",
+     "k": 4,
+     "start": 120.03132200241089,
+     "end": 589.700963973999,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b13-R-a5",
+     "k": 5,
+     "start": 788.5344941616058,
+     "end": 903.6729559898376,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 789.0816249847412
+    },
+    {
+     "id": "lr-b13-R-a6",
+     "k": 6,
+     "start": 828.5416300296783,
+     "end": 944.4693689346313,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 828.9218971729279
+    },
+    {
+     "id": "lr-b13-R-a7",
+     "k": 7,
+     "start": 868.5532240867615,
+     "end": 1064.1245069503784,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 868.8845889568329
+    },
+    {
+     "id": "lr-b13-R-a8",
+     "k": 8,
+     "start": 908.5601110458374,
+     "end": 1016.4964940547943,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 908.9507439136505
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b14-L",
+   "block": 14,
+   "arm": "on_finish",
+   "seconds": 909.3039729595184,
+   "note_ready": 331.8604028224945,
+   "source": "lr-b14-L-a4",
+   "source_end": 300.4246289730072,
+   "writer_seconds": 31.437,
+   "attempts": [
+    {
+     "id": "lr-b14-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 452.70218992233276,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 366.9639689922333
+    },
+    {
+     "id": "lr-b14-L-a2",
+     "k": 2,
+     "start": 40.00572180747986,
+     "end": 546.3389849662781,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 393.30339884757996
+    },
+    {
+     "id": "lr-b14-L-a3",
+     "k": 3,
+     "start": 80.01134395599365,
+     "end": 909.3039729595184,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 819.2964417934418
+    },
+    {
+     "id": "lr-b14-L-a4",
+     "k": 4,
+     "start": 120.02715969085693,
+     "end": 300.4246289730072,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b14-L-a5",
+     "k": 5,
+     "start": 300.4811089038849,
+     "end": 471.4391498565674,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 336.9502327442169
+    },
+    {
+     "id": "lr-b14-L-a6",
+     "k": 6,
+     "start": 452.71026277542114,
+     "end": 566.6409728527069,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 453.13971304893494
+    },
+    {
+     "id": "lr-b14-L-a7",
+     "k": 7,
+     "start": 492.7209680080414,
+     "end": 611.9113128185272,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 493.0846207141876
+    },
+    {
+     "id": "lr-b14-L-a8",
+     "k": 8,
+     "start": 546.3468160629272,
+     "end": 764.0818870067596,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 546.8474988937378
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b14-R",
+   "block": 14,
+   "arm": "round",
+   "seconds": 3814.70866894722,
+   "note_ready": 2332.1050889492035,
+   "source": "lr-b14-R-a1",
+   "source_end": 920.4257090091705,
+   "writer_seconds": 15.934,
+   "attempts": [
+    {
+     "id": "lr-b14-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 920.4257090091705,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b14-R-a2",
+     "k": 2,
+     "start": 40.01619100570679,
+     "end": 435.8544068336487,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b14-R-a3",
+     "k": 3,
+     "start": 80.03054213523865,
+     "end": 1101.6417331695557,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b14-R-a4",
+     "k": 4,
+     "start": 120.0398199558258,
+     "end": 2316.1715219020844,
+     "status": "safety_ceiling",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b14-R-a5",
+     "k": 5,
+     "start": 2332.107640981674,
+     "end": 3235.5583939552307,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 2332.9452028274536
+    },
+    {
+     "id": "lr-b14-R-a6",
+     "k": 6,
+     "start": 2372.1230289936066,
+     "end": 3814.70866894722,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 2372.4809651374817
+    },
+    {
+     "id": "lr-b14-R-a7",
+     "k": 7,
+     "start": 2412.130049943924,
+     "end": 3466.2310950756073,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 2412.506600856781
+    },
+    {
+     "id": "lr-b14-R-a8",
+     "k": 8,
+     "start": 2452.14222574234,
+     "end": 3779.271344900131,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 2452.5058948993683
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b15-L",
+   "block": 15,
+   "arm": "on_finish",
+   "seconds": 833.792876958847,
+   "note_ready": 435.6728079319,
+   "source": "lr-b15-L-a2",
+   "source_end": 421.7723038196564,
+   "writer_seconds": 13.902,
+   "attempts": [
+    {
+     "id": "lr-b15-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 656.4812469482422,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 570.061362028122
+    },
+    {
+     "id": "lr-b15-L-a2",
+     "k": 2,
+     "start": 40.009445905685425,
+     "end": 421.7723038196564,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b15-L-a3",
+     "k": 3,
+     "start": 80.02150893211365,
+     "end": 833.792876958847,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 742.4355688095093
+    },
+    {
+     "id": "lr-b15-L-a4",
+     "k": 4,
+     "start": 120.03385281562805,
+     "end": 540.317939043045,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 439.1697521209717
+    },
+    {
+     "id": "lr-b15-L-a5",
+     "k": 5,
+     "start": 421.78053307533264,
+     "end": 534.6852610111237,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 444.0921359062195
+    },
+    {
+     "id": "lr-b15-L-a6",
+     "k": 6,
+     "start": 534.6906409263611,
+     "end": 650.3965120315552,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 535.194097995758
+    },
+    {
+     "id": "lr-b15-L-a7",
+     "k": 7,
+     "start": 574.6978387832642,
+     "end": 717.0854549407959,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 575.0585248470306
+    },
+    {
+     "id": "lr-b15-L-a8",
+     "k": 8,
+     "start": 650.4034550189972,
+     "end": 812.7502570152283,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 650.8222258090973
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b15-R",
+   "block": 15,
+   "arm": "round",
+   "seconds": 3718.6709270477295,
+   "note_ready": 1945.6545989513397,
+   "source": "lr-b15-R-a3",
+   "source_end": 332.73176980018616,
+   "writer_seconds": 14.487,
+   "attempts": [
+    {
+     "id": "lr-b15-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 683.1597149372101,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b15-R-a2",
+     "k": 2,
+     "start": 40.0089898109436,
+     "end": 803.5530281066895,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b15-R-a3",
+     "k": 3,
+     "start": 80.02075171470642,
+     "end": 332.73176980018616,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b15-R-a4",
+     "k": 4,
+     "start": 120.02613496780396,
+     "end": 1931.168694972992,
+     "status": "safety_ceiling",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b15-R-a5",
+     "k": 5,
+     "start": 1945.6567821502686,
+     "end": 2067.480236053467,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1946.2573928833008
+    },
+    {
+     "id": "lr-b15-R-a6",
+     "k": 6,
+     "start": 1985.6662619113922,
+     "end": 2112.80140376091,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1985.9861698150635
+    },
+    {
+     "id": "lr-b15-R-a7",
+     "k": 7,
+     "start": 2025.6757040023804,
+     "end": 2802.55153298378,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 2026.0161068439484
+    },
+    {
+     "id": "lr-b15-R-a8",
+     "k": 8,
+     "start": 2065.6847989559174,
+     "end": 3718.6709270477295,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 2066.013658761978
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b16-L",
+   "block": 16,
+   "arm": "on_finish",
+   "seconds": 722.0355498790741,
+   "note_ready": 413.43581891059875,
+   "source": "lr-b16-L-a3",
+   "source_end": 399.44197392463684,
+   "writer_seconds": 13.995,
+   "attempts": [
+    {
+     "id": "lr-b16-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 603.3626070022583,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 502.2193088531494
+    },
+    {
+     "id": "lr-b16-L-a2",
+     "k": 2,
+     "start": 40.015968799591064,
+     "end": 522.801992893219,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 423.6423227787018
+    },
+    {
+     "id": "lr-b16-L-a3",
+     "k": 3,
+     "start": 80.02926683425903,
+     "end": 399.44197392463684,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b16-L-a4",
+     "k": 4,
+     "start": 120.03834891319275,
+     "end": 524.5323619842529,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 416.8941717147827
+    },
+    {
+     "id": "lr-b16-L-a5",
+     "k": 5,
+     "start": 399.44877099990845,
+     "end": 528.4499869346619,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 419.6496648788452
+    },
+    {
+     "id": "lr-b16-L-a6",
+     "k": 6,
+     "start": 522.8077528476715,
+     "end": 661.4895830154419,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 523.1912968158722
+    },
+    {
+     "id": "lr-b16-L-a7",
+     "k": 7,
+     "start": 562.8169069290161,
+     "end": 722.0355498790741,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 563.3228888511658
+    },
+    {
+     "id": "lr-b16-L-a8",
+     "k": 8,
+     "start": 602.8216788768768,
+     "end": 694.2211828231812,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 603.128170967102
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b16-R",
+   "block": 16,
+   "arm": "round",
+   "seconds": 1448.7318241596222,
+   "note_ready": 1196.1448061466217,
+   "source": "lr-b16-R-a4",
+   "source_end": 429.0388698577881,
+   "writer_seconds": 9.63,
+   "attempts": [
+    {
+     "id": "lr-b16-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 562.113893032074,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b16-R-a2",
+     "k": 2,
+     "start": 40.01234292984009,
+     "end": 1077.30876994133,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b16-R-a3",
+     "k": 3,
+     "start": 80.02080821990967,
+     "end": 1186.512748003006,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b16-R-a4",
+     "k": 4,
+     "start": 120.03420305252075,
+     "end": 429.0388698577881,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b16-R-a5",
+     "k": 5,
+     "start": 1196.1468579769135,
+     "end": 1336.9042768478394,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1196.5757789611816
+    },
+    {
+     "id": "lr-b16-R-a6",
+     "k": 6,
+     "start": 1236.159511089325,
+     "end": 1339.6632208824158,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1236.5014131069183
+    },
+    {
+     "id": "lr-b16-R-a7",
+     "k": 7,
+     "start": 1276.1696360111237,
+     "end": 1394.8154878616333,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1276.5213160514832
+    },
+    {
+     "id": "lr-b16-R-a8",
+     "k": 8,
+     "start": 1316.1833341121674,
+     "end": 1448.7318241596222,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1316.5063960552216
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b17-L",
+   "block": 17,
+   "arm": "on_finish",
+   "seconds": 636.2164580821991,
+   "note_ready": 305.14652705192566,
+   "source": "lr-b17-L-a2",
+   "source_end": 292.47702503204346,
+   "writer_seconds": 12.67,
+   "attempts": [
+    {
+     "id": "lr-b17-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 240.78293895721436,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b17-L-a2",
+     "k": 2,
+     "start": 40.01247596740723,
+     "end": 292.47702503204346,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b17-L-a3",
+     "k": 3,
+     "start": 80.0267059803009,
+     "end": 509.35261702537537,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 386.21932888031006
+    },
+    {
+     "id": "lr-b17-L-a4",
+     "k": 4,
+     "start": 120.041100025177,
+     "end": 404.3949120044708,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 309.4718029499054
+    },
+    {
+     "id": "lr-b17-L-a5",
+     "k": 5,
+     "start": 240.79338312149048,
+     "end": 460.0765779018402,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 320.96297788619995
+    },
+    {
+     "id": "lr-b17-L-a6",
+     "k": 6,
+     "start": 292.48425102233887,
+     "end": 435.4350140094757,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 306.01473808288574
+    },
+    {
+     "id": "lr-b17-L-a7",
+     "k": 7,
+     "start": 404.4015519618988,
+     "end": 495.0729911327362,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 404.819650888443
+    },
+    {
+     "id": "lr-b17-L-a8",
+     "k": 8,
+     "start": 444.40341806411743,
+     "end": 636.2164580821991,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 444.82550382614136
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b17-R",
+   "block": 17,
+   "arm": "round",
+   "seconds": 2027.7871763706207,
+   "note_ready": 1676.0606002807617,
+   "source": "lr-b17-R-a4",
+   "source_end": 482.93963718414307,
+   "writer_seconds": 17.602,
+   "attempts": [
+    {
+     "id": "lr-b17-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 522.0191292762756,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b17-R-a2",
+     "k": 2,
+     "start": 40.01217818260193,
+     "end": 1658.458680152893,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b17-R-a3",
+     "k": 3,
+     "start": 80.02702808380127,
+     "end": 876.4034371376038,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b17-R-a4",
+     "k": 4,
+     "start": 120.03625130653381,
+     "end": 482.93963718414307,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b17-R-a5",
+     "k": 5,
+     "start": 1676.0623152256012,
+     "end": 1786.111887216568,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1676.3905572891235
+    },
+    {
+     "id": "lr-b17-R-a6",
+     "k": 6,
+     "start": 1716.0768592357635,
+     "end": 2027.7871763706207,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1716.40593624115
+    },
+    {
+     "id": "lr-b17-R-a7",
+     "k": 7,
+     "start": 1756.0857694149017,
+     "end": 1875.294250011444,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1756.3852081298828
+    },
+    {
+     "id": "lr-b17-R-a8",
+     "k": 8,
+     "start": 1796.0874559879303,
+     "end": 1891.1645193099976,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1796.565335035324
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b18-L",
+   "block": 18,
+   "arm": "on_finish",
+   "seconds": 688.813462972641,
+   "note_ready": 451.7056622505188,
+   "source": "lr-b18-L-a2",
+   "source_end": 438.69545435905457,
+   "writer_seconds": 13.011,
+   "attempts": [
+    {
+     "id": "lr-b18-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 524.686103105545,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 456.16947507858276
+    },
+    {
+     "id": "lr-b18-L-a2",
+     "k": 2,
+     "start": 40.01046133041382,
+     "end": 438.69545435905457,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b18-L-a3",
+     "k": 3,
+     "start": 80.02092409133911,
+     "end": 655.6391460895538,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 524.3461871147156
+    },
+    {
+     "id": "lr-b18-L-a4",
+     "k": 4,
+     "start": 120.02830529212952,
+     "end": 477.12048625946045,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b18-L-a5",
+     "k": 5,
+     "start": 438.70264506340027,
+     "end": 562.0715730190277,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 460.1107110977173
+    },
+    {
+     "id": "lr-b18-L-a6",
+     "k": 6,
+     "start": 478.7091751098633,
+     "end": 573.257805109024,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 479.05498695373535
+    },
+    {
+     "id": "lr-b18-L-a7",
+     "k": 7,
+     "start": 524.6915221214294,
+     "end": 665.696456193924,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 530.4714303016663
+    },
+    {
+     "id": "lr-b18-L-a8",
+     "k": 8,
+     "start": 564.6986570358276,
+     "end": 688.813462972641,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 565.0387823581696
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b18-R",
+   "block": 18,
+   "arm": "round",
+   "seconds": 3039.654927968979,
+   "note_ready": 1155.5546271800995,
+   "source": "lr-b18-R-a2",
+   "source_end": 481.8105049133301,
+   "writer_seconds": 14.844,
+   "attempts": [
+    {
+     "id": "lr-b18-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 1140.7106230258942,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b18-R-a2",
+     "k": 2,
+     "start": 40.006290912628174,
+     "end": 481.8105049133301,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b18-R-a3",
+     "k": 3,
+     "start": 80.02984595298767,
+     "end": 961.0880169868469,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b18-R-a4",
+     "k": 4,
+     "start": 120.04419207572937,
+     "end": 605.6505260467529,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b18-R-a5",
+     "k": 5,
+     "start": 1155.5562272071838,
+     "end": 2164.4391717910767,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 1156.109069108963
+    },
+    {
+     "id": "lr-b18-R-a6",
+     "k": 6,
+     "start": 1195.5701310634613,
+     "end": 1987.8648319244385,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 1197.1188170909882
+    },
+    {
+     "id": "lr-b18-R-a7",
+     "k": 7,
+     "start": 1235.5773561000824,
+     "end": 3039.654927968979,
+     "status": "safety_ceiling",
+     "success": 1.0,
+     "note_seen": 1236.0020689964294
+    },
+    {
+     "id": "lr-b18-R-a8",
+     "k": 8,
+     "start": 1275.583848953247,
+     "end": 2888.817197084427,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1275.9767260551453
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b19-L",
+   "block": 19,
+   "arm": "on_finish",
+   "seconds": 1194.896589756012,
+   "note_ready": 975.7385859489441,
+   "source": "lr-b19-L-a2",
+   "source_end": 963.1819908618927,
+   "writer_seconds": 12.557,
+   "attempts": [
+    {
+     "id": "lr-b19-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 294.18811798095703,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b19-L-a2",
+     "k": 2,
+     "start": 40.00944185256958,
+     "end": 963.1819908618927,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b19-L-a3",
+     "k": 3,
+     "start": 80.02283811569214,
+     "end": 487.33429288864136,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b19-L-a4",
+     "k": 4,
+     "start": 120.02955794334412,
+     "end": 413.40981793403625,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b19-L-a5",
+     "k": 5,
+     "start": 294.1937758922577,
+     "end": 1105.9083459377289,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 991.4025857448578
+    },
+    {
+     "id": "lr-b19-L-a6",
+     "k": 6,
+     "start": 413.4160330295563,
+     "end": 1033.9636099338531,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b19-L-a7",
+     "k": 7,
+     "start": 487.34050488471985,
+     "end": 1180.6661849021912,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1008.8802978992462
+    },
+    {
+     "id": "lr-b19-L-a8",
+     "k": 8,
+     "start": 963.1888918876648,
+     "end": 1194.896589756012,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 984.3856949806213
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b19-R",
+   "block": 19,
+   "arm": "round",
+   "seconds": 1096.1208691596985,
+   "note_ready": 855.860719203949,
+   "source": "lr-b19-R-a1",
+   "source_end": 214.95643520355225,
+   "writer_seconds": 11.895,
+   "attempts": [
+    {
+     "id": "lr-b19-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 214.95643520355225,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b19-R-a2",
+     "k": 2,
+     "start": 40.013405323028564,
+     "end": 353.7440240383148,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b19-R-a3",
+     "k": 3,
+     "start": 80.02927327156067,
+     "end": 843.9663321971893,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b19-R-a4",
+     "k": 4,
+     "start": 120.04462122917175,
+     "end": 644.2652070522308,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b19-R-a5",
+     "k": 5,
+     "start": 855.8629131317139,
+     "end": 1021.9960751533508,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 856.3860530853271
+    },
+    {
+     "id": "lr-b19-R-a6",
+     "k": 6,
+     "start": 895.8705563545227,
+     "end": 1063.2557392120361,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 896.2248792648315
+    },
+    {
+     "id": "lr-b19-R-a7",
+     "k": 7,
+     "start": 935.8824870586395,
+     "end": 1086.1194801330566,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 936.210568189621
+    },
+    {
+     "id": "lr-b19-R-a8",
+     "k": 8,
+     "start": 975.8857901096344,
+     "end": 1096.1208691596985,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 976.2866370677948
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b20-L",
+   "block": 20,
+   "arm": "on_finish",
+   "seconds": 1252.6606249809265,
+   "note_ready": 563.2183029651642,
+   "source": "lr-b20-L-a6",
+   "source_end": 552.4314501285553,
+   "writer_seconds": 10.787,
+   "attempts": [
+    {
+     "id": "lr-b20-L-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 351.8345699310303,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b20-L-a2",
+     "k": 2,
+     "start": 40.00645303726196,
+     "end": 387.77450013160706,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b20-L-a3",
+     "k": 3,
+     "start": 80.0137870311737,
+     "end": 617.4689540863037,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 574.7756688594818
+    },
+    {
+     "id": "lr-b20-L-a4",
+     "k": 4,
+     "start": 120.03003215789795,
+     "end": 1252.6606249809265,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1098.1408958435059
+    },
+    {
+     "id": "lr-b20-L-a5",
+     "k": 5,
+     "start": 351.8494141101837,
+     "end": 753.2367749214172,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 627.5728120803833
+    },
+    {
+     "id": "lr-b20-L-a6",
+     "k": 6,
+     "start": 391.8646249771118,
+     "end": 552.4314501285553,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b20-L-a7",
+     "k": 7,
+     "start": 552.4388720989227,
+     "end": 665.4394528865814,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 573.5851330757141
+    },
+    {
+     "id": "lr-b20-L-a8",
+     "k": 8,
+     "start": 617.4753668308258,
+     "end": 731.8139009475708,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 617.896418094635
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "medium",
+   "run": "opus-live-round1",
+   "group": "lr-b20-R",
+   "block": 20,
+   "arm": "round",
+   "seconds": 1003.7899949550629,
+   "note_ready": 601.0241048336029,
+   "source": "lr-b20-R-a1",
+   "source_end": 249.35542392730713,
+   "writer_seconds": 13.093,
+   "attempts": [
+    {
+     "id": "lr-b20-R-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 249.35542392730713,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b20-R-a2",
+     "k": 2,
+     "start": 40.009936809539795,
+     "end": 587.9281139373779,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b20-R-a3",
+     "k": 3,
+     "start": 80.01754069328308,
+     "end": 386.07553577423096,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b20-R-a4",
+     "k": 4,
+     "start": 120.029061794281,
+     "end": 519.8152129650116,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "lr-b20-R-a5",
+     "k": 5,
+     "start": 601.0265049934387,
+     "end": 767.548348903656,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 601.5664420127869
+    },
+    {
+     "id": "lr-b20-R-a6",
+     "k": 6,
+     "start": 641.0428726673126,
+     "end": 760.473977804184,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 641.3882460594177
+    },
+    {
+     "id": "lr-b20-R-a7",
+     "k": 7,
+     "start": 681.0488269329071,
+     "end": 822.645171880722,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 681.3909509181976
+    },
+    {
+     "id": "lr-b20-R-a8",
+     "k": 8,
+     "start": 721.052622795105,
+     "end": 1003.7899949550629,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 721.384449005127
+    }
+   ],
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched6",
+   "group": "b02-of",
+   "block": 2,
+   "arm": "on_finish",
+   "seconds": 660.9353730678558,
+   "note_ready": 362.8847107887268,
+   "source": "b02-of-a2",
+   "source_end": 348.9663088321686,
+   "writer_seconds": 13.919,
+   "attempts": [
+    {
+     "id": "b02-of-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 598.3565199375153,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 453.98809790611267
+    },
+    {
+     "id": "b02-of-a2",
+     "k": 2,
+     "start": 40.00481677055359,
+     "end": 348.9663088321686,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-of-a3",
+     "k": 3,
+     "start": 80.01824688911438,
+     "end": 490.142963886261,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 369.41562485694885
+    },
+    {
+     "id": "b02-of-a4",
+     "k": 4,
+     "start": 120.02204990386963,
+     "end": 351.9179918766022,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-of-a5",
+     "k": 5,
+     "start": 348.96994400024414,
+     "end": 476.86378598213196,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 369.3444399833679
+    },
+    {
+     "id": "b02-of-a6",
+     "k": 6,
+     "start": 388.9736349582672,
+     "end": 595.0325570106506,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 389.27340388298035
+    },
+    {
+     "id": "b02-of-a7",
+     "k": 7,
+     "start": 476.8681089878082,
+     "end": 579.8380327224731,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 477.2244939804077
+    },
+    {
+     "id": "b02-of-a8",
+     "k": 8,
+     "start": 516.8748259544373,
+     "end": 660.9353730678558,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 517.2401359081268
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched6",
+   "group": "b02-rd",
+   "block": 2,
+   "arm": "round",
+   "seconds": 2460.6474719047546,
+   "note_ready": null,
+   "source": null,
+   "source_end": null,
+   "writer_seconds": null,
+   "attempts": [
+    {
+     "id": "b02-rd-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 945.7437288761139,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a2",
+     "k": 2,
+     "start": 40.003480672836304,
+     "end": 728.8003678321838,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a3",
+     "k": 3,
+     "start": 80.00774765014648,
+     "end": 1516.7208669185638,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a4",
+     "k": 4,
+     "start": 120.06014585494995,
+     "end": 1069.6005609035492,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a5",
+     "k": 5,
+     "start": 1516.728132724762,
+     "end": 2079.6549487113953,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a6",
+     "k": 6,
+     "start": 1556.7362089157104,
+     "end": 2460.6474719047546,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a7",
+     "k": 7,
+     "start": 1596.746367931366,
+     "end": 1988.07284283638,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a8",
+     "k": 8,
+     "start": 1636.7590477466583,
+     "end": 2135.1513588428497,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b05-of",
+   "block": 5,
+   "arm": "on_finish",
+   "seconds": 635.2913861274719,
+   "note_ready": 330.2537000179291,
+   "source": "b05-of-a4",
+   "source_end": 318.3378870487213,
+   "writer_seconds": 11.916,
+   "attempts": [
+    {
+     "id": "b05-of-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 505.26238203048706,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 410.8301272392273
+    },
+    {
+     "id": "b05-of-a2",
+     "k": 2,
+     "start": 40.01218605041504,
+     "end": 322.6030521392822,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b05-of-a3",
+     "k": 3,
+     "start": 80.01474714279175,
+     "end": 497.0872051715851,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 368.72343492507935
+    },
+    {
+     "id": "b05-of-a4",
+     "k": 4,
+     "start": 120.02053308486938,
+     "end": 318.3378870487213,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b05-of-a5",
+     "k": 5,
+     "start": 318.3423261642456,
+     "end": 418.185555934906,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 342.0895700454712
+    },
+    {
+     "id": "b05-of-a6",
+     "k": 6,
+     "start": 358.3489909172058,
+     "end": 494.53545331954956,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 358.6528739929199
+    },
+    {
+     "id": "b05-of-a7",
+     "k": 7,
+     "start": 418.1891191005707,
+     "end": 635.2913861274719,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 418.59405422210693
+    },
+    {
+     "id": "b05-of-a8",
+     "k": 8,
+     "start": 494.5387980937958,
+     "end": 615.3050220012665,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 494.93683314323425
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b05-lv",
+   "block": 5,
+   "arm": "live",
+   "seconds": 556.6438241004944,
+   "note_ready": 225.32643914222717,
+   "source": "b05-lv-a1",
+   "source_end": 213.8440010547638,
+   "writer_seconds": 11.483,
+   "attempts": [
+    {
+     "id": "b05-lv-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 213.8440010547638,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b05-lv-a2",
+     "k": 2,
+     "start": 40.01064896583557,
+     "end": 304.53765392303467,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 227.4824140071869
+    },
+    {
+     "id": "b05-lv-a3",
+     "k": 3,
+     "start": 80.01703906059265,
+     "end": 271.85519003868103,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 235.5393090248108
+    },
+    {
+     "id": "b05-lv-a4",
+     "k": 4,
+     "start": 120.02815985679626,
+     "end": 556.6438241004944,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 235.46414399147034
+    },
+    {
+     "id": "b05-lv-a5",
+     "k": 5,
+     "start": 213.8484330177307,
+     "end": 428.4953441619873,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 234.2428240776062
+    },
+    {
+     "id": "b05-lv-a6",
+     "k": 6,
+     "start": 271.8590350151062,
+     "end": 393.503937959671,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 272.2354311943054
+    },
+    {
+     "id": "b05-lv-a7",
+     "k": 7,
+     "start": 311.8620300292969,
+     "end": 417.0039038658142,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 312.2175929546356
+    },
+    {
+     "id": "b05-lv-a8",
+     "k": 8,
+     "start": 393.50830602645874,
+     "end": 524.833820104599,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 393.9178800582886
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b05-rd",
+   "block": 5,
+   "arm": "round",
+   "seconds": 2312.479048013687,
+   "note_ready": 2324.773845911026,
+   "source": "b05-rd-a5",
+   "source_end": 1641.978621006012,
+   "writer_seconds": 12.289,
+   "attempts": [
+    {
+     "id": "b05-rd-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 1038.1879098415375,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b05-rd-a2",
+     "k": 2,
+     "start": 40.006377935409546,
+     "end": 1249.2311911582947,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b05-rd-a3",
+     "k": 3,
+     "start": 80.01047396659851,
+     "end": 952.3541340827942,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b05-rd-a4",
+     "k": 4,
+     "start": 120.01606893539429,
+     "end": 1287.3324019908905,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b05-rd-a5",
+     "k": 5,
+     "start": 1287.3387908935547,
+     "end": 1641.978621006012,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b05-rd-a6",
+     "k": 6,
+     "start": 1327.3515977859497,
+     "end": 1775.7248749732971,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b05-rd-a7",
+     "k": 7,
+     "start": 1367.3567340373993,
+     "end": 1838.5090959072113,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b05-rd-a8",
+     "k": 8,
+     "start": 1407.3659229278564,
+     "end": 2312.479048013687,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b06-of",
+   "block": 6,
+   "arm": "on_finish",
+   "seconds": 709.953665971756,
+   "note_ready": 374.33896017074585,
+   "source": "b06-of-a3",
+   "source_end": 362.0157399177551,
+   "writer_seconds": 12.324,
+   "attempts": [
+    {
+     "id": "b06-of-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 499.3902509212494,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 397.3673598766327
+    },
+    {
+     "id": "b06-of-a2",
+     "k": 2,
+     "start": 40.013630867004395,
+     "end": 464.2409710884094,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 380.6308720111847
+    },
+    {
+     "id": "b06-of-a3",
+     "k": 3,
+     "start": 80.02764797210693,
+     "end": 362.0157399177551,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b06-of-a4",
+     "k": 4,
+     "start": 120.03405213356018,
+     "end": 450.5929238796234,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 381.61292791366577
+    },
+    {
+     "id": "b06-of-a5",
+     "k": 5,
+     "start": 362.01984786987305,
+     "end": 498.5760681629181,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 393.6537170410156
+    },
+    {
+     "id": "b06-of-a6",
+     "k": 6,
+     "start": 450.59771704673767,
+     "end": 709.953665971756,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 451.06286096572876
+    },
+    {
+     "id": "b06-of-a7",
+     "k": 7,
+     "start": 490.6054677963257,
+     "end": 620.84299492836,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 490.9244210720062
+    },
+    {
+     "id": "b06-of-a8",
+     "k": 8,
+     "start": 530.6172180175781,
+     "end": 692.0889530181885,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 530.9913651943207
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b06-lv",
+   "block": 6,
+   "arm": "live",
+   "seconds": 1297.0282139778137,
+   "note_ready": 663.4637579917908,
+   "source": "b06-lv-a6",
+   "source_end": 651.2884120941162,
+   "writer_seconds": 12.176,
+   "attempts": [
+    {
+     "id": "b06-lv-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 388.61603713035583,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b06-lv-a2",
+     "k": 2,
+     "start": 40.012629985809326,
+     "end": 277.3432228565216,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b06-lv-a3",
+     "k": 3,
+     "start": 80.02564191818237,
+     "end": 870.6592819690704,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 728.9891581535339
+    },
+    {
+     "id": "b06-lv-a4",
+     "k": 4,
+     "start": 120.03914904594421,
+     "end": 884.257178068161,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 663.8646030426025
+    },
+    {
+     "id": "b06-lv-a5",
+     "k": 5,
+     "start": 277.35219287872314,
+     "end": 620.5091869831085,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b06-lv-a6",
+     "k": 6,
+     "start": 388.62020087242126,
+     "end": 651.2884120941162,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b06-lv-a7",
+     "k": 7,
+     "start": 620.5124719142914,
+     "end": 839.4094240665436,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 667.8741281032562
+    },
+    {
+     "id": "b06-lv-a8",
+     "k": 8,
+     "start": 660.5234117507935,
+     "end": 1297.0282139778137,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 668.0225100517273
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b06-rd",
+   "block": 6,
+   "arm": "round",
+   "seconds": 1959.2719149589539,
+   "note_ready": 1684.1792089939117,
+   "source": "b06-rd-a2",
+   "source_end": 328.133269071579,
+   "writer_seconds": 16.367,
+   "attempts": [
+    {
+     "id": "b06-rd-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 1182.1970388889313,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b06-rd-a2",
+     "k": 2,
+     "start": 40.01269006729126,
+     "end": 328.133269071579,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b06-rd-a3",
+     "k": 3,
+     "start": 80.02619814872742,
+     "end": 1667.8139190673828,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b06-rd-a4",
+     "k": 4,
+     "start": 120.04000115394592,
+     "end": 463.3334650993347,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b06-rd-a5",
+     "k": 5,
+     "start": 1684.182639837265,
+     "end": 1959.2719149589539,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1684.4919729232788
+    },
+    {
+     "id": "b06-rd-a6",
+     "k": 6,
+     "start": 1724.1930718421936,
+     "end": 1849.2031779289246,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1724.5187129974365
+    },
+    {
+     "id": "b06-rd-a7",
+     "k": 7,
+     "start": 1764.1990659236908,
+     "end": 1949.0587470531464,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1764.5153560638428
+    },
+    {
+     "id": "b06-rd-a8",
+     "k": 8,
+     "start": 1804.211863040924,
+     "end": 1943.98628616333,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1804.526316165924
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b07-of",
+   "block": 7,
+   "arm": "on_finish",
+   "seconds": 872.7427852153778,
+   "note_ready": 224.7173252105713,
+   "source": "b07-of-a1",
+   "source_end": 214.84045910835266,
+   "writer_seconds": 9.877,
+   "attempts": [
+    {
+     "id": "b07-of-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 214.84045910835266,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b07-of-a2",
+     "k": 2,
+     "start": 40.00921988487244,
+     "end": 312.1833691596985,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 233.9376871585846
+    },
+    {
+     "id": "b07-of-a3",
+     "k": 3,
+     "start": 80.01638793945312,
+     "end": 858.487850189209,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 758.0580010414124
+    },
+    {
+     "id": "b07-of-a4",
+     "k": 4,
+     "start": 120.02017998695374,
+     "end": 344.81202483177185,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 228.76450204849243
+    },
+    {
+     "id": "b07-of-a5",
+     "k": 5,
+     "start": 214.84488201141357,
+     "end": 331.5270709991455,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 225.0306260585785
+    },
+    {
+     "id": "b07-of-a6",
+     "k": 6,
+     "start": 312.1876480579376,
+     "end": 458.3818771839142,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 312.6220061779022
+    },
+    {
+     "id": "b07-of-a7",
+     "k": 7,
+     "start": 352.18917894363403,
+     "end": 481.4859070777893,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 352.5695090293884
+    },
+    {
+     "id": "b07-of-a8",
+     "k": 8,
+     "start": 392.19914722442627,
+     "end": 872.7427852153778,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 392.5061650276184
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b07-lv",
+   "block": 7,
+   "arm": "live",
+   "seconds": 934.221935749054,
+   "note_ready": 374.79770398139954,
+   "source": "b07-lv-a2",
+   "source_end": 365.130756855011,
+   "writer_seconds": 9.667,
+   "attempts": [
+    {
+     "id": "b07-lv-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 516.8021318912506,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 380.8715319633484
+    },
+    {
+     "id": "b07-lv-a2",
+     "k": 2,
+     "start": 40.00436568260193,
+     "end": 365.130756855011,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b07-lv-a3",
+     "k": 3,
+     "start": 80.01648187637329,
+     "end": 934.221935749054,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 866.2692227363586
+    },
+    {
+     "id": "b07-lv-a4",
+     "k": 4,
+     "start": 120.02255582809448,
+     "end": 469.2112157344818,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 380.14500093460083
+    },
+    {
+     "id": "b07-lv-a5",
+     "k": 5,
+     "start": 365.13494181632996,
+     "end": 485.9926426410675,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 387.8986349105835
+    },
+    {
+     "id": "b07-lv-a6",
+     "k": 6,
+     "start": 469.2151837348938,
+     "end": 605.9759917259216,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 469.60060691833496
+    },
+    {
+     "id": "b07-lv-a7",
+     "k": 7,
+     "start": 509.2263460159302,
+     "end": 632.4958028793335,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 509.5227358341217
+    },
+    {
+     "id": "b07-lv-a8",
+     "k": 8,
+     "start": 549.2294189929962,
+     "end": 670.68319272995,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 549.5309460163116
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b07-rd",
+   "block": 7,
+   "arm": "round",
+   "seconds": 3252.1732988357544,
+   "note_ready": 3266.814143896103,
+   "source": "b07-rd-a8",
+   "source_end": 2526.6914699077606,
+   "writer_seconds": 14.636,
+   "attempts": [
+    {
+     "id": "b07-rd-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 1113.5273716449738,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b07-rd-a2",
+     "k": 2,
+     "start": 40.012709856033325,
+     "end": 612.1992268562317,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b07-rd-a3",
+     "k": 3,
+     "start": 80.02404570579529,
+     "end": 2033.007943868637,
+     "status": "safety_ceiling",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b07-rd-a4",
+     "k": 4,
+     "start": 120.03649592399597,
+     "end": 718.3728547096252,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b07-rd-a5",
+     "k": 5,
+     "start": 2033.0116748809814,
+     "end": 2960.6950027942657,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b07-rd-a6",
+     "k": 6,
+     "start": 2073.024391889572,
+     "end": 2239.8363769054413,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b07-rd-a7",
+     "k": 7,
+     "start": 2113.031008005142,
+     "end": 3252.1732988357544,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b07-rd-a8",
+     "k": 8,
+     "start": 2153.0414488315582,
+     "end": 2526.6914699077606,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b08-of",
+   "block": 8,
+   "arm": "on_finish",
+   "seconds": 1464.4120121002197,
+   "note_ready": 329.1941421031952,
+   "source": "b08-of-a1",
+   "source_end": 316.35557413101196,
+   "writer_seconds": 12.839,
+   "attempts": [
+    {
+     "id": "b08-of-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 316.35557413101196,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b08-of-a2",
+     "k": 2,
+     "start": 40.010318994522095,
+     "end": 1167.522229194641,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 343.37673711776733
+    },
+    {
+     "id": "b08-of-a3",
+     "k": 3,
+     "start": 80.02290606498718,
+     "end": 501.291463136673,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 410.9902648925781
+    },
+    {
+     "id": "b08-of-a4",
+     "k": 4,
+     "start": 120.03056693077087,
+     "end": 667.734148979187,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 345.13235807418823
+    },
+    {
+     "id": "b08-of-a5",
+     "k": 5,
+     "start": 316.3608920574188,
+     "end": 518.8361220359802,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 336.26930499076843
+    },
+    {
+     "id": "b08-of-a6",
+     "k": 6,
+     "start": 501.29508900642395,
+     "end": 1464.4120121002197,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": 501.69930505752563
+    },
+    {
+     "id": "b08-of-a7",
+     "k": 7,
+     "start": 541.305624961853,
+     "end": 1085.3652439117432,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 541.6266310214996
+    },
+    {
+     "id": "b08-of-a8",
+     "k": 8,
+     "start": 667.7428441047668,
+     "end": 1189.9644181728363,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 668.1601870059967
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b08-lv",
+   "block": 8,
+   "arm": "live",
+   "seconds": 530.0881009101868,
+   "note_ready": 251.99381685256958,
+   "source": "b08-lv-a1",
+   "source_end": 234.68887209892273,
+   "writer_seconds": 17.306,
+   "attempts": [
+    {
+     "id": "b08-lv-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 234.68887209892273,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b08-lv-a2",
+     "k": 2,
+     "start": 40.01384091377258,
+     "end": 464.90095591545105,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 291.6986620426178
+    },
+    {
+     "id": "b08-lv-a3",
+     "k": 3,
+     "start": 80.02502608299255,
+     "end": 401.31092596054077,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 258.21322989463806
+    },
+    {
+     "id": "b08-lv-a4",
+     "k": 4,
+     "start": 120.02652287483215,
+     "end": 305.20146107673645,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 253.61302995681763
+    },
+    {
+     "id": "b08-lv-a5",
+     "k": 5,
+     "start": 234.69432997703552,
+     "end": 328.98350286483765,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 252.45161294937134
+    },
+    {
+     "id": "b08-lv-a6",
+     "k": 6,
+     "start": 305.20521306991577,
+     "end": 436.65803599357605,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 305.6172640323639
+    },
+    {
+     "id": "b08-lv-a7",
+     "k": 7,
+     "start": 345.20590901374817,
+     "end": 442.49699687957764,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 345.58365178108215
+    },
+    {
+     "id": "b08-lv-a8",
+     "k": 8,
+     "start": 401.31545996665955,
+     "end": 530.0881009101868,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 401.68237495422363
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched9",
+   "group": "b08-rd",
+   "block": 8,
+   "arm": "round",
+   "seconds": 1830.7469918727875,
+   "note_ready": 1550.3398101329803,
+   "source": "b08-rd-a3",
+   "source_end": 318.8924307823181,
+   "writer_seconds": 13.621,
+   "attempts": [
+    {
+     "id": "b08-rd-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 849.1971127986908,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b08-rd-a2",
+     "k": 2,
+     "start": 40.00796103477478,
+     "end": 449.6688189506531,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b08-rd-a3",
+     "k": 3,
+     "start": 80.01671290397644,
+     "end": 318.8924307823181,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b08-rd-a4",
+     "k": 4,
+     "start": 120.02547311782837,
+     "end": 1536.7182989120483,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b08-rd-a5",
+     "k": 5,
+     "start": 1550.3409328460693,
+     "end": 1767.8802449703217,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1550.8882670402527
+    },
+    {
+     "id": "b08-rd-a6",
+     "k": 6,
+     "start": 1590.3540790081024,
+     "end": 1714.2775650024414,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1590.6979849338531
+    },
+    {
+     "id": "b08-rd-a7",
+     "k": 7,
+     "start": 1630.3581368923187,
+     "end": 1782.8427169322968,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1630.672178030014
+    },
+    {
+     "id": "b08-rd-a8",
+     "k": 8,
+     "start": 1670.3678488731384,
+     "end": 1830.7469918727875,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1670.6833448410034
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched10",
+   "group": "b09-of",
+   "block": 9,
+   "arm": "on_finish",
+   "seconds": 486.21965503692627,
+   "note_ready": 216.72777223587036,
+   "source": "b09-of-a1",
+   "source_end": 203.93163323402405,
+   "writer_seconds": 12.796,
+   "attempts": [
+    {
+     "id": "b09-of-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 203.93163323402405,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b09-of-a2",
+     "k": 2,
+     "start": 40.00578713417053,
+     "end": 294.66999220848083,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 251.70432806015015
+    },
+    {
+     "id": "b09-of-a3",
+     "k": 3,
+     "start": 80.0195701122284,
+     "end": 316.5592722892761,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 222.53755807876587
+    },
+    {
+     "id": "b09-of-a4",
+     "k": 4,
+     "start": 120.02220416069031,
+     "end": 463.8110342025757,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 217.69801592826843
+    },
+    {
+     "id": "b09-of-a5",
+     "k": 5,
+     "start": 203.93556714057922,
+     "end": 337.6966161727905,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 227.9420862197876
+    },
+    {
+     "id": "b09-of-a6",
+     "k": 6,
+     "start": 294.67430114746094,
+     "end": 410.49740624427795,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 295.1030282974243
+    },
+    {
+     "id": "b09-of-a7",
+     "k": 7,
+     "start": 334.6777801513672,
+     "end": 456.6402852535248,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 335.0200960636139
+    },
+    {
+     "id": "b09-of-a8",
+     "k": 8,
+     "start": 374.68203997612,
+     "end": 486.21965503692627,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 374.9876160621643
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched10",
+   "group": "b09-lv",
+   "block": 9,
+   "arm": "live",
+   "seconds": 566.6364040374756,
+   "note_ready": 241.60798287391663,
+   "source": "b09-lv-a1",
+   "source_end": 227.04746294021606,
+   "writer_seconds": 14.561,
+   "attempts": [
+    {
+     "id": "b09-lv-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 227.04746294021606,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b09-lv-a2",
+     "k": 2,
+     "start": 40.004478931427,
+     "end": 413.12558603286743,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 249.86857509613037
+    },
+    {
+     "id": "b09-lv-a3",
+     "k": 3,
+     "start": 80.0110878944397,
+     "end": 328.74818110466003,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 244.59855103492737
+    },
+    {
+     "id": "b09-lv-a4",
+     "k": 4,
+     "start": 120.02205801010132,
+     "end": 322.10712718963623,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 248.86058902740479
+    },
+    {
+     "id": "b09-lv-a5",
+     "k": 5,
+     "start": 227.05151915550232,
+     "end": 341.35321497917175,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 242.34580993652344
+    },
+    {
+     "id": "b09-lv-a6",
+     "k": 6,
+     "start": 322.1107919216156,
+     "end": 566.6364040374756,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 322.4931800365448
+    },
+    {
+     "id": "b09-lv-a7",
+     "k": 7,
+     "start": 362.12142181396484,
+     "end": 442.66497898101807,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 362.6007671356201
+    },
+    {
+     "id": "b09-lv-a8",
+     "k": 8,
+     "start": 402.1304421424866,
+     "end": 498.709862947464,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 402.4657030105591
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "low",
+   "run": "rsi-ladder-low-sched10",
+   "group": "b09-rd",
+   "block": 9,
+   "arm": "round",
+   "seconds": 2977.412453889847,
+   "note_ready": 2990.6869649887085,
+   "source": "b09-rd-a6",
+   "source_end": 1413.3324501514435,
+   "writer_seconds": 13.273,
+   "attempts": [
+    {
+     "id": "b09-rd-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 920.1758480072021,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b09-rd-a2",
+     "k": 2,
+     "start": 40.0129668712616,
+     "end": 448.73413705825806,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b09-rd-a3",
+     "k": 3,
+     "start": 80.026535987854,
+     "end": 545.5646421909332,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b09-rd-a4",
+     "k": 4,
+     "start": 120.03873109817505,
+     "end": 1139.7845180034637,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b09-rd-a5",
+     "k": 5,
+     "start": 1139.792568206787,
+     "end": 2977.412453889847,
+     "status": "safety_ceiling",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b09-rd-a6",
+     "k": 6,
+     "start": 1179.8039529323578,
+     "end": 1413.3324501514435,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b09-rd-a7",
+     "k": 7,
+     "start": 1219.8085582256317,
+     "end": 2288.445434808731,
+     "status": "stopped",
+     "success": 0.0,
+     "note_seen": null
+    },
+    {
+     "id": "b09-rd-a8",
+     "k": 8,
+     "start": 1259.8120379447937,
+     "end": 1527.5528700351715,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "xhigh",
+   "run": "rsi-ladder-xhigh-sched2",
+   "group": "b02-of",
+   "block": 2,
+   "arm": "on_finish",
+   "seconds": 1309.3814096450806,
+   "note_ready": 519.9386298656464,
+   "source": "b02-of-a2",
+   "source_end": 500.723995923996,
+   "writer_seconds": 19.215,
+   "attempts": [
+    {
+     "id": "b02-of-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 1038.4866030216217,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 533.3273878097534
+    },
+    {
+     "id": "b02-of-a2",
+     "k": 2,
+     "start": 40.01198172569275,
+     "end": 500.723995923996,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-of-a3",
+     "k": 3,
+     "start": 80.025625705719,
+     "end": 742.3663177490234,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 528.893355846405
+    },
+    {
+     "id": "b02-of-a4",
+     "k": 4,
+     "start": 120.0344648361206,
+     "end": 1039.973275899887,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 526.9463357925415
+    },
+    {
+     "id": "b02-of-a5",
+     "k": 5,
+     "start": 506.00669384002686,
+     "end": 879.5997178554535,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 587.5402708053589
+    },
+    {
+     "id": "b02-of-a6",
+     "k": 6,
+     "start": 742.3694257736206,
+     "end": 994.1056587696075,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 742.8369987010956
+    },
+    {
+     "id": "b02-of-a7",
+     "k": 7,
+     "start": 879.6034307479858,
+     "end": 1153.3283107280731,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 880.0390577316284
+    },
+    {
+     "id": "b02-of-a8",
+     "k": 8,
+     "start": 994.1089518070221,
+     "end": 1309.3814096450806,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 994.5061748027802
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "xhigh",
+   "run": "rsi-ladder-xhigh-sched2",
+   "group": "b02-lv",
+   "block": 2,
+   "arm": "live",
+   "seconds": 1939.0469720363617,
+   "note_ready": 766.9381818771362,
+   "source": "b02-lv-a4",
+   "source_end": 750.6922707557678,
+   "writer_seconds": 16.246,
+   "attempts": [
+    {
+     "id": "b02-lv-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 1460.4875149726868,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 876.0862059593201
+    },
+    {
+     "id": "b02-lv-a2",
+     "k": 2,
+     "start": 40.00829100608826,
+     "end": 862.4519159793854,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 785.6957368850708
+    },
+    {
+     "id": "b02-lv-a3",
+     "k": 3,
+     "start": 80.01977610588074,
+     "end": 1295.1667520999908,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 798.7090740203857
+    },
+    {
+     "id": "b02-lv-a4",
+     "k": 4,
+     "start": 120.02501106262207,
+     "end": 750.6922707557678,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-lv-a5",
+     "k": 5,
+     "start": 750.6970608234406,
+     "end": 1093.6128990650177,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 815.4480340480804
+    },
+    {
+     "id": "b02-lv-a6",
+     "k": 6,
+     "start": 862.4557409286499,
+     "end": 1939.0469720363617,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 862.8666260242462
+    },
+    {
+     "id": "b02-lv-a7",
+     "k": 7,
+     "start": 1093.616350889206,
+     "end": 1786.2225840091705,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1094.01740193367
+    },
+    {
+     "id": "b02-lv-a8",
+     "k": 8,
+     "start": 1295.1701819896698,
+     "end": 1619.5553259849548,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1295.5723950862885
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "xhigh",
+   "run": "rsi-ladder-xhigh-sched2",
+   "group": "b02-rd",
+   "block": 2,
+   "arm": "round",
+   "seconds": 2294.5930938720703,
+   "note_ready": 1897.1082999706268,
+   "source": "b02-rd-a1",
+   "source_end": 533.508800983429,
+   "writer_seconds": 15.241,
+   "attempts": [
+    {
+     "id": "b02-rd-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 533.508800983429,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a2",
+     "k": 2,
+     "start": 40.00565195083618,
+     "end": 1881.867577791214,
+     "status": "safety_ceiling",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a3",
+     "k": 3,
+     "start": 80.01389479637146,
+     "end": 658.3137469291687,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a4",
+     "k": 4,
+     "start": 120.01548385620117,
+     "end": 714.6897559165955,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b02-rd-a5",
+     "k": 5,
+     "start": 1897.1097009181976,
+     "end": 2267.3095378875732,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1897.7744488716125
+    },
+    {
+     "id": "b02-rd-a6",
+     "k": 6,
+     "start": 1937.1141419410706,
+     "end": 2205.83806681633,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1937.4536798000336
+    },
+    {
+     "id": "b02-rd-a7",
+     "k": 7,
+     "start": 1977.1243278980255,
+     "end": 2254.4814016819,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1977.4766027927399
+    },
+    {
+     "id": "b02-rd-a8",
+     "k": 8,
+     "start": 2017.1262278556824,
+     "end": 2294.5930938720703,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 2017.439122915268
+    }
+   ],
+   "block_whole": false,
+   "whole": true
+  },
+  {
+   "effort": "xhigh",
+   "run": "rsi-ladder-xhigh-sched4",
+   "group": "b04-of",
+   "block": 4,
+   "arm": "on_finish",
+   "seconds": 1452.0986289978027,
+   "note_ready": 718.0114769935608,
+   "source": "b04-of-a1",
+   "source_end": 669.6593799591064,
+   "writer_seconds": 48.353,
+   "attempts": [
+    {
+     "id": "b04-of-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 669.6593799591064,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b04-of-a2",
+     "k": 2,
+     "start": 40.00780415534973,
+     "end": 1452.0986289978027,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 980.0522248744965
+    },
+    {
+     "id": "b04-of-a3",
+     "k": 3,
+     "start": 80.02056694030762,
+     "end": 852.3495950698853,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 729.7392659187317
+    },
+    {
+     "id": "b04-of-a4",
+     "k": 4,
+     "start": 120.03036785125732,
+     "end": 1029.0097930431366,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 728.2182269096375
+    },
+    {
+     "id": "b04-of-a5",
+     "k": 5,
+     "start": 669.6634211540222,
+     "end": 1097.5171020030975,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 758.6047170162201
+    },
+    {
+     "id": "b04-of-a6",
+     "k": 6,
+     "start": 852.3530569076538,
+     "end": 1158.6564619541168,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 852.768630027771
+    },
+    {
+     "id": "b04-of-a7",
+     "k": 7,
+     "start": 1029.0132400989532,
+     "end": 1409.4359250068665,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1029.3960149288177
+    },
+    {
+     "id": "b04-of-a8",
+     "k": 8,
+     "start": 1097.5206429958344,
+     "end": 1443.3043539524078,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1097.9237160682678
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "xhigh",
+   "run": "rsi-ladder-xhigh-sched4",
+   "group": "b04-lv",
+   "block": 4,
+   "arm": "live",
+   "seconds": 1906.2170057296753,
+   "note_ready": 481.71761107444763,
+   "source": "b04-lv-a4",
+   "source_end": 466.6898367404938,
+   "writer_seconds": 15.028,
+   "attempts": [
+    {
+     "id": "b04-lv-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 1054.9223539829254,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 482.6438059806824
+    },
+    {
+     "id": "b04-lv-a2",
+     "k": 2,
+     "start": 40.00945782661438,
+     "end": 737.5096440315247,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 489.0934159755707
+    },
+    {
+     "id": "b04-lv-a3",
+     "k": 3,
+     "start": 80.01396989822388,
+     "end": 1906.2170057296753,
+     "status": "safety_ceiling",
+     "success": 1.0,
+     "note_seen": 506.46313190460205
+    },
+    {
+     "id": "b04-lv-a4",
+     "k": 4,
+     "start": 120.02631783485413,
+     "end": 466.6898367404938,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b04-lv-a5",
+     "k": 5,
+     "start": 466.6929259300232,
+     "end": 938.7872529029846,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 541.9127957820892
+    },
+    {
+     "id": "b04-lv-a6",
+     "k": 6,
+     "start": 737.5128920078278,
+     "end": 1235.7770178318024,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 737.8924980163574
+    },
+    {
+     "id": "b04-lv-a7",
+     "k": 7,
+     "start": 938.7906758785248,
+     "end": 1328.7710800170898,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 939.1814339160919
+    },
+    {
+     "id": "b04-lv-a8",
+     "k": 8,
+     "start": 1054.9256138801575,
+     "end": 1274.198966741562,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 1055.2852668762207
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  },
+  {
+   "effort": "xhigh",
+   "run": "rsi-ladder-xhigh-sched4",
+   "group": "b04-rd",
+   "block": 4,
+   "arm": "round",
+   "seconds": 2766.9186029434204,
+   "note_ready": 805.8426020145416,
+   "source": "b04-rd-a2",
+   "source_end": 612.745411157608,
+   "writer_seconds": 15.83,
+   "attempts": [
+    {
+     "id": "b04-rd-a1",
+     "k": 1,
+     "start": 0.0,
+     "end": 647.1574199199677,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b04-rd-a2",
+     "k": 2,
+     "start": 40.00884294509888,
+     "end": 612.745411157608,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b04-rd-a3",
+     "k": 3,
+     "start": 80.01453304290771,
+     "end": 790.0115020275116,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b04-rd-a4",
+     "k": 4,
+     "start": 120.02159786224365,
+     "end": 647.6895411014557,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": null
+    },
+    {
+     "id": "b04-rd-a5",
+     "k": 5,
+     "start": 805.8451809883118,
+     "end": 1766.1249520778656,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 806.1531949043274
+    },
+    {
+     "id": "b04-rd-a6",
+     "k": 6,
+     "start": 845.8522181510925,
+     "end": 1146.0390660762787,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 846.1746349334717
+    },
+    {
+     "id": "b04-rd-a7",
+     "k": 7,
+     "start": 885.8627781867981,
+     "end": 1095.0909600257874,
+     "status": "done",
+     "success": 1.0,
+     "note_seen": 886.1968281269073
+    },
+    {
+     "id": "b04-rd-a8",
+     "k": 8,
+     "start": 925.8725500106812,
+     "end": 2766.9186029434204,
+     "status": "safety_ceiling",
+     "success": 1.0,
+     "note_seen": 926.2084431648254
+    }
+   ],
+   "block_whole": true,
+   "whole": true
+  }
+ ]
+}

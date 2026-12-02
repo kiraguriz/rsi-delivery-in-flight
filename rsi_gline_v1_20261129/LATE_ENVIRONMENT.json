@@ -1,0 +1,21 @@
+{
+  "schema": "rsi-gline/1-late-environment",
+  "written": "2026-11-29",
+  "by": "Claude, after the read-only screening audits by Astra and Neon",
+  "rule": "第 0 步没查出、筛查后才发现的环境缺陷：在这个环境里做对也得 0。照第 0 步的“环境不过”办：这道题不再发模型请求，第二遍不筛；已经跑完的筛查组原样保留、照报，分数不改。",
+  "tasks": [
+    {
+      "task": "prove-plus-comm",
+      "short": "ppc",
+      "effect": "第二遍不筛（锁定的规则本来会在 medium 上再筛）",
+      "defect": "执行环境把每个容器的工作目录固定为 /app（rsiagent_return_v3/docker_vm.py 第 83 行 --workdir /app，第 204 行告诉模型工作目录是 /app）；这道题的 Dockerfile 是 WORKDIR /workspace，题目文件在 /workspace/plus_comm.v，题面和原生评分都按当前目录的相对路径找 plus_comm.v 和 plus_comm.vo。九道候选里只有这一道不是 /app。",
+      "evidence": [
+        "gs-low-ppc-1 的 8 个位置都找到了 /workspace/plus_comm.v，补完证明，coqc 编译出 /workspace/plus_comm.vo（Astra、Neon 各自从对话和执行记录核对；a3、a4 另有 coqchk 通过的记录）。",
+        "两次原生评分 16 个分全是 0；第 1 个位置的评分输出是在当前目录下找不到 plus_comm.v。",
+        "第 0 步的反向检查只查了空的提交得 0，没查做对能得 1。"
+      ],
+      "why_not_rescreen": "在做对也得 0 的评分下再筛，入选取决于哪次尝试碰巧把文件拷进 /app，会把这道很容易的题按碰运气的分数送进正式轮。修好工作目录再筛要另立版本、改尝试的条件，这一轮不做。",
+      "kept": "results/gs-low-ppc-1 的公开审查、筛查判定、两次评分和花费都不改，照报。"
+    }
+  ]
+}

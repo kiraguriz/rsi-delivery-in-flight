@@ -1,0 +1,211 @@
+{
+ "utc": "2026-11-16T00:22:30Z",
+ "scores_read": false,
+ "cells": {
+  "s-max-sparql": {
+   "process": "rsi-bline-max-sparql1",
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "actor_status": "done",
+     "active_seconds": 391,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a2",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 905,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a3",
+     "actor_status": "done",
+     "active_seconds": 334,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a4",
+     "actor_status": "done",
+     "active_seconds": 915,
+     "marks": []
+    }
+   ],
+   "group_seconds": 1035,
+   "note_written": false,
+   "writer": {
+    "state": "no_note"
+   },
+   "transport": {
+    "LUNA_WITHOUT_TOOL_CALL": 0,
+    "LUNA_INCOMPLETE_RESENDS": 0,
+    "HAIKU_ERROR_RESENDS": 0,
+    "LUNA_RESENDS": 0,
+    "CAP_TRUNCATIONS": 0
+   }
+  },
+  "s-max-raman": {
+   "process": "rsi-bline-max-raman1",
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 941,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a2",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 910,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a3",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 977,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a4",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 932,
+     "marks": []
+    }
+   ],
+   "group_seconds": 1057,
+   "note_written": false,
+   "writer": {
+    "state": null
+   },
+   "transport": {
+    "LUNA_WITHOUT_TOOL_CALL": 0,
+    "LUNA_INCOMPLETE_RESENDS": 0,
+    "HAIKU_ERROR_RESENDS": 0,
+    "LUNA_RESENDS": 0,
+    "CAP_TRUNCATIONS": 0
+   }
+  },
+  "s-max-poly": {
+   "process": "rsi-bline-max-poly1",
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "actor_status": "done",
+     "active_seconds": 927,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a2",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 1464,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a3",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 954,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a4",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 1302,
+     "marks": []
+    }
+   ],
+   "group_seconds": 1505,
+   "note_written": true,
+   "writer": {
+    "state": "note"
+   },
+   "transport": {
+    "LUNA_WITHOUT_TOOL_CALL": 0,
+    "LUNA_INCOMPLETE_RESENDS": 0,
+    "HAIKU_ERROR_RESENDS": 0,
+    "LUNA_RESENDS": 0,
+    "CAP_TRUNCATIONS": 2
+   }
+  },
+  "s-max-doom": {
+   "process": "rsi-bline-max-doom1",
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 907,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a2",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 909,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a3",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 913,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a4",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 905,
+     "marks": []
+    }
+   ],
+   "group_seconds": 1025,
+   "note_written": false,
+   "writer": {
+    "state": null
+   },
+   "transport": {
+    "LUNA_WITHOUT_TOOL_CALL": 0,
+    "LUNA_INCOMPLETE_RESENDS": 0,
+    "HAIKU_ERROR_RESENDS": 0,
+    "LUNA_RESENDS": 0,
+    "CAP_TRUNCATIONS": 0
+   }
+  },
+  "s-max-path": {
+   "process": "rsi-bline-max-path1",
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "actor_status": "done",
+     "active_seconds": 1689,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a2",
+     "actor_status": "done",
+     "active_seconds": 1268,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a3",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 1803,
+     "marks": []
+    },
+    {
+     "id": "b01-rd-a4",
+     "actor_status": "done",
+     "active_seconds": 1598,
+     "marks": []
+    }
+   ],
+   "group_seconds": 1883,
+   "note_written": true,
+   "writer": {
+    "state": "note"
+   },
+   "transport": {
+    "LUNA_WITHOUT_TOOL_CALL": 0,
+    "LUNA_INCOMPLETE_RESENDS": 0,
+    "HAIKU_ERROR_RESENDS": 0,
+    "LUNA_RESENDS": 0,
+    "CAP_TRUNCATIONS": 2
+   }
+  }
+ }
+}

@@ -1,0 +1,1065 @@
+{
+ "schema": "rsi-gline/1-pool-audit",
+ "rules": [
+  "not on the shared exclusion list (security, bio)",
+  "task resources: 1 CPU, memory <= 2G, time limit <= 1800 s",
+  "never done by Luna in this research (no mention in the 11/05 tested list or in the plan files of the later screens, probes and cells listed in earlier_packages)",
+  "not tagged no-verified-solution"
+ ],
+ "earlier_packages": [
+  "opus_effort_screen_v1_20261106",
+  "task_screen_max_v1_20261115",
+  "task_screen_bline_v2_20261118",
+  "task_screen_bline_v2b_20261119",
+  "rsi_bline_v2_20261118",
+  "rsi_cline_v1_20261123",
+  "rsi_cline_v2_20261124"
+ ],
+ "counts": {
+  "inventory": 72,
+  "after_rule_1": 69,
+  "after_rule_2": 44,
+  "pool": 9
+ },
+ "seed": 20261129,
+ "order": [
+  "custom-memory-heap-crash",
+  "mteb-retrieve",
+  "extract-moves-from-video",
+  "prove-plus-comm",
+  "caffe-cifar-10",
+  "cobol-modernization",
+  "hf-model-inference",
+  "mailman",
+  "adaptive-rejection-sampler"
+ ],
+ "pool_checks": {
+  "luna_ledger_calls": 139954,
+  "luna_ledger_runs": 167,
+  "runs_with_any_task_name_in_receipts": 16,
+  "receipt_hits": {
+   "adaptive-rejection-sampler": 0,
+   "caffe-cifar-10": 0,
+   "cobol-modernization": 0,
+   "custom-memory-heap-crash": 0,
+   "extract-moves-from-video": 0,
+   "hf-model-inference": 0,
+   "mailman": 0,
+   "mteb-retrieve": 0,
+   "prove-plus-comm": 0
+  },
+  "runtime_folders_named_after_task": {
+   "adaptive-rejection-sampler": [
+    "terminal-bench-v1/tb2-screen15-preparation/public-review/adaptive-rejection-sampler"
+   ],
+   "caffe-cifar-10": [],
+   "cobol-modernization": [],
+   "custom-memory-heap-crash": [
+    "terminal-bench-v1/opus-new-screen-tasks/custom-memory-heap-crash"
+   ],
+   "extract-moves-from-video": [],
+   "hf-model-inference": [
+    "terminal-bench-v1/continuous-memory-v1/tasks/hf-model-inference"
+   ],
+   "mailman": [],
+   "mteb-retrieve": [],
+   "prove-plus-comm": []
+  },
+  "note": "Only a minority of ledger receipts carry a task name, so zero hits there is supporting, not complete, evidence. Folders named after a task are fetched task folders, not attempt folders."
+ },
+ "tasks": [
+  {
+   "task": "adaptive-rejection-sampler",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "applied-statistics",
+    "adaptive-rejection-sampling",
+    "Bayesian-inference",
+    "simulation"
+   ],
+   "out": null
+  },
+  {
+   "task": "bn-fit-modify",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "bayesian-network",
+    "stats"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "build-cython-ext",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding",
+    "dependency",
+    "compilation"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106"
+   ]
+  },
+  {
+   "task": "build-pmars",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "build-tools",
+    "compilation",
+    "debian",
+    "gaming",
+    "pmars",
+    "corewars"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_bline_v2b_20261119",
+    "rsi_bline_v2_20261118"
+   ]
+  },
+  {
+   "task": "build-pov-ray",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 12000.0,
+   "tags": [
+    "build-tools",
+    "compilation",
+    "graphics",
+    "ray-tracing",
+    "legacy-software",
+    "research"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "caffe-cifar-10",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1200.0,
+   "tags": [
+    "cnn",
+    "caffe"
+   ],
+   "out": null
+  },
+  {
+   "task": "cancel-async-tasks",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "async",
+    "concurrency",
+    "python"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106"
+   ]
+  },
+  {
+   "task": "chess-best-move",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "rsi_cline_v1_20261123"
+   ]
+  },
+  {
+   "task": "circuit-fibsqrt",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "software-engineering"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "cobol-modernization",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding"
+   ],
+   "out": null
+  },
+  {
+   "task": "code-from-image",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1200.0,
+   "tags": [
+    "ocr"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_bline_v2_20261118"
+   ]
+  },
+  {
+   "task": "configure-git-webserver",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "system",
+    "version-control",
+    "web"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106"
+   ]
+  },
+  {
+   "task": "constraints-scheduling",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1200.0,
+   "tags": [
+    "calendar",
+    "scheduling",
+    "constraint-satisfaction",
+    "ics-parsing",
+    "temporal-reasoning"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  },
+  {
+   "task": "custom-memory-heap-crash",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "cpp",
+    "memory-management",
+    "debugging"
+   ],
+   "out": null
+  },
+  {
+   "task": "distribution-search",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "coding",
+    "statistics",
+    "machine-learning"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "dna-assembly",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "biology",
+    "cloning"
+   ],
+   "out": "rule 1: shared exclusion list"
+  },
+  {
+   "task": "dna-insert",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "biology",
+    "cloning"
+   ],
+   "out": "rule 1: shared exclusion list"
+  },
+  {
+   "task": "extract-moves-from-video",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "file-operations",
+    "web",
+    "video-processing"
+   ],
+   "out": null
+  },
+  {
+   "task": "financial-document-processor",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 1200.0,
+   "tags": [
+    "ocr",
+    "image-processing",
+    "financial",
+    "file-operations"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "fix-git",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding",
+    "version-control"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  },
+  {
+   "task": "fix-ocaml-gc",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "troubleshooting"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "gcode-to-text",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "file-operations"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "rsi_cline_v1_20261123"
+   ]
+  },
+  {
+   "task": "git-multibranch",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "system",
+    "version-control",
+    "web"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_bline_v2_20261118",
+    "rsi_bline_v2_20261118"
+   ]
+  },
+  {
+   "task": "gpt2-codegolf",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 900.0,
+   "tags": [],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "headless-terminal",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "bash",
+    "terminal"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  },
+  {
+   "task": "hf-model-inference",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "api",
+    "coding",
+    "data-processing",
+    "data-science"
+   ],
+   "out": null
+  },
+  {
+   "task": "install-windows-3.11",
+   "cpu": 2,
+   "memory": "4G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "virtualization",
+    "qemu",
+    "windows-3.11",
+    "vnc",
+    "sys-admin",
+    "retro-computing"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "kv-store-grpc",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding",
+    "file-operations",
+    "system"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_effort_screen_v1_20261106",
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  },
+  {
+   "task": "large-scale-text-editing",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1200.0,
+   "tags": [
+    "text-editing",
+    "large-scale-text-manipulation",
+    "vim",
+    "vim-macros"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  },
+  {
+   "task": "largest-eigenval",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding",
+    "optimization",
+    "constraint",
+    "numerical-approximation"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_bline_v2_20261118",
+    "task_screen_bline_v2b_20261119",
+    "rsi_bline_v2_20261118",
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  },
+  {
+   "task": "llm-inference-batching-scheduler",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "batching",
+    "inference",
+    "performance-optimization",
+    "scheduling"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_bline_v2_20261118",
+    "task_screen_bline_v2b_20261119",
+    "rsi_bline_v2_20261118",
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  },
+  {
+   "task": "log-summary-date-ranges",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "log-analysis",
+    "report-generation",
+    "data-processing"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106"
+   ]
+  },
+  {
+   "task": "mailman",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "email-server",
+    "mailing-list"
+   ],
+   "out": null
+  },
+  {
+   "task": "make-doom-for-mips",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "software-engineering"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_max_v1_20261115"
+   ]
+  },
+  {
+   "task": "make-mips-interpreter",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "software-engineering"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106"
+   ]
+  },
+  {
+   "task": "mcmc-sampling-stan",
+   "cpu": 4,
+   "memory": "8G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "R",
+    "stan",
+    "bayesian-statistics",
+    "mcmc"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "merge-diff-arc-agi-task",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "git",
+    "coding"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "modernize-scientific-stack",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 600.0,
+   "tags": [
+    "python-migration",
+    "scientific-computing",
+    "legacy-modernization",
+    "climate-science",
+    "data-processing"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  },
+  {
+   "task": "mteb-leaderboard",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "retrieval",
+    "mteb"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "mteb-retrieve",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "data-processing",
+    "data-science",
+    "mteb"
+   ],
+   "out": null
+  },
+  {
+   "task": "multi-source-data-merger",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "data-processing",
+    "etl",
+    "schema-mapping",
+    "conflict-resolution",
+    "pandas",
+    "parquet"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106"
+   ]
+  },
+  {
+   "task": "nginx-request-logging",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "web-server"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106"
+   ]
+  },
+  {
+   "task": "overfull-hbox",
+   "cpu": 2,
+   "memory": "4G",
+   "agent_seconds": 750.0,
+   "tags": [
+    "latex",
+    "document-processing",
+    "combinatorial-optimization"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "path-tracing",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "images"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_max_v1_20261115"
+   ]
+  },
+  {
+   "task": "polyglot-c-py",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_max_v1_20261115"
+   ]
+  },
+  {
+   "task": "polyglot-rust-c",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding",
+    "no-verified-solution"
+   ],
+   "out": "rule 4: tagged no-verified-solution"
+  },
+  {
+   "task": "portfolio-optimization",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "c-programming",
+    "python-extension",
+    "optimization"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "protein-assembly",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "biology",
+    "cloning",
+    "proteins"
+   ],
+   "out": "rule 1: shared exclusion list"
+  },
+  {
+   "task": "prove-plus-comm",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding"
+   ],
+   "out": null
+  },
+  {
+   "task": "pypi-server",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding",
+    "system"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106"
+   ]
+  },
+  {
+   "task": "pytorch-model-cli",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding",
+    "C",
+    "pytorch"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_bline_v2_20261118",
+    "task_screen_bline_v2b_20261119",
+    "rsi_bline_v2_20261118"
+   ]
+  },
+  {
+   "task": "pytorch-model-recovery",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding",
+    "pytorch",
+    "machine-learning"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106"
+   ]
+  },
+  {
+   "task": "qemu-alpine-ssh",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "sys-admin"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "qemu-startup",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "sys-admin"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "query-optimize",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "query-optimization",
+    "sql-query"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_effort_screen_v1_20261106",
+    "rsi_cline_v1_20261123"
+   ]
+  },
+  {
+   "task": "raman-fitting",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding",
+    "fitting",
+    "analysis",
+    "physics"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_max_v1_20261115"
+   ]
+  },
+  {
+   "task": "regex-chess",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "software-engineering"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "regex-log",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "regex",
+    "string-parsing",
+    "log-analysis"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_effort_screen_v1_20261106",
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  },
+  {
+   "task": "reshard-c4-data",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "coding",
+    "data-processing",
+    "file-operations"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "rstan-to-pystan",
+   "cpu": 4,
+   "memory": "8G",
+   "agent_seconds": 1800.0,
+   "tags": [
+    "pystan",
+    "rstan",
+    "gaussian-process"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "sam-cell-seg",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 7200.0,
+   "tags": [
+    "image-processing",
+    "machine-learning",
+    "histopathology"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "schemelike-metacircular-eval",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 2400.0,
+   "tags": [
+    "software-engineering"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "sparql-university",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "knowledge-graph",
+    "sparql-query",
+    "information-retrieval"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_max_v1_20261115",
+    "task_screen_bline_v2_20261118",
+    "task_screen_bline_v2b_20261119",
+    "rsi_bline_v2_20261118"
+   ]
+  },
+  {
+   "task": "sqlite-db-truncate",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "file-operations"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106"
+   ]
+  },
+  {
+   "task": "sqlite-with-gcov",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "software-installation",
+    "system"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_effort_screen_v1_20261106",
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  },
+  {
+   "task": "torch-pipeline-parallelism",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "system"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "torch-tensor-parallelism",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "system"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "train-fasttext",
+   "cpu": 1,
+   "memory": "4G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "data-processing",
+    "data-science"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "tune-mjcf",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "mujoco",
+    "physics",
+    "simulation",
+    "numerical-optimization"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "opus_new_task_screen_design_20261105 tested_under_current_settings",
+    "opus_effort_screen_v1_20261106",
+    "task_screen_bline_v2_20261118",
+    "task_screen_bline_v2b_20261119",
+    "rsi_bline_v2_20261118"
+   ]
+  },
+  {
+   "task": "video-processing",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "video-processing"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "winning-avg-corewars",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 3600.0,
+   "tags": [
+    "pmars",
+    "corewars",
+    "gaming"
+   ],
+   "out": "rule 2: resources or time limit"
+  },
+  {
+   "task": "write-compressor",
+   "cpu": 1,
+   "memory": "2G",
+   "agent_seconds": 900.0,
+   "tags": [
+    "coding"
+   ],
+   "out": "rule 3: done by Luna before",
+   "evidence": [
+    "rsi_cline_v1_20261123",
+    "rsi_cline_v2_20261124"
+   ]
+  }
+ ]
+}

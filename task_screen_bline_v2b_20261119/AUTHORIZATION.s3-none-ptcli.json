@@ -1,0 +1,36 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "s3-none-ptcli",
+ "user_approval_date": "2026-11-19",
+ "user_approval_text": "跑第二批吧",
+ "user_approval_answers": "Claude 报了第一批筛查的结果（只有 2 道题入选，不到 3 道，正式轮没开），建议跑第二批：tune-mjcf × medium、build-pmars × low、pytorch-model-cli × none，门槛和跑法不变、开跑前写死，约 4–5 小时、约 $3；问：“要不要跑这第二批？你说跑，我就写新的筛查包并发起。”",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究"
+ },
+ "reading": "用户 11/19 同意的是跑这第二批：上面三个点，门槛和跑法不变。每个单元的保险上限、取题次序、运行包怎么写，是 Claude 按 11/10 的交托定的，用户没有逐项批准。这一个单元是 pytorch-model-cli × none。筛查的尝试不并进任何判断。",
+ "limits_set_by": "Claude",
+ "cell_limits": {
+  "budget_usd": 10.0,
+  "max_requests": 8000,
+  "max_tokens": 250000000,
+  "work_seconds": 14400
+ },
+ "limits_note": "保险上限只为防失控，不是预计花费。美元一项从一开始就算上在途请求的预留（四个检查员同时在途 $4.32）；请求数和 token 比第一批放宽，因为 none 档位一轮只要几秒，一次尝试的轮数可能是 low 的几倍。预计三个单元合计约 5 小时、约 $3。",
+ "round_caps": {
+  "hours": 96,
+  "budget_usd": 54.0,
+  "max_requests": 60000,
+  "max_tokens": 1200000000,
+  "haiku_usd": 25.0,
+  "of": "两批筛查、正式轮、scheduler 的 8 块合计；和第一批用的是同一份上限，没有改"
+ },
+ "other_limits": {
+  "cleanup_minutes_per_leg": 30,
+  "luna_ceiling": "none",
+  "haiku_ceiling_usd_this_round": 93.83,
+  "haiku_ceiling_usd_overall": 100.0
+ }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": "rsi-cline/1-task-fetch",
+  "repository": "laude-institute/terminal-bench-2",
+  "commit": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+  "folder": "cline-v1-tasks",
+  "tasks": [
+    {
+      "task": "chess-best-move",
+      "reused": false,
+      "tree": "8c33839c1b027a77d6bf52e28c26c9048e115441",
+      "files": 6,
+      "bytes": 6410,
+      "skipped": "solution"
+    },
+    {
+      "task": "constraints-scheduling",
+      "reused": false,
+      "tree": "c2a6655aa8e2a5068cf02d556b081209cc220db3",
+      "files": 8,
+      "bytes": 15824,
+      "skipped": "solution"
+    },
+    {
+      "task": "gcode-to-text",
+      "reused": false,
+      "tree": "4d66be664100607ccd65be06068fe385b88613f6",
+      "files": 6,
+      "bytes": 435319,
+      "skipped": "solution"
+    },
+    {
+      "task": "headless-terminal",
+      "reused": false,
+      "tree": "2aa16a0e2a0830bd2f4ced5156b7e18cf990e7f9",
+      "files": 6,
+      "bytes": 5929,
+      "skipped": "solution"
+    },
+    {
+      "task": "large-scale-text-editing",
+      "reused": false,
+      "tree": "5d4634920de5c717be0d8ec311dcfc07b33baffb",
+      "files": 9,
+      "bytes": 28995,
+      "skipped": "solution"
+    },
+    {
+      "task": "write-compressor",
+      "reused": false,
+      "tree": "6302d1ddb23ececa71d629e52aaf3604cce119b9",
+      "files": 10,
+      "bytes": 40950,
+      "skipped": "solution"
+    }
+  ]
+}

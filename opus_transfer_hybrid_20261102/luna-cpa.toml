@@ -1,0 +1,103 @@
+# User authorized this finite transfer diagnostic; historical ledger and unknown slot are preserved.
+# Dedicated CPA client-summary profile; API prices are estimates, subscription cash is unknown.
+schema = "model-provider/1"
+name = "gpt-6-luna-cpa-hybrid-preparation"
+status = "calibration-pending"
+dialect = "responses"
+base_url = "http://localhost:8317/v1"
+model = "gpt-6-luna"
+model_prefix = "gpt-6-luna"
+
+[key]
+env = "CPA_API_KEY"
+file = "~/.config/research-cpa/api-key"
+
+[request]
+output_field = "max_output_tokens"
+output_cap = 128000
+send_temperature = false
+send_top_p = false
+send_seed = false
+truncation_reasons = ["max_output_tokens"]
+
+[request.reasoning]
+reasoning = { effort = "high", context = "all_turns" }
+
+[request.params]
+store = false
+include = ["reasoning.encrypted_content"]
+background = false
+stream = true
+
+[limits]
+concurrency = 6
+
+context_window = 1050000
+max_input = 922000
+max_output = 128000
+input_hard_cap = 258400
+
+request_deadline_seconds = 900
+idle_seconds = 900
+
+poll_seconds = 5
+resume_attempts = 3
+poll_query = ""
+
+resume_query = ""
+
+[retry]
+statuses = [429]
+initial_seconds = 30
+factor = 2
+max_seconds = 600
+max_attempts = 12
+wait_total_seconds = 3600
+honor_retry_after = true
+
+never_codes = ["insufficient_quota", "credit_balance_exhausted", "organization_spend_limit_exceeded", "project_spend_limit_exceeded", "organization_usage_limit_exceeded"]
+
+[usage]
+input = "input_tokens"
+cached_input = "input_tokens_details.cached_tokens"
+output = "output_tokens"
+reasoning = "output_tokens_details.reasoning_tokens"
+cache_write = "input_tokens_details.cache_write_tokens"
+cache_write_in_input = true
+
+[prices]
+currency = "USD"
+per_tokens = 1000000
+checked = "2026-10-28"
+sources = ["https://developers.openai.com/api/docs/pricing",
+           "https://developers.openai.com/api/docs/models/gpt-6-luna"]
+long_context_above = 272000
+
+[prices.short]
+input = 0.10
+cached_input = 0.01
+cache_write = 0.125
+output = 0.50
+
+[prices.long]
+input = 0.20
+cached_input = 0.02
+cache_write = "unknown"
+output = 0.75
+
+[compaction]
+mode = "framework"
+threshold = 244800
+pin_task = true
+item_types = ["compaction"]
+
+[client_summary]
+threshold = 244800
+max_chars = 32000
+min_prefix_bytes = 2048
+
+[budget]
+ceiling_usd = 20.0
+ledger_file = "/Volumes/Apple/ResearchRuntime/cpa-platform-v1/usage.sqlite3"
+max_inflight = 6
+max_inflight_per_line = 6

@@ -1,0 +1,157 @@
+"""Foreground Responses only: durable reservations, bounded streams, no replay."""
+import copy
+import dataclasses
+import json
+from pathlib import Path
+import threading
+import time
+
+from claude_platform_v1.accounting import Ledger
+from model_providers_v2 import responses, usage
+from model_providers_v2.http import Client as HTTPClient, Broken, NotSent
+from model_providers_v2.profile import load_profile, load_key
+
+DEFAULT_PROFILE = Path(__file__).with_name('gpt-6-luna-cpa.toml')
+
+
+class CPAError(RuntimeError):
+    def __init__(self, outcome, request_id=None):
+        super().__init__(f'CPA request {outcome}; receipt={request_id}')
+        self.outcome, self.request_id = outcome, request_id
+
+
+def estimate(body):
+    """Conservative visible-input bound, NOT an official token count.
+
+    One token per UTF-8 JSON byte plus 8192 for upstream framing/instructions.
+    Opaque reasoning is deliberately overcounted; no tokenizer dependency.
+    """
+    return len(json.dumps(body, ensure_ascii=False, allow_nan=False).encode()) + 8192
+
+
+@dataclasses.dataclass
+class Result:
+    request_id: str
+    receipt: dict
+    response: dict = dataclasses.field(repr=False)
+
+    @property
+    def output(self):
+        return copy.deepcopy(self.response['output'])
+
+    @property
+    def text(self):
+        return ''.join(p.get('text', '') for x in self.output if x.get('type') == 'message'
+                       for p in x.get('content', []) if p.get('type') == 'output_text')
+
+
+class Client:
+    def __init__(self, *, run_id, line, budget_usd, max_requests, max_tokens, max_seconds,
+                 profile=DEFAULT_PROFILE, ledger_path=None, http=None, clock=time.time):
+        self.profile = load_profile(profile)
+        p = self.profile
+        if (p.model != 'gpt-6-luna' or p.base_url != 'http://localhost:8317/v1'
+                or p.compaction_mode != 'framework' or p.background):
+            raise ValueError('CPA route requires its dedicated foreground Luna profile')
+        self.cfg = dict(max_output_tokens=p.output_cap)
+        self.clock, self.run_id, self.line = clock, run_id, line
+        budget = p.raw['budget']
+        self.ledger = Ledger(ledger_path or budget['ledger_file'], budget, clock=clock)
+        self.deadline = self.ledger.register(run_id, line, budget_usd, max_requests, max_tokens,
+                                             max_seconds, p.sha256)
+        self.http = http
+
+    def body(self, system, items, tools=None):
+        p = self.profile
+        body = dict(model=p.model, instructions=system, input=copy.deepcopy(items),
+                    reasoning=copy.deepcopy(p.reasoning['reasoning']), store=False, stream=True,
+                    include=['reasoning.encrypted_content'])
+        if tools:
+            body.update(tools=copy.deepcopy(tools), tool_choice='required', parallel_tool_calls=False)
+        return body
+
+    def generate(self, *, system, items, tools=None, operation='generation'):
+        p = self.profile
+        body = self.body(system, items, tools)
+        bound = estimate(body)
+        if bound > p.input_hard_cap:
+            raise CPAError('local_input_bound_exceeded')
+        # CPA does not enforce max_output_tokens. Always reserve the full model
+        # maximum, including for a short summary or calibration response.
+        token_risk = p.context_window + p.output_cap
+        rates = p.prices['long']
+        risk = (p.context_window * max(rates['input'], rates['cached_input'], rates['cache_write'] or 0)
+                + p.output_cap * rates['output']) / p.prices['per_tokens']
+        http = self.http or HTTPClient(p.base_url, load_key(p))
+        request_id = self.ledger.reserve(self.run_id, operation, risk, token_risk)
+        receipt = dict(request_id=request_id, run_id=self.run_id, line=self.line,
+                       operation=operation, endpoint='/responses', model=p.model,
+                       profile_sha256=p.sha256, input_bound=bound, input_count_source='utf8_json_bound_plus_8192',
+                       reservation_tokens=token_risk, reservation_usd=risk, retry_allowed=False,
+                       cash_status='unknown_subscription_charge', output_cap_enforced=False)
+        started, settled, stream, timer = self.clock(), False, None, None
+        try:
+            remaining = min(p.request_deadline_seconds, self.deadline - self.clock())
+            if remaining <= 0:
+                raise NotSent('Run deadline reached before sending')
+            stream = http.call('POST', '/responses', body, timeout=remaining, stream=True)
+            receipt['http_status'] = stream.status
+            if stream.status != 200:
+                ambiguous = stream.status in (408, 409) or stream.status >= 500
+                self.ledger.finish(request_id, 'unknown' if ambiguous else 'rejected', receipt,
+                                   usd=None if ambiguous else 0.0, tokens=None if ambiguous else 0)
+                settled = True
+                raise CPAError('unknown' if ambiguous else 'rejected', request_id)
+            if not hasattr(stream, 'events'):
+                raise Broken('Expected a Responses event stream')
+            timer = threading.Timer(max(.001, min(remaining, self.deadline-self.clock())), stream.interrupt)
+            timer.daemon = True
+            timer.start()
+            events = responses.Events()
+            for item in stream.events():
+                events.feed(item)
+                if events.terminal is not None:
+                    break
+            if events.terminal is None:
+                raise Broken('Stream ended before terminal response')
+            response = events.final()
+            raw = response.get('usage')
+            receipt.update(response_id=response.get('id'), response_model=response.get('model'),
+                           response_status=response.get('status'), elapsed_seconds=round(self.clock()-started, 3),
+                           usage=copy.deepcopy(raw), stream_events=events.count)
+            normalized = cost = None
+            try:
+                normalized = usage.normalize(raw, p.usage, cache_write_in_input=p.cache_write_in_input)
+                cost = usage.cash(normalized, p.prices)
+            except usage.UsageError:
+                pass
+            complete_cost = cost is not None and cost['amount'] is not None
+            receipt.update(normalized_usage=normalized, cost=cost)
+            self.ledger.finish(request_id, 'known' if complete_cost else 'known_missing_usage', receipt,
+                               usd=cost['amount'] if complete_cost else None,
+                               tokens=normalized['input']+normalized['output'] if normalized else None)
+            settled = True
+            if not complete_cost:
+                raise CPAError('missing_usage', request_id)
+            if (not isinstance(response.get('model'), str) or not response['model'].startswith(p.model_prefix)
+                    or response.get('status') != 'completed' or response.get('error')):
+                raise CPAError('known_unusable_response', request_id)
+            if normalized['input'] > p.input_hard_cap or normalized['output'] > p.output_cap:
+                raise CPAError('observed_model_limit_exceeded', request_id)
+            if not isinstance(response.get('output'), list):
+                raise CPAError('invalid_output', request_id)
+            return Result(request_id, receipt, response)
+        except BaseException as exc:
+            if not settled:
+                not_sent = isinstance(exc, NotSent)
+                self.ledger.finish(request_id, 'rejected' if not_sent else 'unknown',
+                                   dict(receipt, failure_type=type(exc).__name__, provably_not_sent=not_sent),
+                                   usd=0.0 if not_sent else None, tokens=0 if not_sent else None)
+            if isinstance(exc, (CPAError, KeyboardInterrupt)):
+                raise
+            raise CPAError('unknown' if not isinstance(exc, NotSent) else 'not_sent', request_id) from None
+        finally:
+            if timer:
+                timer.cancel()
+            if hasattr(stream, 'close'):
+                stream.close()

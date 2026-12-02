@@ -1,0 +1,58 @@
+{
+ "observed": {
+  "pairs": 7,
+  "time_ratio": 0.6146549527651373,
+  "extra_successes_per_group": 2.0,
+  "live_over_on_finish": 0.8418480636846094,
+  "live_pairs": 7,
+  "time_passed": true,
+  "successes_passed": false,
+  "reading": "faster_only"
+ },
+ "predicted": {
+  "ablation_time_ratio": {
+   "p05": 0.384,
+   "median": 0.536,
+   "p95": 0.763
+  },
+  "ablation_extra_successes_per_group": {
+   "p05": 0.429,
+   "median": 2.143,
+   "p95": 3.571
+  },
+  "ablation_passes": {
+   "pairs": 7,
+   "time": 0.747,
+   "successes": 0.58025,
+   "both": 0.56975
+  },
+  "live_over_on_finish_time_ratio": {
+   "p05": 0.693,
+   "median": 0.988,
+   "p95": 1.44
+  }
+ },
+ "placed": {
+  "time_ratio": "within",
+  "extra_successes_per_group": "within",
+  "live_over_on_finish": "within"
+ },
+ "time_ratio_reading": "the model is enough for this cell",
+ "tests": {
+  "time": {
+   "passed": true,
+   "predicted_chance": 0.747
+  },
+  "successes": {
+   "passed": false,
+   "predicted_chance": 0.58025
+  },
+  "both": {
+   "passed": false,
+   "predicted_chance": 0.56975
+  }
+ },
+ "analysis": "rsi_ladder_v3_low_sched_result_v1_20261115/ANALYSIS.json",
+ "predictions": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/mechanism_model_v1_20261113/PREDICTIONS.v3-low-sched.json",
+ "predictions_written": "2026-11-14T03:05:32Z"
+}

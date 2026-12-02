@@ -1,0 +1,30 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-gline",
+ "cell_id": "stage0",
+ "user_approval_date": "2026-11-29",
+ "user_approval_text": "写G线",
+ "user_approval_answers": "用户 11/29 先说“写G线”。Claude 写设计、请两位审查员各审一次、交 Astra 写运行包的过程中，用户问“你现在在做什么”，Claude 答了，用户接着说“反正你看着推进”。G 线做不做由用户这句“写G线”定；第 0 步做哪些检查、规模、预算，都是 Claude 按 11/10、11/23 的交托定的。用户没有就第 0 步逐项批准。",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究",
+  "renewed": {
+   "date": "2026-11-23",
+   "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究。至少接下来10天是这样的"
+  }
+ },
+ "reading": "第 0 步只做不调用模型的环境检查（设计 rsi_gline_design_v1_20261129/DESIGN.zh-CN.md 的“第 0 步”）：九道候选题各起题目镜像的空容器，做磁盘、评分自检（没改过的容器评两次）、检查员克隆和清理空跑、按题加的一项检查（valgrind、外部地址的 HEAD、三道机器学习题同时 import），结果写进 STAGE0.json，筛查开始前提交。不发 Luna、Haiku 请求，不读评分以外的测试和参考解（评分自检只看分数），不改论题和研究底线，不买算力，不推送。",
+ "limits_set_by": "Claude",
+ "limits": {
+  "model_requests": 0,
+  "hours": 3,
+  "note": "九道题的镜像已拉好（IMAGE_PULL.json）。预计 1–2 小时；超过 3 小时 Claude 停下查原因。"
+ },
+ "ledgers_before": {
+  "luna_usd": 126.03,
+  "haiku_usd": 109.76,
+  "rsi_gline1_calls": 0
+ },
+ "machine": "Colima 虚拟机 tb2，先拿全局锁 DUAL_APPROACH.lock，用完停掉虚拟机。"
+}

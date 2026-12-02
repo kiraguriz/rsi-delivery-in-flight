@@ -1,0 +1,227 @@
+{
+ "model": "mechanism_model_v1_20261113 pools, unchanged; arms of power.py",
+ "b_line_scores_read": false,
+ "token_calibration": {
+  "low": {
+   "fixed_seconds_per_attempt": 2796,
+   "mean_work": {
+    "round": 4095,
+    "on_finish": 3036
+   },
+   "observed_ratio": 0.96
+  },
+  "medium": {
+   "fixed_seconds_per_attempt": 174,
+   "mean_work": {
+    "round": 4201,
+    "on_finish": 3362
+   },
+   "observed_ratio": 0.85
+  }
+ },
+ "hours": {
+  "low-hard": {
+   "block_minutes_three_groups": 37,
+   "sequential_minutes": 24,
+   "eight_blocks_hours": 6.6
+  },
+  "low-easy": {
+   "block_minutes_three_groups": 34,
+   "sequential_minutes": 20,
+   "eight_blocks_hours": 5.8
+  },
+  "medium-hard": {
+   "block_minutes_three_groups": 44,
+   "sequential_minutes": 27,
+   "eight_blocks_hours": 7.7
+  },
+  "medium-easy": {
+   "block_minutes_three_groups": 53,
+   "sequential_minutes": 32,
+   "eight_blocks_hours": 9.1
+  },
+  "scheduler-low": {
+   "block_minutes_three_groups": 69,
+   "sequential_minutes": 46,
+   "eight_blocks_hours": 12.2
+  }
+ },
+ "scenarios": [
+  {
+   "tasks": 4,
+   "pairs": 32,
+   "usefulness": 1.0,
+   "tokens_as": "work",
+   "passes": {
+    "time": 0.993,
+    "successes": 0.994,
+    "tokens": 0.984,
+    "time_and_successes": 0.989,
+    "all_three": 0.984,
+    "round_time": 1.0,
+    "round_successes": 0.976
+   },
+   "medians": {
+    "time": 0.691,
+    "tokens": 0.715,
+    "gain": 1.844,
+    "tokens_new_only_over_sequential": 1.525,
+    "tokens_on_finish_over_sequential": 1.098
+   }
+  },
+  {
+   "tasks": 4,
+   "pairs": 32,
+   "usefulness": 1.0,
+   "tokens_as": "tokens",
+   "passes": {
+    "time": 0.989,
+    "successes": 0.994,
+    "tokens": 0.924,
+    "time_and_successes": 0.985,
+    "all_three": 0.924,
+    "round_time": 1.0,
+    "round_successes": 0.979
+   },
+   "medians": {
+    "time": 0.692,
+    "tokens": 0.922,
+    "gain": 1.812,
+    "tokens_new_only_over_sequential": 1.105,
+    "tokens_on_finish_over_sequential": 1.021
+   }
+  },
+  {
+   "tasks": 4,
+   "pairs": 32,
+   "usefulness": 0.5,
+   "tokens_as": "work",
+   "passes": {
+    "time": 0.317,
+    "successes": 0.655,
+    "tokens": 0.447,
+    "time_and_successes": 0.296,
+    "all_three": 0.295,
+    "round_time": 1.0,
+    "round_successes": 0.663
+   },
+   "medians": {
+    "time": 0.908,
+    "tokens": 0.872,
+    "gain": 0.938,
+    "tokens_new_only_over_sequential": 1.182,
+    "tokens_on_finish_over_sequential": 1.028
+   }
+  },
+  {
+   "tasks": 4,
+   "pairs": 32,
+   "usefulness": 0.5,
+   "tokens_as": "tokens",
+   "passes": {
+    "time": 0.258,
+    "successes": 0.627,
+    "tokens": 0.334,
+    "time_and_successes": 0.245,
+    "all_three": 0.225,
+    "round_time": 0.999,
+    "round_successes": 0.632
+   },
+   "medians": {
+    "time": 0.915,
+    "tokens": 0.962,
+    "gain": 0.906,
+    "tokens_new_only_over_sequential": 1.048,
+    "tokens_on_finish_over_sequential": 1.009
+   }
+  },
+  {
+   "tasks": 3,
+   "pairs": 24,
+   "usefulness": 1.0,
+   "tokens_as": "work",
+   "passes": {
+    "time": 0.954,
+    "successes": 0.961,
+    "tokens": 0.928,
+    "time_and_successes": 0.937,
+    "all_three": 0.922,
+    "round_time": 1.0,
+    "round_successes": 0.953
+   },
+   "medians": {
+    "time": 0.7,
+    "tokens": 0.716,
+    "gain": 1.917,
+    "tokens_new_only_over_sequential": 1.483,
+    "tokens_on_finish_over_sequential": 1.064
+   }
+  },
+  {
+   "tasks": 3,
+   "pairs": 24,
+   "usefulness": 1.0,
+   "tokens_as": "tokens",
+   "passes": {
+    "time": 0.938,
+    "successes": 0.96,
+    "tokens": 0.729,
+    "time_and_successes": 0.925,
+    "all_three": 0.727,
+    "round_time": 1.0,
+    "round_successes": 0.951
+   },
+   "medians": {
+    "time": 0.706,
+    "tokens": 0.942,
+    "gain": 1.875,
+    "tokens_new_only_over_sequential": 1.072,
+    "tokens_on_finish_over_sequential": 1.01
+   }
+  },
+  {
+   "tasks": 3,
+   "pairs": 24,
+   "usefulness": 0.5,
+   "tokens_as": "work",
+   "passes": {
+    "time": 0.213,
+    "successes": 0.503,
+    "tokens": 0.319,
+    "time_and_successes": 0.201,
+    "all_three": 0.201,
+    "round_time": 0.99,
+    "round_successes": 0.551
+   },
+   "medians": {
+    "time": 0.919,
+    "tokens": 0.876,
+    "gain": 0.958,
+    "tokens_new_only_over_sequential": 1.158,
+    "tokens_on_finish_over_sequential": 1.025
+   }
+  },
+  {
+   "tasks": 3,
+   "pairs": 24,
+   "usefulness": 0.5,
+   "tokens_as": "tokens",
+   "passes": {
+    "time": 0.205,
+    "successes": 0.491,
+    "tokens": 0.237,
+    "time_and_successes": 0.187,
+    "all_three": 0.157,
+    "round_time": 0.988,
+    "round_successes": 0.551
+   },
+   "medians": {
+    "time": 0.916,
+    "tokens": 0.97,
+    "gain": 0.958,
+    "tokens_new_only_over_sequential": 1.034,
+    "tokens_on_finish_over_sequential": 1.004
+   }
+  }
+ ]
+}

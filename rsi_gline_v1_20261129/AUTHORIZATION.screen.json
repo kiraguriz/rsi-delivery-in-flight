@@ -1,0 +1,42 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "screen",
+ "user_approval_date": "2026-11-29",
+ "user_approval_text": "写G线",
+ "user_approval_answers": "用户 11/29 先说“写G线”；Claude 写设计、审运行包的过程中，用户问“你现在在做什么”，Claude 答了，用户接着说“反正你看着推进”。G 线做不做由用户这句“写G线”定；筛查的门槛、次序、规模和上限都写在锁定的设计里，是 Claude 按 11/10、11/23 的交托定的，用户没有就筛查逐项批准。上面 user_approval_text 引的是用户这一轮的原话，不是对筛查各项的批准。",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究",
+  "renewed": {
+   "date": "2026-11-23",
+   "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究。至少接下来10天是这样的"
+  }
+ },
+ "reading": "G 线（设计 rsi_gline_design_v1_20261129/DESIGN.zh-CN.md）在按事先写死的规则、从没让 Luna 做过的题里选出的配置上重做 F 线的检验。这份批准只管第一阶段的筛查：第 0 步九道题都过了（STAGE0.json），按锁定的次序在 low 上一个一个筛，每个候选点最多 2 个筛查组（坏在基础设施上的每道题两遍合计最多顶替一次），凑够 3 个入选的就停；第一遍不够 3 个时按写死的规则挪一档再筛一遍。筛查组照 F 线：8 次尝试、最多 4 个同时、不带停止工具，执行者 Luna low（或挪档后的档位）、写手 Luna high、检查员 Haiku high；笔记写好、通过检查后不送给任何人。每组过不过五条门槛由程序在公开记录锁定之后才读这一组的分来判。正式轮另有自己的锁和批准文件。主句和论文不动；研究底线没有动；没有改论题、没有买算力、没有推送。",
+ "limits_set_by": "Claude",
+ "screen_caps": {
+  "hours": 24,
+  "luna_usd": 25.0,
+  "haiku_usd": 14.0,
+  "max_requests": 65000,
+  "max_tokens": 1100000000
+ },
+ "per_group": {
+  "haiku_guard_usd": 5.0,
+  "budget_usd": 39.0,
+  "max_requests": 4000,
+  "max_tokens": 60000000,
+  "reserve_before_a_group": "这一组整段的时钟加 30 分钟清理、Haiku $4.32、Luna $1.53、4,000 次请求、6,000 万 token"
+ },
+ "limits_note": "保险上限只为防失控，不是预计花费。预计 10–20 个组、每组 25–60 分钟，约 6–16 小时；Luna 约 $3–8、检查员约 $2–5。筛查的用时是各段运行用时相加，停下等排查的时间不算。",
+ "other_limits": {
+  "luna_ceiling": "none（用户 11/07）",
+  "haiku_ceiling_usd_this_round": 165.0,
+  "haiku_profile_ceiling_usd": 200.0,
+  "haiku_ledger_before_this_round_usd": 109.76,
+  "luna_ledger_before_this_round_usd": 126.03
+ },
+ "machine": "Colima 虚拟机 tb2（每段由运行自己起停），先拿全局锁 DUAL_APPROACH.lock；Luna 走本机 CPA 代理。"
+}

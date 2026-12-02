@@ -1,0 +1,77 @@
+{
+  "cell": "gs-none-hfmi-1",
+  "category": "infra",
+  "reasons": [
+    "driver",
+    "driver exception: the screening driver, started from a background shell of the Claude Code session, and this leg's runner (pid 80115) ended at about 21:19:09 CST on 11/29 without TERMINAL.json; the session's notice on 12/01 says the background shell did not finish before that session ended. Not caused by a fault this package records: the last memory frame (03:19:07Z) shows the VM with 5.9 GiB available and host pressure normal, and the macOS log has no jetsam or memorystatus entry in 21:18:30-21:19:40. tb2 was found stopped on 12/01. Treated as the design's replaceable driver fault.",
+    "missing GROUP.json",
+    "missing public attempt locks or end times",
+    "missing or failed delivery audit"
+  ],
+  "gates": [
+    false,
+    true,
+    true,
+    false,
+    false
+  ],
+  "passed": false,
+  "in_flight": 3,
+  "registered_in_flight": 3,
+  "wrong_in_flight": 0,
+  "source_first": 1,
+  "stable": false,
+  "haiku_usd": 0.05660037500000002,
+  "process_haiku_usd": 0.05766896000000002,
+  "seconds": null,
+  "first_correct": 5,
+  "started_positions": [
+    "b01-sh-a1",
+    "b01-sh-a2",
+    "b01-sh-a3",
+    "b01-sh-a4",
+    "b01-sh-a5",
+    "b01-sh-a6",
+    "b01-sh-a7",
+    "b01-sh-a8"
+  ],
+  "missing_first": [
+    "b01-sh-a5",
+    "b01-sh-a7",
+    "b01-sh-a8"
+  ],
+  "missing_second": [
+    "b01-sh-a5",
+    "b01-sh-a7",
+    "b01-sh-a8"
+  ],
+  "group_cost_usd": 0.09411423499999999,
+  "process_costs": {
+    "rsi-gline1-gs-none-hfmi-1-1": {
+      "luna": {
+        "requests": 77,
+        "count_requests": 0,
+        "tokens": 1775683,
+        "tokens_upper": 1775683,
+        "booked_tokens": 1775683,
+        "usd": 0.34358166,
+        "unknown": 1,
+        "resent": 0
+      },
+      "haiku": {
+        "requests": 132,
+        "count_requests": 66,
+        "tokens": 960075,
+        "tokens_upper": 960075,
+        "booked_tokens": 960075,
+        "usd": 0.05766896000000002,
+        "unknown": 0,
+        "resent": 0
+      }
+    }
+  },
+  "status": "pending",
+  "second_pass": "stop",
+  "reason": "待第一个有效组",
+  "public_sha256": "63d668eb724957791b4e12a51450f739a3971c6048feea6c83e4a2d2cd3b59df"
+}

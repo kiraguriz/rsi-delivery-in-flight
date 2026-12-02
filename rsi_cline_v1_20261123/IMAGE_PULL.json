@@ -1,0 +1,56 @@
+{
+  "schema": "rsi-cline/1-image-pull",
+  "utc": "2026-11-23T13:40:50Z",
+  "platform": "linux/amd64",
+  "vm_stopped": true,
+  "images": [
+    {
+      "task": "chess-best-move",
+      "ref": "alexgshaw/chess-best-move:20251031",
+      "pulled": true,
+      "id": "sha256:bb447f94d9e2a8ed879f85c85a514b213b7418f9fe11fd7b2428a0b0e436e647",
+      "bytes": 240211717,
+      "seconds": 4.0
+    },
+    {
+      "task": "constraints-scheduling",
+      "ref": "alexgshaw/constraints-scheduling:20251031",
+      "pulled": true,
+      "id": "sha256:567ce5a189f8d11ac461790876e934cc7af38391baf89a78f95f4dafc1fec3b0",
+      "bytes": 49852952,
+      "seconds": 1.6
+    },
+    {
+      "task": "gcode-to-text",
+      "ref": "alexgshaw/gcode-to-text:20251031",
+      "pulled": true,
+      "id": "sha256:0979ef40c6a3e8c4e7ab5b6c2524c74625a84799e15cd45dd98dcf83b11efd4d",
+      "bytes": 45044606,
+      "seconds": 1.1
+    },
+    {
+      "task": "headless-terminal",
+      "ref": "alexgshaw/headless-terminal:20251031",
+      "pulled": true,
+      "id": "sha256:eb7e209672bf6cef2785fafd9e13509b10626c327bcc2b37f5bf40ca83eaf3aa",
+      "bytes": 62285180,
+      "seconds": 1.3
+    },
+    {
+      "task": "large-scale-text-editing",
+      "ref": "alexgshaw/large-scale-text-editing:20251031",
+      "pulled": true,
+      "id": "sha256:719adca3f1388220546ce6a155eee56eff3c4fe318183100320606a210f6b59c",
+      "bytes": 73316987,
+      "seconds": 2.0
+    },
+    {
+      "task": "write-compressor",
+      "ref": "alexgshaw/write-compressor:20251031",
+      "pulled": true,
+      "id": "sha256:3618e1f8a997b437c09cd3dbaac736705809c05f6f12f584b65722175970ebe1",
+      "bytes": 291927726,
+      "seconds": 8.1
+    }
+  ]
+}

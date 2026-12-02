@@ -1,0 +1,18 @@
+cell            no-note attempts  endings                                   median s by ending
+s2-low-mjcf       12   stopped   9 (75%)  {'stopped': 9, 'done': 1, 'safety_ceiling': 2}   {'stopped': 270, 'done': 674, 'safety_ceiling': 926}
+s2-low-ptcli      12   stopped   2 (17%)  {None: 1, 'done': 7, 'stopped': 2, 'safety_ceiling': 2}   {None: 254, 'done': 619, 'stopped': 690, 'safety_ceiling': 1014}
+s2-medium-eig     12   stopped   2 (17%)  {'done': 10, 'stopped': 2}   {'done': 189, 'stopped': 423}
+s2-medium-cfi     12   stopped   1 (8%)  {'done': 11, 'stopped': 1}   {'done': 157, 'stopped': 290}
+s2-low-eig        12   stopped   4 (33%)  {'stopped': 4, 'done': 8}   {'stopped': 161, 'done': 382}
+s2-low-gitmb      12   stopped   3 (25%)  {'stopped': 3, 'safety_ceiling': 5, 'done': 4}   {'stopped': 695, 'safety_ceiling': 906, 'done': 419}
+s2-high-sparql    12   stopped   0 (0%)  {'done': 12}   {'done': 203}
+
+s3-low-pmars      12   stopped   0 (0%)  {'done': 11, None: 1}   {'done': 581, None: 610}
+s3-none-ptcli     12   stopped   0 (0%)  {None: 5, 'safety_ceiling': 4, 'done': 3}   {None: 582, 'safety_ceiling': 923, 'done': 537}
+s3-medium-mjcf    12   stopped   4 (33%)  {'safety_ceiling': 5, 'done': 3, 'stopped': 4}   {'safety_ceiling': 920, 'done': 560, 'stopped': 234}
+
+b2-low-sched      95   stopped  41 (43%)  {'stopped': 41, 'done': 50, 'safety_ceiling': 3, None: 1}   {'stopped': 876, 'done': 357, 'safety_ceiling': 1867, None: 160}
+b2-medium-eig    114   stopped  21 (18%)  {'safety_ceiling': 6, 'done': 86, 'stopped': 21, None: 1}   {'safety_ceiling': 936, 'done': 290, 'stopped': 180, None: 742}
+b2-high-sparql    99   stopped   0 (0%)  {'done': 99}   {'done': 200}
+b2-medium-mjcf   186   stopped 123 (66%)  {'stopped': 123, 'safety_ceiling': 52, 'done': 11}   {'stopped': 253, 'safety_ceiling': 1021, 'done': 694}
+

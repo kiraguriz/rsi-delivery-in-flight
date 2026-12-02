@@ -1,0 +1,80 @@
+{
+  "schema": "rsi-gline/1-task-fetch",
+  "repository": "laude-institute/terminal-bench-2",
+  "commit": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+  "folder": "gline-v1-tasks",
+  "tasks": [
+    {
+      "task": "custom-memory-heap-crash",
+      "reused": false,
+      "tree": "68499fab853461d2fbd542fff1c14e7e56797450",
+      "files": 10,
+      "bytes": 22598,
+      "skipped": "solution"
+    },
+    {
+      "task": "mteb-retrieve",
+      "reused": false,
+      "tree": "e058bacafa170bd6392ad35e26f14ca7cc1fe26c",
+      "files": 6,
+      "bytes": 4434,
+      "skipped": "solution"
+    },
+    {
+      "task": "extract-moves-from-video",
+      "reused": false,
+      "tree": "90e025fac7967a31e9cd927e18924f8dfc0c8d2b",
+      "files": 5,
+      "bytes": 5372,
+      "skipped": "solution"
+    },
+    {
+      "task": "prove-plus-comm",
+      "reused": false,
+      "tree": "aef95b5c635e4bfd70bff59c17337bf06dd254e4",
+      "files": 6,
+      "bytes": 3411,
+      "skipped": "solution"
+    },
+    {
+      "task": "caffe-cifar-10",
+      "reused": false,
+      "tree": "b6ca7a9f077072ac1ee14410141071b12d7a43ab",
+      "files": 5,
+      "bytes": 8448,
+      "skipped": "solution"
+    },
+    {
+      "task": "cobol-modernization",
+      "reused": false,
+      "tree": "a0d633fdd56cbdfcc80f2826dcee2a7b3eab78be",
+      "files": 10,
+      "bytes": 11672,
+      "skipped": "solution"
+    },
+    {
+      "task": "hf-model-inference",
+      "reused": false,
+      "tree": "97812129848f17a5f5f6760af35f7221d3f051ad",
+      "files": 5,
+      "bytes": 6481,
+      "skipped": "solution"
+    },
+    {
+      "task": "mailman",
+      "reused": false,
+      "tree": "76d1d2455be168d583e95020f84f1fc284bc5134",
+      "files": 6,
+      "bytes": 16030,
+      "skipped": "solution"
+    },
+    {
+      "task": "adaptive-rejection-sampler",
+      "reused": false,
+      "tree": "e27a8bafe51e4a227cc1bbffab99601544bc5bee",
+      "files": 6,
+      "bytes": 18890,
+      "skipped": "solution"
+    }
+  ]
+}

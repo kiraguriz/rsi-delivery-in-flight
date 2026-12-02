@@ -1,0 +1,58 @@
+# Shared by future Opus and Codex experiments. No live run is authorized by this file.
+schema = "research-claude/1"
+checked = "2026-10-31"
+base_url = "https://api.anthropic.com/v1"
+api_version = "2026-10-21"
+model = "claude-haiku-5-5"
+effort = "high"
+service_tier = "standard_only"
+max_output_tokens = 128000
+context_window = 1000000
+input_hard_cap = 872000
+# Native Messages, not OpenAI Responses. No temperature/top_p/top_k/seed.
+# Each future runner must own its history/compaction policy; no silent history rewrite.
+sources = [
+  "https://platform.claude.com/docs/en/models/haiku-5-5/overview",
+  "https://platform.claude.com/docs/en/build-with-claude/effort",
+  "https://platform.claude.com/docs/en/api/migration-2026-10-21",
+  "https://platform.claude.com/docs/en/build-with-claude/streaming",
+]
+
+[key]
+env = "ANTHROPIC_API_KEY"
+file = "~/.config/research-anthropic/api-key"
+# Optional for a key that can select multiple workspaces; never reuse OpenAI's key.
+workspace_env = "ANTHROPIC_WORKSPACE_ID"
+
+[transport]
+timeout_seconds = 3600
+idle_seconds = 900
+retry_attempts = 5
+retry_initial_seconds = 30
+retry_max_seconds = 60
+# Only explicit rate_limit_error HTTP 429 is retried. No replay after ambiguous delivery.
+
+[budget]
+# One local ledger for BOTH lines; this is not a live Claude Platform balance query.
+ceiling_usd = 100.0
+ledger_file = "/Volumes/Apple/ResearchRuntime/claude-platform-v1/usage.sqlite3"
+max_inflight = 8
+max_inflight_per_line = 4
+
+[prices]
+per_tokens = 1000000
+long_context_above = 100000
+
+[prices.short]
+input = 0.10
+output = 0.50
+cache_read = 0.01
+cache_write_5m = 0.125
+cache_write_1h = 0.20
+
+[prices.long]
+input = 0.50
+output = 2.50
+cache_read = 0.05
+cache_write_5m = 0.625
+cache_write_1h = 1.00

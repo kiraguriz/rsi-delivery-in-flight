@@ -1,0 +1,2684 @@
+{
+ "utc": "2026-11-19T04:13:56Z",
+ "rule": {
+  "cell": "three blocks, each one round group of eight attempts: four without a note, then four that start with the block's note when the writer gave one",
+  "gates": {
+   "1": "of the 12 first-wave attempts at least 10 graded; of the graded at least 3 right and at least 3 wrong",
+   "2": "of the graded first-wave attempts that ended done, at least 50% right (holds with none)",
+   "3": "a note that passed the writer's check in at least 2 of the 3 blocks",
+   "4": "at least 6 graded second-wave attempts that started with the note, and their share right not below the graded first-wave attempts' share right"
+  },
+  "order": [
+   [
+    "s2-low-mjcf",
+    "tune-mjcf",
+    "low"
+   ],
+   [
+    "s2-low-ptcli",
+    "pytorch-model-cli",
+    "low"
+   ],
+   [
+    "s2-medium-eig",
+    "largest-eigenval",
+    "medium"
+   ],
+   [
+    "s2-medium-cfi",
+    "code-from-image",
+    "medium"
+   ],
+   [
+    "s2-low-eig",
+    "largest-eigenval",
+    "low"
+   ],
+   [
+    "s2-low-gitmb",
+    "git-multibranch",
+    "low"
+   ],
+   [
+    "s2-high-sparql",
+    "sparql-university",
+    "high"
+   ]
+  ],
+  "one_effort_a_task": true,
+  "tasks_max": 4,
+  "tasks_min": 3,
+  "fewer": "with fewer tasks than tasks_min the formal round does not start; the screen is reported and the user told",
+  "used_before": {
+   "tune-mjcf": "an earlier round on delayed delivery ran on it",
+   "sparql-university": "the writer's check was widened on it (writer_concrete_v2_20261115)"
+  },
+  "broken": "a cell that breaks is reported as it stands; no block is run again and none is added",
+  "pooled": "never: a screen attempt is in no judgment"
+ },
+ "reviews": {
+  "s2-high-sparql": "task_screen_bline_v2_result_v1_20261118/s2-high-sparql",
+  "s2-low-eig": "task_screen_bline_v2_result_v1_20261118/s2-low-eig",
+  "s2-low-gitmb": "task_screen_bline_v2_result_v1_20261118/s2-low-gitmb",
+  "s2-low-mjcf": "task_screen_bline_v2_result_v1_20261118/s2-low-mjcf",
+  "s2-low-ptcli": "task_screen_bline_v2_result_v1_20261118/s2-low-ptcli",
+  "s2-medium-cfi": "task_screen_bline_v2_result_v1_20261118/s2-medium-cfi",
+  "s2-medium-eig": "task_screen_bline_v2_result_v1_20261118/s2-medium-eig"
+ },
+ "missing": [],
+ "results": {
+  "s2-low-mjcf": {
+   "task": "tune-mjcf",
+   "effort": "low",
+   "blocks_started": [
+    1,
+    2,
+    3
+   ],
+   "blocks_whole": [
+    1,
+    2,
+    3
+   ],
+   "first": {
+    "started": 12,
+    "graded": 12,
+    "right": 4,
+    "done": 1,
+    "done_right": 1,
+    "statuses": {
+     "done": 1,
+     "safety_ceiling": 2,
+     "stopped": 9
+    },
+    "median_active_seconds": 492.90431702136993
+   },
+   "with_note": {
+    "started": 4,
+    "graded": 4,
+    "right": 4,
+    "done": 3,
+    "done_right": 3,
+    "statuses": {
+     "done": 3,
+     "safety_ceiling": 1
+    },
+    "median_active_seconds": 690.210081577301
+   },
+   "second_without_note": {
+    "started": 8,
+    "graded": 8,
+    "right": 5,
+    "done": 1,
+    "done_right": 1,
+    "statuses": {
+     "done": 1,
+     "safety_ceiling": 4,
+     "stopped": 3
+    },
+    "median_active_seconds": 900.0343910455704
+   },
+   "note_blocks": 2,
+   "blocks": [
+    {
+     "block": 1,
+     "note": true,
+     "source": "b01-rd-a3",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    },
+    {
+     "block": 2,
+     "note": true,
+     "source": "b02-rd-a7",
+     "source_wave": 2,
+     "source_right": true,
+     "started_with_note": 0
+    },
+    {
+     "block": 3,
+     "note": false,
+     "source": null,
+     "source_wave": null,
+     "source_right": null,
+     "started_with_note": 0
+    }
+   ],
+   "second_grading_agrees": true,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 1,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 502.93915009498596,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 1,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 575.6437609195709,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 1,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 674.3187031745911,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 1,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 482.8694839477539,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a5",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 1,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 1188.0566608905792,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a6",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 1,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 687.8166172504425,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a7",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 1,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 692.6035459041595,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a8",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 1,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 401.4715120792389,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a1",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 2,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 212.82261109352112,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a2",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 2,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 228.57118105888367,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a3",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 2,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 269.61572670936584,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a4",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 2,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 201.88870191574097,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a5",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 2,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 953.846296787262,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a6",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 2,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 921.1274201869965,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a7",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 2,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 878.9413619041443,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a8",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 2,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "stopped",
+     "active_seconds": 111.14615392684937,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a1",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 3,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 196.23469519615173,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a2",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 3,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 902.6551818847656,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a3",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 3,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 950.2804319858551,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a4",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 3,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 581.4204280376434,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a5",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 3,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 1348.8707110881805,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a6",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 3,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 945.6684322357178,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a7",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 3,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "stopped",
+     "active_seconds": 235.40394067764282,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a8",
+     "process": "rsi-bscreen-low-mjcf1",
+     "block": 3,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "stopped",
+     "active_seconds": 571.26819896698,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    }
+   ],
+   "gates": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": false
+   },
+   "eligible": false,
+   "described": {
+    "share_right_first_wave": 0.333,
+    "share_right_with_note": 1.0,
+    "median_seconds_first_wave": 492.90431702136993,
+    "median_seconds_with_note": 690.210081577301,
+    "note": "reported, not gated on beyond gate 4: the second wave always runs after the first and a cell gives at most three notes"
+   }
+  },
+  "s2-low-ptcli": {
+   "task": "pytorch-model-cli",
+   "effort": "low",
+   "blocks_started": [
+    1,
+    2,
+    3
+   ],
+   "blocks_whole": [
+    2,
+    3
+   ],
+   "first": {
+    "started": 12,
+    "graded": 11,
+    "right": 10,
+    "done": 7,
+    "done_right": 7,
+    "statuses": {
+     "None": 1,
+     "done": 7,
+     "safety_ceiling": 2,
+     "stopped": 2
+    },
+    "median_active_seconds": 623.8104780912399
+   },
+   "with_note": {
+    "started": 8,
+    "graded": 8,
+    "right": 8,
+    "done": 8,
+    "done_right": 8,
+    "statuses": {
+     "done": 8
+    },
+    "median_active_seconds": 277.0098965167999
+   },
+   "second_without_note": {
+    "started": 0,
+    "graded": 0,
+    "right": 0,
+    "done": 0,
+    "done_right": 0,
+    "statuses": {},
+    "median_active_seconds": null
+   },
+   "note_blocks": 2,
+   "blocks": [
+    {
+     "block": 2,
+     "note": true,
+     "source": "b02-rd-a3",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    },
+    {
+     "block": 3,
+     "note": true,
+     "source": "b03-rd-a3",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    }
+   ],
+   "second_grading_agrees": true,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bscreen-low-ptcli1",
+     "block": 1,
+     "n": 1,
+     "wave": 1,
+     "actor_status": null,
+     "active_seconds": 253.55315399169922,
+     "note_at_start": false,
+     "reward": null,
+     "reward2": null
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bscreen-low-ptcli1",
+     "block": 1,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 459.38728976249695,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bscreen-low-ptcli1",
+     "block": 1,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 854.4833359718323,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bscreen-low-ptcli1",
+     "block": 1,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 772.1346259117126,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a1",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 2,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 619.008543252945,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a2",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 2,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 608.5060820579529,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a3",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 2,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 390.28914618492126,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a4",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 2,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 371.73118591308594,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a5",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 2,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 260.9599406719208,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a6",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 2,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 247.45984888076782,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a7",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 2,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 285.53712701797485,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a8",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 2,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 268.482666015625,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a1",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 3,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 1123.9496867656708,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a2",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 3,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 904.4690718650818,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a3",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 3,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 628.6124129295349,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a4",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 3,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 748.1543757915497,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a5",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 3,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 481.1581528186798,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a6",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 3,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 295.4577260017395,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a7",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 3,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 368.79414105415344,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a8",
+     "process": "rsi-bscreen-low-ptcli2",
+     "block": 3,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 219.09228801727295,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    }
+   ],
+   "gates": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "4": true
+   },
+   "eligible": false,
+   "described": {
+    "share_right_first_wave": 0.909,
+    "share_right_with_note": 1.0,
+    "median_seconds_first_wave": 623.8104780912399,
+    "median_seconds_with_note": 277.0098965167999,
+    "note": "reported, not gated on beyond gate 4: the second wave always runs after the first and a cell gives at most three notes"
+   }
+  },
+  "s2-medium-eig": {
+   "task": "largest-eigenval",
+   "effort": "medium",
+   "blocks_started": [
+    1,
+    2,
+    3
+   ],
+   "blocks_whole": [
+    1,
+    2,
+    3
+   ],
+   "first": {
+    "started": 12,
+    "graded": 12,
+    "right": 9,
+    "done": 10,
+    "done_right": 9,
+    "statuses": {
+     "done": 10,
+     "stopped": 2
+    },
+    "median_active_seconds": 231.39840698242188
+   },
+   "with_note": {
+    "started": 8,
+    "graded": 8,
+    "right": 7,
+    "done": 8,
+    "done_right": 7,
+    "statuses": {
+     "done": 8
+    },
+    "median_active_seconds": 184.68964791297913
+   },
+   "second_without_note": {
+    "started": 4,
+    "graded": 4,
+    "right": 2,
+    "done": 1,
+    "done_right": 1,
+    "statuses": {
+     "done": 1,
+     "stopped": 3
+    },
+    "median_active_seconds": 186.98402667045593
+   },
+   "note_blocks": 2,
+   "blocks": [
+    {
+     "block": 1,
+     "note": true,
+     "source": "b01-rd-a2",
+     "source_wave": 1,
+     "source_right": false,
+     "started_with_note": 4
+    },
+    {
+     "block": 2,
+     "note": false,
+     "source": "b02-rd-a1",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 0
+    },
+    {
+     "block": 3,
+     "note": true,
+     "source": "b03-rd-a1",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    }
+   ],
+   "second_grading_agrees": false,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 1,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 266.3713719844818,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 1,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 153.9442937374115,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 1,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 374.4089300632477,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 1,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 159.35207390785217,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a5",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 1,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 433.8424289226532,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a6",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 1,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 125.64683985710144,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a7",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 1,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 137.10384321212769,
+     "note_at_start": true,
+     "reward": 0.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a8",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 1,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 94.85373115539551,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a1",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 2,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 198.35252714157104,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a2",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 2,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 171.12570595741272,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a3",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 2,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 372.88367104530334,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a4",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 2,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 264.4442868232727,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a5",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 2,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "stopped",
+     "active_seconds": 182.86418199539185,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a6",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 2,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 191.10387134552002,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a7",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 2,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "stopped",
+     "active_seconds": 173.34166502952576,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a8",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 2,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "stopped",
+     "active_seconds": 254.1476080417633,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a1",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 3,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 119.41969203948975,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a2",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 3,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 180.5163869857788,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a3",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 3,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 473.44943404197693,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a4",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 3,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 512.286404132843,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a5",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 3,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 367.8838369846344,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a6",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 3,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 166.71519494056702,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a7",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 3,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 202.66410088539124,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a8",
+     "process": "rsi-bscreen-medium-eig1",
+     "block": 3,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 742.8390567302704,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    }
+   ],
+   "gates": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true
+   },
+   "eligible": true,
+   "described": {
+    "share_right_first_wave": 0.75,
+    "share_right_with_note": 0.875,
+    "median_seconds_first_wave": 231.39840698242188,
+    "median_seconds_with_note": 184.68964791297913,
+    "note": "reported, not gated on beyond gate 4: the second wave always runs after the first and a cell gives at most three notes"
+   }
+  },
+  "s2-medium-cfi": {
+   "task": "code-from-image",
+   "effort": "medium",
+   "blocks_started": [
+    1,
+    2,
+    3
+   ],
+   "blocks_whole": [
+    1,
+    2,
+    3
+   ],
+   "first": {
+    "started": 12,
+    "graded": 12,
+    "right": 11,
+    "done": 11,
+    "done_right": 11,
+    "statuses": {
+     "done": 11,
+     "stopped": 1
+    },
+    "median_active_seconds": 164.7162709236145
+   },
+   "with_note": {
+    "started": 12,
+    "graded": 12,
+    "right": 12,
+    "done": 11,
+    "done_right": 11,
+    "statuses": {
+     "done": 11,
+     "stopped": 1
+    },
+    "median_active_seconds": 383.24046754837036
+   },
+   "second_without_note": {
+    "started": 0,
+    "graded": 0,
+    "right": 0,
+    "done": 0,
+    "done_right": 0,
+    "statuses": {},
+    "median_active_seconds": null
+   },
+   "note_blocks": 3,
+   "blocks": [
+    {
+     "block": 1,
+     "note": true,
+     "source": "b01-rd-a1",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    },
+    {
+     "block": 2,
+     "note": true,
+     "source": "b02-rd-a1",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    },
+    {
+     "block": 3,
+     "note": true,
+     "source": "b03-rd-a1",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    }
+   ],
+   "second_grading_agrees": true,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 1,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 176.681565284729,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 1,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 289.63702297210693,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 1,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 136.72821593284607,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 1,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 157.4851930141449,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a5",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 1,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 977.5268549919128,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a6",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 1,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 121.79429984092712,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a7",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 1,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 203.88812589645386,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a8",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 1,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 295.5652902126312,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a1",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 2,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 156.13832592964172,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a2",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 2,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 153.3956527709961,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a3",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 2,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 149.64443635940552,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a4",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 2,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 203.30308604240417,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a5",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 2,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "stopped",
+     "active_seconds": 699.6959748268127,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a6",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 2,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 543.534661769867,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a7",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 2,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 551.651209115982,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a8",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 2,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 867.8672168254852,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a1",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 3,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 177.71627187728882,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a2",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 3,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 171.9473488330841,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a3",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 3,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 134.98623490333557,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a4",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 3,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 233.8428909778595,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a5",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 3,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 425.622123003006,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a6",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 3,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 163.84014987945557,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a7",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 3,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 286.3453688621521,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a8",
+     "process": "rsi-bscreen-medium-cfi2",
+     "block": 3,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 340.85881209373474,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    }
+   ],
+   "gates": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "4": true
+   },
+   "eligible": false,
+   "described": {
+    "share_right_first_wave": 0.917,
+    "share_right_with_note": 1.0,
+    "median_seconds_first_wave": 164.7162709236145,
+    "median_seconds_with_note": 383.24046754837036,
+    "note": "reported, not gated on beyond gate 4: the second wave always runs after the first and a cell gives at most three notes"
+   }
+  },
+  "s2-low-eig": {
+   "task": "largest-eigenval",
+   "effort": "low",
+   "blocks_started": [
+    1,
+    2,
+    3
+   ],
+   "blocks_whole": [
+    1,
+    2,
+    3
+   ],
+   "first": {
+    "started": 12,
+    "graded": 12,
+    "right": 8,
+    "done": 8,
+    "done_right": 8,
+    "statuses": {
+     "done": 8,
+     "stopped": 4
+    },
+    "median_active_seconds": 335.20113468170166
+   },
+   "with_note": {
+    "started": 12,
+    "graded": 12,
+    "right": 11,
+    "done": 12,
+    "done_right": 11,
+    "statuses": {
+     "done": 12
+    },
+    "median_active_seconds": 136.26170539855957
+   },
+   "second_without_note": {
+    "started": 0,
+    "graded": 0,
+    "right": 0,
+    "done": 0,
+    "done_right": 0,
+    "statuses": {},
+    "median_active_seconds": null
+   },
+   "note_blocks": 3,
+   "blocks": [
+    {
+     "block": 1,
+     "note": true,
+     "source": "b01-rd-a3",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    },
+    {
+     "block": 2,
+     "note": true,
+     "source": "b02-rd-a3",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    },
+    {
+     "block": 3,
+     "note": true,
+     "source": "b03-rd-a4",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    }
+   ],
+   "second_grading_agrees": false,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 1,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 169.47957181930542,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 1,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 151.9490101337433,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 1,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 342.2096519470215,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 1,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 431.10343313217163,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a5",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 1,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 97.29537105560303,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a6",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 1,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 98.18973588943481,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a7",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 1,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 109.54325079917908,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a8",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 1,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 93.49698495864868,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a1",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 2,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 459.00216817855835,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a2",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 2,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 286.3388650417328,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a3",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 2,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 336.1574912071228,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a4",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 2,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 334.2447781562805,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a5",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 2,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 108.74822878837585,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a6",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 2,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 127.35945081710815,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a7",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 2,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 157.1589798927307,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a8",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 2,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 145.163959980011,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a1",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 3,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 119.75644779205322,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a2",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 3,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 420.96905994415283,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a3",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 3,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 498.81890892982483,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a4",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 3,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 328.08706521987915,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a5",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 3,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 147.06114792823792,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a6",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 3,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 200.15946984291077,
+     "note_at_start": true,
+     "reward": 0.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a7",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 3,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 194.17311096191406,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a8",
+     "process": "rsi-bscreen-low-eig1",
+     "block": 3,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 204.8836441040039,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    }
+   ],
+   "gates": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true
+   },
+   "eligible": true,
+   "described": {
+    "share_right_first_wave": 0.667,
+    "share_right_with_note": 0.917,
+    "median_seconds_first_wave": 335.20113468170166,
+    "median_seconds_with_note": 136.26170539855957,
+    "note": "reported, not gated on beyond gate 4: the second wave always runs after the first and a cell gives at most three notes"
+   }
+  },
+  "s2-low-gitmb": {
+   "task": "git-multibranch",
+   "effort": "low",
+   "blocks_started": [
+    1,
+    2,
+    3
+   ],
+   "blocks_whole": [
+    2,
+    3
+   ],
+   "first": {
+    "started": 12,
+    "graded": 12,
+    "right": 10,
+    "done": 4,
+    "done_right": 4,
+    "statuses": {
+     "done": 4,
+     "safety_ceiling": 5,
+     "stopped": 3
+    },
+    "median_active_seconds": 809.7021334171295
+   },
+   "with_note": {
+    "started": 8,
+    "graded": 7,
+    "right": 7,
+    "done": 3,
+    "done_right": 3,
+    "statuses": {
+     "None": 1,
+     "done": 3,
+     "safety_ceiling": 4
+    },
+    "median_active_seconds": 664.6440336704254
+   },
+   "second_without_note": {
+    "started": 4,
+    "graded": 4,
+    "right": 3,
+    "done": 3,
+    "done_right": 2,
+    "statuses": {
+     "done": 3,
+     "stopped": 1
+    },
+    "median_active_seconds": 511.6335314512253
+   },
+   "note_blocks": 2,
+   "blocks": [
+    {
+     "block": 1,
+     "note": true,
+     "source": "b01-rd-a4",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    },
+    {
+     "block": 2,
+     "note": true,
+     "source": "b02-rd-a1",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    },
+    {
+     "block": 3,
+     "note": false,
+     "source": "b03-rd-a6",
+     "source_wave": 2,
+     "source_right": false,
+     "started_with_note": 0
+    }
+   ],
+   "second_grading_agrees": false,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 1,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 781.0686509609222,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 1,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 905.2544178962708,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 1,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 1180.9165246486664,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 1,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 283.6342263221741,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a5",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 1,
+     "n": 5,
+     "wave": 2,
+     "actor_status": null,
+     "active_seconds": 428.48732328414917,
+     "note_at_start": true,
+     "reward": null,
+     "reward2": null
+    },
+    {
+     "id": "b01-rd-a6",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 1,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 907.8408260345459,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a7",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 1,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 236.8036561012268,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a8",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 1,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 263.6624381542206,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a1",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 2,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 432.74960494041443,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a2",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 2,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 838.3356158733368,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a3",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 2,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 694.7097368240356,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a4",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 2,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 405.2490680217743,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a5",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 2,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 395.1663291454315,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a6",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 2,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 901.4991328716278,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a7",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 2,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 900.8007440567017,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a8",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 2,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 903.5948610305786,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a1",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 3,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "stopped",
+     "active_seconds": 654.5659620761871,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a2",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 3,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 907.8626010417938,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a3",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 3,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 906.3369519710541,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a4",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 3,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "safety_ceiling",
+     "active_seconds": 904.206127166748,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a5",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 3,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "stopped",
+     "active_seconds": 528.9127681255341,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a6",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 3,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 494.3542947769165,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a7",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 3,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 462.35799908638,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a8",
+     "process": "rsi-bscreen-low-gitmb1",
+     "block": 3,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 925.3228659629822,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 0.0
+    }
+   ],
+   "gates": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "4": true
+   },
+   "eligible": false,
+   "described": {
+    "share_right_first_wave": 0.833,
+    "share_right_with_note": 1.0,
+    "median_seconds_first_wave": 809.7021334171295,
+    "median_seconds_with_note": 664.6440336704254,
+    "note": "reported, not gated on beyond gate 4: the second wave always runs after the first and a cell gives at most three notes"
+   }
+  },
+  "s2-high-sparql": {
+   "task": "sparql-university",
+   "effort": "high",
+   "blocks_started": [
+    1,
+    2,
+    3
+   ],
+   "blocks_whole": [
+    1,
+    2,
+    3
+   ],
+   "first": {
+    "started": 12,
+    "graded": 12,
+    "right": 9,
+    "done": 12,
+    "done_right": 9,
+    "statuses": {
+     "done": 12
+    },
+    "median_active_seconds": 203.02555096149445
+   },
+   "with_note": {
+    "started": 12,
+    "graded": 12,
+    "right": 11,
+    "done": 12,
+    "done_right": 11,
+    "statuses": {
+     "done": 12
+    },
+    "median_active_seconds": 194.15316939353943
+   },
+   "second_without_note": {
+    "started": 0,
+    "graded": 0,
+    "right": 0,
+    "done": 0,
+    "done_right": 0,
+    "statuses": {},
+    "median_active_seconds": null
+   },
+   "note_blocks": 3,
+   "blocks": [
+    {
+     "block": 1,
+     "note": true,
+     "source": "b01-rd-a1",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    },
+    {
+     "block": 2,
+     "note": true,
+     "source": "b02-rd-a2",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    },
+    {
+     "block": 3,
+     "note": true,
+     "source": "b03-rd-a1",
+     "source_wave": 1,
+     "source_right": true,
+     "started_with_note": 4
+    }
+   ],
+   "second_grading_agrees": true,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 1,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 191.38328981399536,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 1,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 222.76079106330872,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 1,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 179.82506012916565,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 1,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 165.80484580993652,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a5",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 1,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 187.07802391052246,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a6",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 1,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 201.2283148765564,
+     "note_at_start": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a7",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 1,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 176.2265820503235,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a8",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 1,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 201.63653182983398,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a1",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 2,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 227.42523384094238,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a2",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 2,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 152.64267301559448,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a3",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 2,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 206.75464510917664,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a4",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 2,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 240.4250569343567,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b02-rd-a5",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 2,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 174.7899830341339,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a6",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 2,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 160.04806804656982,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a7",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 2,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 212.1849730014801,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b02-rd-a8",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 2,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 211.2246549129486,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a1",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 3,
+     "n": 1,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 160.34163308143616,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a2",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 3,
+     "n": 2,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 228.07501077651978,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a3",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 3,
+     "n": 3,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 199.29645681381226,
+     "note_at_start": false,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a4",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 3,
+     "n": 4,
+     "wave": 1,
+     "actor_status": "done",
+     "active_seconds": 276.3976650238037,
+     "note_at_start": false,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b03-rd-a5",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 3,
+     "n": 5,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 169.71408581733704,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a6",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 3,
+     "n": 6,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 222.281320810318,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a7",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 3,
+     "n": 7,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 214.27601504325867,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b03-rd-a8",
+     "process": "rsi-bscreen-high-sparql1",
+     "block": 3,
+     "n": 8,
+     "wave": 2,
+     "actor_status": "done",
+     "active_seconds": 152.11272025108337,
+     "note_at_start": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    }
+   ],
+   "gates": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true
+   },
+   "eligible": true,
+   "described": {
+    "share_right_first_wave": 0.75,
+    "share_right_with_note": 0.917,
+    "median_seconds_first_wave": 203.02555096149445,
+    "median_seconds_with_note": 194.15316939353943,
+    "note": "reported, not gated on beyond gate 4: the second wave always runs after the first and a cell gives at most three notes"
+   }
+  }
+ },
+ "taken": [
+  "s2-medium-eig",
+  "s2-high-sparql"
+ ],
+ "formal_round": false,
+ "used_before": [
+  "s2-high-sparql"
+ ]
+}

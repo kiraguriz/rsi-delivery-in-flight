@@ -1,0 +1,403 @@
+{
+ "utc": "2026-11-23T16:45:22Z",
+ "scores_read": false,
+ "reviewer_comment": "探查 gcode-to-text × low，一段，干净结束，虚拟机已停。一个带停止工具的“只给新开始的”组，8 次尝试都结束并评了分（分数没读）。没有发出去后没结果的请求，没有重发；内存看守等过 4 次。没有来源，写手没被调用，没有笔记：5 次自己放弃（454–869 秒），3 次做到单次时限。全组 2,102 秒，整段 2,245 秒；检查员 $0.524，合计 $0.717。公开的两条已经不满足：没有被接受的笔记；这一组的检查员花费 $0.524，门槛是不超过 $0.25。",
+ "cell_id": "cp-low-gcode",
+ "processes": [
+  {
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "leg": 1,
+   "terminal": true,
+   "abandoned": null,
+   "fixes": [
+    "luna_unsent_retry_v1_20261110",
+    "rsi_ladder_v2_20261110",
+    "luna_resend_v1_20261111",
+    "rsi_ladder_v2_20261110",
+    "rsi_ladder_v2_20261110",
+    "haiku_cap_closed_v1_20261111",
+    "original_curriculum_output_v1_20261111",
+    "rsi_cline_v1_20261123"
+   ],
+   "unsent_retries": [],
+   "requests_without_result": [],
+   "failure": null,
+   "elapsed_seconds": 2244.8099460601807,
+   "vm_stopped": true,
+   "lock_sha256": "b0f18b090204c000c26530295679c0cb71163f73d336fd782cca1169dac9e6f0",
+   "known_reply_cuts": [],
+   "transport": {
+    "LUNA_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_UNSENT_RETRIES.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_INCOMPLETE_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_WITHOUT_TOOL_CALL.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "HAIKU_ERROR_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "CAP_TRUNCATIONS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "PRESSURE_STALE_WAITS.jsonl": {
+     "count": 4,
+     "by": [
+      {
+       "block": null,
+       "part": null,
+       "count": 4
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "blocks": [
+  {
+   "block": 1,
+   "leg": 1,
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "finished": true,
+   "order": [
+    "new_only"
+   ],
+   "clean": {
+    "new_only": true
+   },
+   "whole": true,
+   "pairs": [],
+   "part_seconds": {
+    "new_only": 2118
+   },
+   "groups": {
+    "new_only": "b01-nw"
+   },
+   "planned": [
+    "new_only"
+   ],
+   "groups_started_order": [
+    "new_only"
+   ],
+   "attempt_states": {
+    "new_only": {
+     "b01-nw-a1": "completed",
+     "b01-nw-a2": "completed",
+     "b01-nw-a3": "completed",
+     "b01-nw-a4": "completed",
+     "b01-nw-a5": "completed",
+     "b01-nw-a6": "completed",
+     "b01-nw-a7": "completed",
+     "b01-nw-a8": "completed"
+    }
+   }
+  }
+ ],
+ "rows": [
+  {
+   "id": "b01-nw-a1",
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 1,
+   "started": true,
+   "start_epoch": 1795443818.362196,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 1258.1211650371552,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "limit",
+   "end_epoch": 1795445076.483361,
+   "running_at_note_ready": null,
+   "requests_after_note_ready": null,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a2",
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 2,
+   "started": true,
+   "start_epoch": 1795443858.3716888,
+   "ended": true,
+   "actor_status": "stopped",
+   "state": "actor_ended",
+   "active_seconds": 738.6927330493927,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "gave_up",
+   "end_epoch": 1795444597.064422,
+   "running_at_note_ready": null,
+   "requests_after_note_ready": null,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a3",
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 3,
+   "started": true,
+   "start_epoch": 1795443898.376596,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 904.2718961238861,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "limit",
+   "end_epoch": 1795444802.648492,
+   "running_at_note_ready": null,
+   "requests_after_note_ready": null,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a4",
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 4,
+   "started": true,
+   "start_epoch": 1795443938.378687,
+   "ended": true,
+   "actor_status": "stopped",
+   "state": "actor_ended",
+   "active_seconds": 568.7542700767517,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "gave_up",
+   "end_epoch": 1795444507.132957,
+   "running_at_note_ready": null,
+   "requests_after_note_ready": null,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a5",
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 5,
+   "started": true,
+   "start_epoch": 1795444507.136513,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 932.304897069931,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "limit",
+   "end_epoch": 1795445439.44141,
+   "running_at_note_ready": null,
+   "requests_after_note_ready": null,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a6",
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 6,
+   "started": true,
+   "start_epoch": 1795444597.0682712,
+   "ended": true,
+   "actor_status": "stopped",
+   "state": "actor_ended",
+   "active_seconds": 454.4792377948761,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 1,
+   "ending": "gave_up",
+   "end_epoch": 1795445051.547509,
+   "running_at_note_ready": null,
+   "requests_after_note_ready": null,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a7",
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 7,
+   "started": true,
+   "start_epoch": 1795444802.652062,
+   "ended": true,
+   "actor_status": "stopped",
+   "state": "actor_ended",
+   "active_seconds": 556.6687941551208,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 4,
+   "ending": "gave_up",
+   "end_epoch": 1795445359.320856,
+   "running_at_note_ready": null,
+   "requests_after_note_ready": null,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a8",
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 8,
+   "started": true,
+   "start_epoch": 1795445051.551232,
+   "ended": true,
+   "actor_status": "stopped",
+   "state": "actor_ended",
+   "active_seconds": 868.7930378913879,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "gave_up",
+   "end_epoch": 1795445920.34427,
+   "running_at_note_ready": null,
+   "requests_after_note_ready": null,
+   "delivery_request": null,
+   "delivery_seconds": null
+  }
+ ],
+ "groups": [
+  {
+   "group": "b01-nw",
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "mode": "new_only",
+   "seconds": 2101.982309103012,
+   "practice_seconds": 2101.982309103012,
+   "source_position": null,
+   "source_seconds": null,
+   "note_ready_seconds": null,
+   "early_items": 10,
+   "memory_wait_seconds": 0.0,
+   "statuses": {
+    "safety_ceiling": 3,
+    "stopped": 5
+   },
+   "block": 1,
+   "writer": null,
+   "attempt_seconds": [
+    1258.1214001178741,
+    738.6930758953094,
+    904.2723262310028,
+    568.7544729709625,
+    932.3051068782806,
+    454.47932386398315,
+    556.6688940525055,
+    868.7931439876556
+   ],
+   "first_start_epoch": 1795443818.361961,
+   "note_ready_epoch": null,
+   "finished": true,
+   "peers_at_ready": [],
+   "haiku_usd": 0.52416,
+   "total_usd": 0.7173088599999998
+  }
+ ],
+ "phases": [],
+ "sections": [
+  {
+   "process": "rsi-cline1-cp-low-gcode-1",
+   "section": "b01-nw practice",
+   "seconds": 2102.0
+  }
+ ],
+ "summary": {
+  "blocks_started": [
+   1
+  ],
+  "whole": [
+   1
+  ],
+  "pairs": {},
+  "pairs_needed": {},
+  "primary_pairs_count_from_block": 1,
+  "pairs_counted": {},
+  "cell_has_its_pairs": false,
+  "not_whole": {},
+  "positions": 8,
+  "graded": 8,
+  "ended_without_score": []
+ },
+ "files_opened": "START, PUBLIC_LOCK, GROUP, phase-result, phase*_INTERRUPTED, BLOCK, LEG, SCHEDULE, TERMINAL, CLEANUP, ABANDONED and the names of the ending markers; never a score, delivery inputs and receipt, BOARD, SOURCE, known reply cut logs, transport log counts and the WORK_START lock digest, stop refusal counts and provider ledgers"
+}

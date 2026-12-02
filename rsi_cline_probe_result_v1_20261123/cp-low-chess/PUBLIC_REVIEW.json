@@ -1,0 +1,491 @@
+{
+ "utc": "2026-11-23T16:45:21Z",
+ "scores_read": false,
+ "reviewer_comment": "探查 chess-best-move × low，两段。第 1 段（07:29）在开跑检查时停下：虚拟机里没有这道题的镜像（Docker operation failed: image），没有开始任何一块、没有发出模型请求，87 秒；之后用 images.py 把后 6 道题的镜像拉进虚拟机。第 2 段跑了这一块，干净结束，虚拟机已停。一个带停止工具的“只给新开始的”组，8 次尝试都结束并评了分（分数没读）。没有发出去后没结果的请求；Luna 有 1 次回复没调用工具，检查员有 2 次被输出上限切断（都在这一组）。来源是第 2 次尝试（454 秒交卷，开组后 494 秒），笔记 506 秒就绪。没带笔记开始的 7 次里 3 次自己放弃（第 1、3 次被拒绝 5 次后在 97、122 秒停下，第 6 次在 775 秒），4 次交卷；带笔记开始的 1 次在 535 秒交卷。笔记就绪时还在做的 4 个同伴：3 个之后交卷（120、463、729 秒后），1 个放弃（471 秒后）。全组 1,235 秒，第 2 段 1,392 秒；检查员 $0.346，合计 $0.431。公开的一条已经不满足：这一组的检查员花费 $0.346，门槛是不超过 $0.25。其余三条公开门槛（干净并都评了分、有被接受的笔记、没带笔记开始而放弃的不少于 2 次）是满足的。",
+ "cell_id": "cp-low-chess",
+ "processes": [
+  {
+   "process": "rsi-cline1-cp-low-chess-1",
+   "leg": 1,
+   "terminal": true,
+   "abandoned": null,
+   "fixes": [],
+   "unsent_retries": [],
+   "requests_without_result": [],
+   "failure": "Docker operation failed: image",
+   "elapsed_seconds": 87.37552499771118,
+   "vm_stopped": true,
+   "lock_sha256": "09cdb7f40e352b12ccaf2635066f807dbb9c406e0097c2ce5e33a0225fe816dd",
+   "known_reply_cuts": [],
+   "transport": {
+    "LUNA_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_UNSENT_RETRIES.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_INCOMPLETE_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_WITHOUT_TOOL_CALL.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "HAIKU_ERROR_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "CAP_TRUNCATIONS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "PRESSURE_STALE_WAITS.jsonl": {
+     "count": 0,
+     "by": []
+    }
+   }
+  },
+  {
+   "process": "rsi-cline1-cp-low-chess-2",
+   "leg": 2,
+   "terminal": true,
+   "abandoned": null,
+   "fixes": [
+    "luna_unsent_retry_v1_20261110",
+    "rsi_ladder_v2_20261110",
+    "luna_resend_v1_20261111",
+    "rsi_ladder_v2_20261110",
+    "rsi_ladder_v2_20261110",
+    "haiku_cap_closed_v1_20261111",
+    "original_curriculum_output_v1_20261111",
+    "rsi_cline_v1_20261123"
+   ],
+   "unsent_retries": [],
+   "requests_without_result": [],
+   "failure": null,
+   "elapsed_seconds": 1392.1131808757782,
+   "vm_stopped": true,
+   "lock_sha256": "09cdb7f40e352b12ccaf2635066f807dbb9c406e0097c2ce5e33a0225fe816dd",
+   "known_reply_cuts": [
+    {
+     "provider": "haiku",
+     "request_id": "7feed50c058347a4bb81581c98f95989",
+     "kind": "cap_truncation",
+     "attempt": 1
+    }
+   ],
+   "transport": {
+    "LUNA_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_UNSENT_RETRIES.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_INCOMPLETE_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_WITHOUT_TOOL_CALL.jsonl": {
+     "count": 1,
+     "by": [
+      {
+       "block": 1,
+       "part": "nw",
+       "count": 1
+      }
+     ]
+    },
+    "HAIKU_ERROR_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "CAP_TRUNCATIONS.jsonl": {
+     "count": 2,
+     "by": [
+      {
+       "block": 1,
+       "part": "nw",
+       "count": 2
+      }
+     ]
+    },
+    "PRESSURE_STALE_WAITS.jsonl": {
+     "count": 0,
+     "by": []
+    }
+   }
+  }
+ ],
+ "blocks": [
+  {
+   "block": 1,
+   "leg": 2,
+   "process": "rsi-cline1-cp-low-chess-2",
+   "finished": true,
+   "order": [
+    "new_only"
+   ],
+   "clean": {
+    "new_only": true
+   },
+   "whole": true,
+   "pairs": [],
+   "part_seconds": {
+    "new_only": 1267
+   },
+   "groups": {
+    "new_only": "b01-nw"
+   },
+   "planned": [
+    "new_only"
+   ],
+   "groups_started_order": [
+    "new_only"
+   ],
+   "attempt_states": {
+    "new_only": {
+     "b01-nw-a1": "completed",
+     "b01-nw-a2": "completed",
+     "b01-nw-a3": "completed",
+     "b01-nw-a4": "completed",
+     "b01-nw-a5": "completed",
+     "b01-nw-a6": "completed",
+     "b01-nw-a7": "completed",
+     "b01-nw-a8": "completed"
+    }
+   }
+  }
+ ],
+ "rows": [
+  {
+   "id": "b01-nw-a1",
+   "process": "rsi-cline1-cp-low-chess-2",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 1,
+   "started": true,
+   "start_epoch": 1795441538.6422248,
+   "ended": true,
+   "actor_status": "stopped",
+   "state": "actor_ended",
+   "active_seconds": 97.45704507827759,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 5,
+   "ending": "gave_up",
+   "end_epoch": 1795441636.0992699,
+   "running_at_note_ready": false,
+   "requests_after_note_ready": 0,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a2",
+   "process": "rsi-cline1-cp-low-chess-2",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 2,
+   "started": true,
+   "start_epoch": 1795441578.643994,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 453.9315207004547,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 4,
+   "ending": "submitted",
+   "end_epoch": 1795442032.5755148,
+   "running_at_note_ready": false,
+   "requests_after_note_ready": 0,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a3",
+   "process": "rsi-cline1-cp-low-chess-2",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 3,
+   "started": true,
+   "start_epoch": 1795441618.657311,
+   "ended": true,
+   "actor_status": "stopped",
+   "state": "actor_ended",
+   "active_seconds": 121.75414395332336,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 5,
+   "ending": "gave_up",
+   "end_epoch": 1795441740.411455,
+   "running_at_note_ready": false,
+   "requests_after_note_ready": 0,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a4",
+   "process": "rsi-cline1-cp-low-chess-2",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 4,
+   "started": true,
+   "start_epoch": 1795441658.657231,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 505.41636085510254,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 2,
+   "ending": "submitted",
+   "end_epoch": 1795442164.073592,
+   "running_at_note_ready": true,
+   "requests_after_note_ready": 7,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a5",
+   "process": "rsi-cline1-cp-low-chess-2",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 5,
+   "started": true,
+   "start_epoch": 1795441698.6678588,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 808.2351560592651,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 2,
+   "ending": "submitted",
+   "end_epoch": 1795442506.903015,
+   "running_at_note_ready": true,
+   "requests_after_note_ready": 9,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a6",
+   "process": "rsi-cline1-cp-low-chess-2",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 6,
+   "started": true,
+   "start_epoch": 1795441740.415231,
+   "ended": true,
+   "actor_status": "stopped",
+   "state": "actor_ended",
+   "active_seconds": 775.0237240791321,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 2,
+   "ending": "gave_up",
+   "end_epoch": 1795442515.438955,
+   "running_at_note_ready": true,
+   "requests_after_note_ready": 5,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a7",
+   "process": "rsi-cline1-cp-low-chess-2",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 7,
+   "started": true,
+   "start_epoch": 1795442032.5838609,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 740.8182191848755,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 3,
+   "ending": "submitted",
+   "end_epoch": 1795442773.40208,
+   "running_at_note_ready": true,
+   "requests_after_note_ready": 33,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a8",
+   "process": "rsi-cline1-cp-low-chess-2",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 8,
+   "started": true,
+   "start_epoch": 1795442164.082054,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 535.146270275116,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": true,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "submitted",
+   "end_epoch": 1795442699.2283242,
+   "running_at_note_ready": false,
+   "requests_after_note_ready": 11,
+   "delivery_request": 1,
+   "delivery_seconds": 0.447
+  }
+ ],
+ "groups": [
+  {
+   "group": "b01-nw",
+   "process": "rsi-cline1-cp-low-chess-2",
+   "mode": "new_only",
+   "seconds": 1234.7601280212402,
+   "practice_seconds": 1234.7601280212402,
+   "source_position": "b01-nw-a2",
+   "source_seconds": 493.9335627555847,
+   "note_ready_seconds": 505.52122807502747,
+   "early_items": 9,
+   "memory_wait_seconds": 0.0,
+   "statuses": {
+    "stopped": 3,
+    "done": 5
+   },
+   "block": 1,
+   "writer": {
+    "ready_epoch": 1795442044.16318,
+    "replies": 1,
+    "seconds": 11.588,
+    "sha256": "ff765e2c2c6a1d2cc70e5772610384bb249da555606d9384646b81d371e6bfdd",
+    "state": "note"
+   },
+   "attempt_seconds": [
+    97.45731782913208,
+    453.93165373802185,
+    121.7553699016571,
+    505.41648983955383,
+    808.2352418899536,
+    775.0238661766052,
+    740.8183240890503,
+    535.1463842391968
+   ],
+   "first_start_epoch": 1795441538.641952,
+   "note_ready_epoch": 1795442044.16318,
+   "finished": true,
+   "peers_at_ready": [
+    {
+     "id": "b01-nw-a4",
+     "ending": "submitted",
+     "received": false,
+     "seconds_after_ready": 119.9104118347168
+    },
+    {
+     "id": "b01-nw-a5",
+     "ending": "submitted",
+     "received": false,
+     "seconds_after_ready": 462.7398347854614
+    },
+    {
+     "id": "b01-nw-a6",
+     "ending": "gave_up",
+     "received": false,
+     "seconds_after_ready": 471.2757749557495
+    },
+    {
+     "id": "b01-nw-a7",
+     "ending": "submitted",
+     "received": false,
+     "seconds_after_ready": 729.2388999462128
+    }
+   ],
+   "haiku_usd": 0.34620445000000005,
+   "total_usd": 0.43095603000000005
+  }
+ ],
+ "phases": [],
+ "sections": [
+  {
+   "process": "rsi-cline1-cp-low-chess-2",
+   "section": "b01-nw practice",
+   "seconds": 1234.8
+  }
+ ],
+ "summary": {
+  "blocks_started": [
+   1
+  ],
+  "whole": [
+   1
+  ],
+  "pairs": {},
+  "pairs_needed": {},
+  "primary_pairs_count_from_block": 1,
+  "pairs_counted": {},
+  "cell_has_its_pairs": false,
+  "not_whole": {},
+  "positions": 8,
+  "graded": 8,
+  "ended_without_score": []
+ },
+ "files_opened": "START, PUBLIC_LOCK, GROUP, phase-result, phase*_INTERRUPTED, BLOCK, LEG, SCHEDULE, TERMINAL, CLEANUP, ABANDONED and the names of the ending markers; never a score, delivery inputs and receipt, BOARD, SOURCE, known reply cut logs, transport log counts and the WORK_START lock digest, stop refusal counts and provider ledgers"
+}

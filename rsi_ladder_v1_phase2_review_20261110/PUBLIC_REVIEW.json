@@ -1,0 +1,484 @@
+{
+ "utc": "2026-11-10T21:42:53Z",
+ "scores_read": false,
+ "reviewer_comment": "Locked by Claude before any score of this run was read. The run ended by itself after 1 h 39 min with a clean cleanup (VM stopped, locks released, no unknown request). Public record: Phase 1 took 17 min (8 projects). Its four exams all ran to the safety ceiling (1,844 to 2,283 active seconds). Phase 2 ended by itself after 36 min, far below the 6-hour ceiling: target cycle 1 was rejected by the Verifier at 7.7 min, one round of practice (2 projects, 10 min), target cycle 2 passed at 34.3 min, and the Curriculum's review after the pass added no project. Its four exams all ended done in 116 to 236 active seconds. Decision taken from this public record, before the scores: the cell keeps a 3-hour ceiling for Phase 2. Phase 2 ended by itself at 36 min here and was still practising at 52 min in the pilot (a pass at 5.4 min, then four projects), so 3 hours is a safety net well above what was seen, not a cut; each block records whether it was reached.",
+ "cell_id": null,
+ "processes": [
+  {
+   "process": "rsi-ladder-low-sched4",
+   "leg": 1,
+   "terminal": true,
+   "abandoned": null,
+   "failure": null,
+   "elapsed_seconds": 5933.7561321258545,
+   "vm_stopped": true
+  }
+ ],
+ "blocks": [
+  {
+   "block": 2,
+   "leg": 1,
+   "process": "rsi-ladder-low-sched4",
+   "finished": true,
+   "order": [
+    "original"
+   ],
+   "clean": {
+    "none": false,
+    "original": true,
+    "on_finish": false,
+    "live": false,
+    "round": false
+   },
+   "whole": false,
+   "part_seconds": {
+    "original": 5791
+   },
+   "groups": {
+    "on_finish": null,
+    "live": null,
+    "round": null
+   }
+  }
+ ],
+ "rows": [
+  {
+   "id": "b02-phase1-e1",
+   "process": "rsi-ladder-low-sched4",
+   "part": "phase1",
+   "kind": "exam",
+   "n": 1,
+   "started": true,
+   "start_epoch": 1794342169.678951,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 2283.0516604160002,
+   "turns": 162,
+   "round": null,
+   "marks": [],
+   "memory": true,
+   "note_delivered": null,
+   "graded": true,
+   "block": 2
+  },
+  {
+   "id": "b02-phase1-e2",
+   "process": "rsi-ladder-low-sched4",
+   "part": "phase1",
+   "kind": "exam",
+   "n": 2,
+   "started": true,
+   "start_epoch": 1794342209.69216,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 1903.6674944999977,
+   "turns": 17,
+   "round": null,
+   "marks": [],
+   "memory": true,
+   "note_delivered": null,
+   "graded": true,
+   "block": 2
+  },
+  {
+   "id": "b02-phase1-e3",
+   "process": "rsi-ladder-low-sched4",
+   "part": "phase1",
+   "kind": "exam",
+   "n": 3,
+   "started": true,
+   "start_epoch": 1794342249.698327,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 1844.3774687080004,
+   "turns": 23,
+   "round": null,
+   "marks": [],
+   "memory": true,
+   "note_delivered": null,
+   "graded": true,
+   "block": 2
+  },
+  {
+   "id": "b02-phase1-e4",
+   "process": "rsi-ladder-low-sched4",
+   "part": "phase1",
+   "kind": "exam",
+   "n": 4,
+   "started": true,
+   "start_epoch": 1794342289.708672,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 1904.211710042,
+   "turns": 115,
+   "round": null,
+   "marks": [],
+   "memory": true,
+   "note_delivered": null,
+   "graded": true,
+   "block": 2
+  },
+  {
+   "id": "b02-phase2-e1",
+   "process": "rsi-ladder-low-sched4",
+   "part": "phase2",
+   "kind": "exam",
+   "n": 1,
+   "started": true,
+   "start_epoch": 1794346638.210679,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 232.20291474999976,
+   "turns": 15,
+   "round": null,
+   "marks": [],
+   "memory": true,
+   "note_delivered": null,
+   "graded": true,
+   "block": 2
+  },
+  {
+   "id": "b02-phase2-e2",
+   "process": "rsi-ladder-low-sched4",
+   "part": "phase2",
+   "kind": "exam",
+   "n": 2,
+   "started": true,
+   "start_epoch": 1794346678.228781,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 236.39551716700225,
+   "turns": 17,
+   "round": null,
+   "marks": [],
+   "memory": true,
+   "note_delivered": null,
+   "graded": true,
+   "block": 2
+  },
+  {
+   "id": "b02-phase2-e3",
+   "process": "rsi-ladder-low-sched4",
+   "part": "phase2",
+   "kind": "exam",
+   "n": 3,
+   "started": true,
+   "start_epoch": 1794346718.235838,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 115.52263579200371,
+   "turns": 7,
+   "round": null,
+   "marks": [],
+   "memory": true,
+   "note_delivered": null,
+   "graded": true,
+   "block": 2
+  },
+  {
+   "id": "b02-phase2-e4",
+   "process": "rsi-ladder-low-sched4",
+   "part": "phase2",
+   "kind": "exam",
+   "n": 4,
+   "started": true,
+   "start_epoch": 1794346758.247697,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 130.46859312499873,
+   "turns": 6,
+   "round": null,
+   "marks": [],
+   "memory": true,
+   "note_delivered": null,
+   "graded": true,
+   "block": 2
+  }
+ ],
+ "groups": [],
+ "phases": [
+  {
+   "process": "rsi-ladder-low-sched4",
+   "block": 2,
+   "phase": "phase1",
+   "ended": "result",
+   "status": "budget_exhausted",
+   "reason": "external complete-wave compute boundary reached",
+   "wall_seconds": 1030.0167167079999,
+   "projects": 8,
+   "target_cycles": null,
+   "practice_projects": null,
+   "learning_updates": null,
+   "time_limits_inspected": null,
+   "machine_ceiling_reached": null,
+   "verdict": null,
+   "transition_ready": true
+  },
+  {
+   "process": "rsi-ladder-low-sched4",
+   "block": 2,
+   "phase": "phase2",
+   "ended": "result",
+   "status": "verifier_pass_curriculum_ready",
+   "reason": "None",
+   "wall_seconds": 2167.0071605830017,
+   "projects": null,
+   "target_cycles": 2,
+   "practice_projects": 2,
+   "learning_updates": 2,
+   "time_limits_inspected": 0,
+   "machine_ceiling_reached": false,
+   "verdict": "PASS",
+   "transition_ready": true
+  }
+ ],
+ "sections": [
+  {
+   "process": "rsi-ladder-low-sched4",
+   "section": "phase1 phase_end",
+   "seconds": null
+  },
+  {
+   "process": "rsi-ladder-low-sched4",
+   "section": "phase1 exams",
+   "memory": true,
+   "start_epoch": 1794342169.676838,
+   "seconds": 2301.472050189972,
+   "ended": 4
+  },
+  {
+   "process": "rsi-ladder-low-sched4",
+   "section": "phase2 phase_end",
+   "seconds": null
+  },
+  {
+   "process": "rsi-ladder-low-sched4",
+   "section": "phase2 exams",
+   "memory": true,
+   "start_epoch": 1794346638.2081761,
+   "seconds": 292.0075399875641,
+   "ended": 4
+  }
+ ],
+ "measurement": "rsi-ladder-low-sched4",
+ "phase2_timeline": {
+  "minutes": 36.1,
+  "kinds": [
+   "ACTOR_PHASE_STARTED",
+   "EVOLUTION_STARTED",
+   "EVOLVE_TRIGGER_IMPORTED",
+   "MEMORY_PHASE_STARTED",
+   "PASS_NEXT_EXPERIENCE_REVIEW_COMPLETED",
+   "PASS_NEXT_EXPERIENCE_REVIEW_STARTED",
+   "PROJECT_CLOSED",
+   "PROJECT_OPENED",
+   "READY_FOR_RETRY",
+   "READY_FOR_TARGET",
+   "TARGET_LEARNING_COMPLETED",
+   "TARGET_LEARNING_STARTED",
+   "TARGET_LOOP_TERMINATED",
+   "TARGET_STARTED",
+   "TARGET_VERIFIED",
+   "VERIFIER_PHASE_STARTED"
+  ],
+  "target_cycles": [
+   {
+    "cycle": 1,
+    "start": 0.0,
+    "final_after_stall": false,
+    "verified": 7.7,
+    "verdict": "FAIL",
+    "learned": 8.9
+   },
+   {
+    "cycle": 2,
+    "start": 19.4,
+    "final_after_stall": false,
+    "verified": 34.3,
+    "verdict": "PASS",
+    "learned": 35.6
+   }
+  ],
+  "evolutions": [
+   {
+    "index": 1,
+    "start": 8.9,
+    "projects": 2,
+    "last_project_closed": 18.9,
+    "end": 19.4
+   },
+   {
+    "index": 2,
+    "start": 35.6,
+    "projects": 0
+   }
+  ],
+  "projects": [
+   {
+    "index": 1,
+    "evolution": 1,
+    "opened": 11.3,
+    "outcome": "FAIL",
+    "closed": 15.3
+   },
+   {
+    "index": 2,
+    "evolution": 1,
+    "opened": 16.0,
+    "outcome": "PASS",
+    "closed": 18.9
+   }
+  ],
+  "steps": [
+   [
+    0.0,
+    "TARGET_STARTED",
+    {
+     "target_cycle": 1
+    }
+   ],
+   [
+    7.7,
+    "TARGET_VERIFIED",
+    {
+     "target_cycle": 1,
+     "verdict": "FAIL"
+    }
+   ],
+   [
+    7.7,
+    "TARGET_LEARNING_STARTED",
+    {
+     "target_cycle": 1,
+     "verdict": "FAIL"
+    }
+   ],
+   [
+    8.9,
+    "TARGET_LEARNING_COMPLETED",
+    {
+     "target_cycle": 1,
+     "verdict": "FAIL"
+    }
+   ],
+   [
+    8.9,
+    "EVOLVE_TRIGGER_IMPORTED",
+    {}
+   ],
+   [
+    11.3,
+    "PROJECT_OPENED",
+    {
+     "project_index": 1
+    }
+   ],
+   [
+    15.3,
+    "PROJECT_CLOSED",
+    {
+     "project_index": 1
+    }
+   ],
+   [
+    16.0,
+    "PROJECT_OPENED",
+    {
+     "project_index": 2
+    }
+   ],
+   [
+    18.9,
+    "PROJECT_CLOSED",
+    {
+     "project_index": 2
+    }
+   ],
+   [
+    19.4,
+    "TARGET_STARTED",
+    {
+     "target_cycle": 2
+    }
+   ],
+   [
+    34.3,
+    "TARGET_VERIFIED",
+    {
+     "target_cycle": 2,
+     "verdict": "PASS"
+    }
+   ],
+   [
+    34.3,
+    "TARGET_LEARNING_STARTED",
+    {
+     "target_cycle": 2,
+     "verdict": "PASS"
+    }
+   ],
+   [
+    35.6,
+    "TARGET_LEARNING_COMPLETED",
+    {
+     "target_cycle": 2,
+     "verdict": "PASS"
+    }
+   ],
+   [
+    35.6,
+    "PASS_NEXT_EXPERIENCE_REVIEW_STARTED",
+    {
+     "target_cycle": 2
+    }
+   ],
+   [
+    35.6,
+    "EVOLVE_TRIGGER_IMPORTED",
+    {}
+   ],
+   [
+    36.1,
+    "PASS_NEXT_EXPERIENCE_REVIEW_COMPLETED",
+    {
+     "target_cycle": 2
+    }
+   ],
+   [
+    36.1,
+    "TARGET_LOOP_TERMINATED",
+    {
+     "target_cycle": 2,
+     "verdict": "PASS"
+    }
+   ]
+  ]
+ },
+ "phase2_under_a_ceiling": {
+  "60": {
+   "ends_at_minute": null,
+   "reading": "no start at or after the ceiling: Phase 2 would have run as it did"
+  },
+  "90": {
+   "ends_at_minute": null,
+   "reading": "no start at or after the ceiling: Phase 2 would have run as it did"
+  },
+  "120": {
+   "ends_at_minute": null,
+   "reading": "no start at or after the ceiling: Phase 2 would have run as it did"
+  },
+  "180": {
+   "ends_at_minute": null,
+   "reading": "no start at or after the ceiling: Phase 2 would have run as it did"
+  }
+ },
+ "files_opened": "START, PUBLIC_LOCK, GROUP, phase-result, phase*_INTERRUPTED, BLOCK, LEG, SCHEDULE, TERMINAL, CLEANUP, ABANDONED and the names of the ending markers; never a score; Phase 2's EVENTS.jsonl"
+}

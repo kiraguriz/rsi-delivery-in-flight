@@ -1,0 +1,13 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "xhigh-sched",
+ "user_approval_date": "2026-11-12",
+ "user_approval_text": "直接上xhigh做一次看看吧，你看看Haiku还有多少钱",
+ "standing_delegation": {"date": "2026-11-10", "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究"},
+ "reading": "The user asked on 2026-11-12 to go straight to xhigh and try it once. Claude reads 'once' as one block of the five parts and sets the limits under the standing delegation of 2026-11-10 (AGENTS.md, 授权与安全). One leg; block 1 only, whole or not; nothing is added for a broken block (user 2026-11-11). Haiku held $51.10 of its $100 ceiling before this trial.",
+ "limits_set_by": "Claude",
+ "cell_limits": {"budget_usd": 25.0, "max_requests": 15000, "max_tokens": 400000000, "work_seconds": 72000},
+ "other_limits": {"cleanup_minutes_per_leg": 30, "luna_ceiling": "none", "haiku_ceiling_usd": 100.0}
+}

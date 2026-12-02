@@ -1,0 +1,2553 @@
+{
+ "schema": "rsi-cline/1-selection",
+ "scores_read": true,
+ "rule": {
+  "order": [
+   "cp-low-relog",
+   "cp-low-kvgrpc",
+   "cp-low-qopt",
+   "cp-low-gcov",
+   "cp-low-modsci",
+   "cp-low-fixgit",
+   "cp-low-chess",
+   "cp-low-constr",
+   "cp-low-gcode",
+   "cp-low-hterm",
+   "cp-low-lste",
+   "cp-low-wcomp"
+  ],
+  "fixed": "c1-low-eig",
+  "used_before": true,
+  "take_first": 3,
+  "minimum_tasks": 2,
+  "conditions": [
+   "clean and eight first scores",
+   "accepted note",
+   "at least two no-note-start stops",
+   "source first grade correct",
+   "checker cost at most 0.25 USD"
+  ]
+ },
+ "used_before": [
+  "c1-low-eig"
+ ],
+ "candidates": {
+  "cp-low-relog": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": true,
+    "no_note_starts": 5,
+    "gave_up": [
+     "b01-nw-a4"
+    ],
+    "source": "b01-nw-a1",
+    "haiku_usd": 0.12844333000000002,
+    "first_scores": 8,
+    "source_first_score": 1
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": true,
+    "two_stops": false,
+    "correct_source": true,
+    "checker_cost": true
+   },
+   "passed": false
+  },
+  "cp-low-kvgrpc": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": true,
+    "no_note_starts": 4,
+    "gave_up": [],
+    "source": "b01-nw-a1",
+    "haiku_usd": 0.052290380000000004,
+    "first_scores": 8,
+    "source_first_score": 1
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": true,
+    "two_stops": false,
+    "correct_source": true,
+    "checker_cost": true
+   },
+   "passed": false
+  },
+  "cp-low-qopt": {
+   "status": "probed",
+   "evidence": {
+    "clean": false,
+    "started": 8,
+    "exclusions": [
+     "unclean_group"
+    ],
+    "accepted_note": true,
+    "no_note_starts": 5,
+    "gave_up": [
+     "b01-nw-a3"
+    ],
+    "source": "b01-nw-a2",
+    "haiku_usd": 0.066403905,
+    "first_scores": 3,
+    "source_first_score": 0
+   },
+   "gates": {
+    "clean_and_scored": false,
+    "accepted_note": true,
+    "two_stops": false,
+    "correct_source": false,
+    "checker_cost": true
+   },
+   "passed": false
+  },
+  "cp-low-gcov": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": false,
+    "no_note_starts": 8,
+    "gave_up": [
+     "b01-nw-a1",
+     "b01-nw-a3",
+     "b01-nw-a4",
+     "b01-nw-a5"
+    ],
+    "source": null,
+    "haiku_usd": 0.0,
+    "first_scores": 8,
+    "source_first_score": null
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": false,
+    "two_stops": true,
+    "correct_source": false,
+    "checker_cost": true
+   },
+   "passed": false
+  },
+  "cp-low-modsci": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": true,
+    "no_note_starts": 4,
+    "gave_up": [],
+    "source": "b01-nw-a1",
+    "haiku_usd": 0.03355192,
+    "first_scores": 8,
+    "source_first_score": 1
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": true,
+    "two_stops": false,
+    "correct_source": true,
+    "checker_cost": true
+   },
+   "passed": false
+  },
+  "cp-low-fixgit": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": true,
+    "no_note_starts": 5,
+    "gave_up": [],
+    "source": "b01-nw-a2",
+    "haiku_usd": 0.13520382500000003,
+    "first_scores": 8,
+    "source_first_score": 1
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": true,
+    "two_stops": false,
+    "correct_source": true,
+    "checker_cost": true
+   },
+   "passed": false
+  },
+  "cp-low-chess": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": true,
+    "no_note_starts": 7,
+    "gave_up": [
+     "b01-nw-a1",
+     "b01-nw-a3",
+     "b01-nw-a6"
+    ],
+    "source": "b01-nw-a2",
+    "haiku_usd": 0.34620445000000005,
+    "first_scores": 8,
+    "source_first_score": 0
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": true,
+    "two_stops": true,
+    "correct_source": false,
+    "checker_cost": false
+   },
+   "passed": false
+  },
+  "cp-low-constr": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": true,
+    "no_note_starts": 4,
+    "gave_up": [],
+    "source": "b01-nw-a1",
+    "haiku_usd": 0.04441462999999999,
+    "first_scores": 8,
+    "source_first_score": 1
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": true,
+    "two_stops": false,
+    "correct_source": true,
+    "checker_cost": true
+   },
+   "passed": false
+  },
+  "cp-low-gcode": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": false,
+    "no_note_starts": 8,
+    "gave_up": [
+     "b01-nw-a2",
+     "b01-nw-a4",
+     "b01-nw-a6",
+     "b01-nw-a7",
+     "b01-nw-a8"
+    ],
+    "source": null,
+    "haiku_usd": 0.52416,
+    "first_scores": 8,
+    "source_first_score": null
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": false,
+    "two_stops": true,
+    "correct_source": false,
+    "checker_cost": false
+   },
+   "passed": false
+  },
+  "cp-low-hterm": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": true,
+    "no_note_starts": 5,
+    "gave_up": [],
+    "source": "b01-nw-a1",
+    "haiku_usd": 0.20102287499999993,
+    "first_scores": 8,
+    "source_first_score": 1
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": true,
+    "two_stops": false,
+    "correct_source": true,
+    "checker_cost": true
+   },
+   "passed": false
+  },
+  "cp-low-lste": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": false,
+    "no_note_starts": 8,
+    "gave_up": [
+     "b01-nw-a1",
+     "b01-nw-a4",
+     "b01-nw-a5",
+     "b01-nw-a6",
+     "b01-nw-a7",
+     "b01-nw-a8"
+    ],
+    "source": "b01-nw-a3",
+    "haiku_usd": 0.05308279500000001,
+    "first_scores": 8,
+    "source_first_score": 1
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": false,
+    "two_stops": true,
+    "correct_source": true,
+    "checker_cost": true
+   },
+   "passed": false
+  },
+  "cp-low-wcomp": {
+   "status": "probed",
+   "evidence": {
+    "clean": true,
+    "started": 8,
+    "exclusions": [],
+    "accepted_note": false,
+    "no_note_starts": 8,
+    "gave_up": [
+     "b01-nw-a1",
+     "b01-nw-a3",
+     "b01-nw-a4",
+     "b01-nw-a5",
+     "b01-nw-a6",
+     "b01-nw-a7"
+    ],
+    "source": null,
+    "haiku_usd": 0.0,
+    "first_scores": 8,
+    "source_first_score": null
+   },
+   "gates": {
+    "clean_and_scored": true,
+    "accepted_note": false,
+    "two_stops": true,
+    "correct_source": false,
+    "checker_cost": true
+   },
+   "passed": false
+  }
+ },
+ "inputs": {
+  "cp-low-chess": {
+   "task": "chess-best-move",
+   "used_before": false,
+   "review_sha256": "90b7124f5fd6c204e3a25d2d9b0fba6522e255f6b906151e367aa32b8e929ffa",
+   "lock_sha256": "09cdb7f40e352b12ccaf2635066f807dbb9c406e0097c2ce5e33a0225fe816dd",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-chess/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-chess-1",
+    "rsi-cline1-cp-low-chess-2"
+   ],
+   "known_reply_cuts": [
+    {
+     "provider": "haiku",
+     "request_id": "7feed50c058347a4bb81581c98f95989",
+     "kind": "cap_truncation",
+     "attempt": 1,
+     "process": "rsi-cline1-cp-low-chess-2"
+    }
+   ]
+  },
+  "cp-low-constr": {
+   "task": "constraints-scheduling",
+   "used_before": false,
+   "review_sha256": "587c14cab59a276d4acecd1c25601d332bf44c9766a382b0f1d3079c40f1cabd",
+   "lock_sha256": "913123a5db152cee42cca6dfcde32f5e269fd8288048368a86157ed9184b0449",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-constr/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-constr-1"
+   ],
+   "known_reply_cuts": []
+  },
+  "cp-low-fixgit": {
+   "task": "fix-git",
+   "used_before": false,
+   "review_sha256": "d5fa144f0285688d4199afc75ad36e9627005478c9d8edaab587515ac9f3e6ad",
+   "lock_sha256": "b8301ff9c5d30db4d1e703c55388f4dbe012e50aed7e9e29c1f314cd01b330a9",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-fixgit/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-fixgit-1"
+   ],
+   "known_reply_cuts": []
+  },
+  "cp-low-gcode": {
+   "task": "gcode-to-text",
+   "used_before": false,
+   "review_sha256": "6a4d647aceef84cf926fbb32612d2d3ef24eb278f79309785055440e01f169c3",
+   "lock_sha256": "b0f18b090204c000c26530295679c0cb71163f73d336fd782cca1169dac9e6f0",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-gcode/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-gcode-1"
+   ],
+   "known_reply_cuts": []
+  },
+  "cp-low-gcov": {
+   "task": "sqlite-with-gcov",
+   "used_before": false,
+   "review_sha256": "999c38fac8b04c08fe4256922e59533859fd39ff8949cc54f16123d8ba0ebf2a",
+   "lock_sha256": "facc86e38929cd1dbebc084004eaeba1b8b9677e5f2f8063b52f39c8112521c2",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-gcov/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-gcov-1"
+   ],
+   "known_reply_cuts": []
+  },
+  "cp-low-hterm": {
+   "task": "headless-terminal",
+   "used_before": false,
+   "review_sha256": "344364aea04bb1452186794ca1039a6a0f0a5c2c6cb5e0ce8bd29becfbd781be",
+   "lock_sha256": "708788345fb8635d1a5b89b51d780302b3bcbe35ed96d2229b60825469d71006",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-hterm/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-hterm-1"
+   ],
+   "known_reply_cuts": []
+  },
+  "cp-low-kvgrpc": {
+   "task": "kv-store-grpc",
+   "used_before": false,
+   "review_sha256": "82e15db38e6d36ec385d7e80934dfb7e5970484beb7a9c48d7c0de49e033ecaf",
+   "lock_sha256": "e16dd08d5208f5711e455455e60212d7cd1e0aeb1146c77bde8c7984ec74e19c",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-kvgrpc/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-kvgrpc-1"
+   ],
+   "known_reply_cuts": []
+  },
+  "cp-low-lste": {
+   "task": "large-scale-text-editing",
+   "used_before": false,
+   "review_sha256": "1b9834d42b25a0ffaf74c51e4a39622875a2908e1c072be5e62942b360f2d2c9",
+   "lock_sha256": "c31c4b130fc3a5ca7ee2df6c7fcc7cf8cb3a605162fa11a5fde11e9bd8d3fb56",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-lste/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-lste-1"
+   ],
+   "known_reply_cuts": []
+  },
+  "cp-low-modsci": {
+   "task": "modernize-scientific-stack",
+   "used_before": false,
+   "review_sha256": "1dd52ca5e097dc0181eb7ccdd568a894717b6efe5d69abd5ab587488bb5f9855",
+   "lock_sha256": "09338ad5c275df9dbbf00e3ea2ce2f82b7970132837d5645959ad835a5450df2",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-modsci/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-modsci-1"
+   ],
+   "known_reply_cuts": []
+  },
+  "cp-low-qopt": {
+   "task": "query-optimize",
+   "used_before": false,
+   "review_sha256": "dbe7abe8ca05575c4a71b746b765f12e7e54a83b44688c3b4b337e4179247d68",
+   "lock_sha256": "1c206098eb24f94b8484d0504dbf5fb8f2517837366f098f852f3954c3bbeab6",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-qopt/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-qopt-1"
+   ],
+   "known_reply_cuts": []
+  },
+  "cp-low-relog": {
+   "task": "regex-log",
+   "used_before": false,
+   "review_sha256": "1a542a78a5ddc13b7fd51bd322fafe4e479e6220850844472a43dd73d7a77f2d",
+   "lock_sha256": "931a88c0db97b689759e5f04319c5192b096cc149296ce4450e1868e2e6b5693",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-relog/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-relog-1"
+   ],
+   "known_reply_cuts": []
+  },
+  "cp-low-wcomp": {
+   "task": "write-compressor",
+   "used_before": false,
+   "review_sha256": "3fc7a695877c4b010b79c78da5560f78445ffab94167556c673fe0feec636901",
+   "lock_sha256": "b0d3d803fba26c65ccf9c92d58128f642de7043a45204af50b5a3d1c808f7e32",
+   "review_path": "/Users/haitianzhu/Projects/Research/10_rsiagent_self_improvement/rsi_cline_probe_result_v1_20261123/cp-low-wcomp/PUBLIC_REVIEW.json",
+   "processes": [
+    "rsi-cline1-cp-low-wcomp-1"
+   ],
+   "known_reply_cuts": []
+  }
+ },
+ "ledger": {
+  "by_process_provider": {
+   "rsi-cline1-cp-low-chess-1": {
+    "luna": {
+     "requests": 0,
+     "count_requests": 0,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 0,
+     "count_requests": 0,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-chess-2": {
+    "luna": {
+     "requests": 249,
+     "count_requests": 0,
+     "tokens": 2710501,
+     "tokens_upper": 2710501,
+     "booked_tokens": 2710501,
+     "usd": 0.08481938000000001,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 290,
+     "count_requests": 145,
+     "tokens": 6335464,
+     "tokens_upper": 6335464,
+     "booked_tokens": 6335464,
+     "usd": 0.34784574000000007,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-constr-1": {
+    "luna": {
+     "requests": 105,
+     "count_requests": 0,
+     "tokens": 1013971,
+     "tokens_upper": 1013971,
+     "booked_tokens": 1013971,
+     "usd": 0.04912094,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 70,
+     "count_requests": 35,
+     "tokens": 407167,
+     "tokens_upper": 407167,
+     "booked_tokens": 407167,
+     "usd": 0.04567513999999999,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-fixgit-1": {
+    "luna": {
+     "requests": 139,
+     "count_requests": 0,
+     "tokens": 2027968,
+     "tokens_upper": 2027968,
+     "booked_tokens": 2027968,
+     "usd": 0.06035528000000001,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 210,
+     "count_requests": 105,
+     "tokens": 2623230,
+     "tokens_upper": 2623230,
+     "booked_tokens": 2623230,
+     "usd": 0.13642338,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-gcode-1": {
+    "luna": {
+     "requests": 362,
+     "count_requests": 0,
+     "tokens": 6804933,
+     "tokens_upper": 6804933,
+     "booked_tokens": 6804933,
+     "usd": 0.19322265999999982,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 424,
+     "count_requests": 212,
+     "tokens": 9227507,
+     "tokens_upper": 9227507,
+     "booked_tokens": 9227507,
+     "usd": 0.525619545,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-gcov-1": {
+    "luna": {
+     "requests": 74,
+     "count_requests": 0,
+     "tokens": 526790,
+     "tokens_upper": 526790,
+     "booked_tokens": 526790,
+     "usd": 0.023248119999999994,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 6,
+     "count_requests": 3,
+     "tokens": 15445,
+     "tokens_upper": 15445,
+     "booked_tokens": 15445,
+     "usd": 0.001288725,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-hterm-1": {
+    "luna": {
+     "requests": 91,
+     "count_requests": 0,
+     "tokens": 670161,
+     "tokens_upper": 670161,
+     "booked_tokens": 670161,
+     "usd": 0.03420905999999999,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 258,
+     "count_requests": 129,
+     "tokens": 3947298,
+     "tokens_upper": 3947298,
+     "booked_tokens": 3947298,
+     "usd": 0.20274380999999994,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-kvgrpc-1": {
+    "luna": {
+     "requests": 93,
+     "count_requests": 0,
+     "tokens": 936639,
+     "tokens_upper": 936639,
+     "booked_tokens": 936639,
+     "usd": 0.04241965999999999,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 140,
+     "count_requests": 70,
+     "tokens": 795987,
+     "tokens_upper": 795987,
+     "booked_tokens": 795987,
+     "usd": 0.053981380000000016,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-lste-1": {
+    "luna": {
+     "requests": 252,
+     "count_requests": 0,
+     "tokens": 2815049,
+     "tokens_upper": 2815049,
+     "booked_tokens": 2815049,
+     "usd": 0.0850989,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 88,
+     "count_requests": 44,
+     "tokens": 548319,
+     "tokens_upper": 548319,
+     "booked_tokens": 548319,
+     "usd": 0.05449191500000001,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-modsci-1": {
+    "luna": {
+     "requests": 71,
+     "count_requests": 0,
+     "tokens": 483706,
+     "tokens_upper": 483706,
+     "booked_tokens": 483706,
+     "usd": 0.02970332,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 74,
+     "count_requests": 37,
+     "tokens": 364931,
+     "tokens_upper": 364931,
+     "booked_tokens": 364931,
+     "usd": 0.034972829999999996,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-qopt-1": {
+    "luna": {
+     "requests": 110,
+     "count_requests": 0,
+     "tokens": 916052,
+     "tokens_upper": 916052,
+     "booked_tokens": 916052,
+     "usd": 0.03911560000000001,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 116,
+     "count_requests": 58,
+     "tokens": 1206059,
+     "tokens_upper": 1206059,
+     "booked_tokens": 1206059,
+     "usd": 0.06785279500000001,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-relog-1": {
+    "luna": {
+     "requests": 165,
+     "count_requests": 0,
+     "tokens": 1946503,
+     "tokens_upper": 1946503,
+     "booked_tokens": 1946503,
+     "usd": 0.07375013999999996,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 154,
+     "count_requests": 77,
+     "tokens": 1678937,
+     "tokens_upper": 1678937,
+     "booked_tokens": 1678937,
+     "usd": 0.12987181500000003,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   "rsi-cline1-cp-low-wcomp-1": {
+    "luna": {
+     "requests": 143,
+     "count_requests": 0,
+     "tokens": 1132658,
+     "tokens_upper": 1132658,
+     "booked_tokens": 1132658,
+     "usd": 0.03814603999999998,
+     "unknown": 0,
+     "resent": 0
+    },
+    "haiku": {
+     "requests": 6,
+     "count_requests": 3,
+     "tokens": 15344,
+     "tokens_upper": 15344,
+     "booked_tokens": 15344,
+     "usd": 0.0012818999999999999,
+     "unknown": 0,
+     "resent": 0
+    }
+   }
+  },
+  "events": [],
+  "event_counts": {},
+  "unassigned": [
+   {
+    "process": "rsi-cline1-cp-low-relog-1",
+    "provider": "luna",
+    "request_id": "afd82f11f73047ecafa16c70e86fe993",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795422241.265378,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-relog-1",
+    "provider": "luna",
+    "request_id": "894b6796cc2d46dd841035497b8d16e4",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795422242.78057,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-kvgrpc-1",
+    "provider": "luna",
+    "request_id": "83af80216d544b588b4a4d24acf0e297",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795423582.357723,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-kvgrpc-1",
+    "provider": "luna",
+    "request_id": "96b3c6187d3f4cfeae68cfa585fb4729",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795423583.63807,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-qopt-1",
+    "provider": "luna",
+    "request_id": "3ab075b09f494b1a89c9bf3e55787253",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795425537.459709,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-qopt-1",
+    "provider": "luna",
+    "request_id": "76006149c8954d058cf26c5cc5e72394",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795425539.248651,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcov-1",
+    "provider": "luna",
+    "request_id": "a469b0b79eef4211afa0579d56eba5b1",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795431689.3756921,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcov-1",
+    "provider": "luna",
+    "request_id": "356775749f2f45289d09a90a697395e7",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795431692.026127,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-modsci-1",
+    "provider": "luna",
+    "request_id": "2cb4a476275441c9bea1b88947d722f7",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795435296.2874901,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-modsci-1",
+    "provider": "luna",
+    "request_id": "d0d99e365cd748a89726cfaf5453c7e6",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795435299.194207,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-fixgit-1",
+    "provider": "luna",
+    "request_id": "f00411c544c149b0a14160ab81b5c5a0",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795435973.1235871,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-fixgit-1",
+    "provider": "luna",
+    "request_id": "8e562a61a2674a1281617506758e58c2",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795435974.9495602,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-chess-2",
+    "provider": "luna",
+    "request_id": "aa6a58e9776c44589c93592ede33eefc",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795441535.4411361,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-chess-2",
+    "provider": "luna",
+    "request_id": "16cb03ab31594246a13d52ba4d2e4df2",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795441537.511415,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-constr-1",
+    "provider": "luna",
+    "request_id": "8f06c7e3d08f4bb78dbd5fd801048b59",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795443059.827206,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-constr-1",
+    "provider": "luna",
+    "request_id": "c82d6605b8f845efad8644ce993ff427",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795443061.571232,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcode-1",
+    "provider": "luna",
+    "request_id": "b705dfa77b0e4cd4bfb930f093a314a1",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795443815.126438,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcode-1",
+    "provider": "luna",
+    "request_id": "f8a7279551564935b3ee5a20e6c2069c",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795443816.523606,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 331,
+     "tokens_upper": 331,
+     "booked_tokens": 331,
+     "usd": 3.99e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-hterm-1",
+    "provider": "luna",
+    "request_id": "9838ac05ec7247d7b0380f178c14165c",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795446179.702037,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-hterm-1",
+    "provider": "luna",
+    "request_id": "f1862239d9ac47f097d47762c030c1b8",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795446181.414562,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 332,
+     "tokens_upper": 332,
+     "booked_tokens": 332,
+     "usd": 4.04e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-lste-1",
+    "provider": "luna",
+    "request_id": "dfdbcdd534c5467bb65acc437cd1d026",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795447447.9361658,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-lste-1",
+    "provider": "luna",
+    "request_id": "2cafe34980fb45d2903651f2bb22bbf7",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795447449.8010612,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-wcomp-1",
+    "provider": "luna",
+    "request_id": "d64d172f3bd9425d97d074ca7af57b14",
+    "lane": "effort-gate-actor",
+    "group": null,
+    "created": 1795450208.700227,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-wcomp-1",
+    "provider": "luna",
+    "request_id": "d7d067389ddd434590077072bd755c5e",
+    "lane": "effort-gate-writer",
+    "group": null,
+    "created": 1795450212.3173099,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 319,
+     "tokens_upper": 319,
+     "booked_tokens": 319,
+     "usd": 3.39e-05,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-relog-1",
+    "provider": "haiku",
+    "request_id": "afd35f3cabc44dd7be6efafcd9c7b427",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795422229.666189,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-relog-1",
+    "provider": "haiku",
+    "request_id": "ba855b6ce833460d93d2752c114d3a46",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795422230.048246,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4605,
+     "tokens_upper": 4605,
+     "booked_tokens": 4605,
+     "usd": 0.000708275,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-relog-1",
+    "provider": "haiku",
+    "request_id": "76b81876d8b54eceb04108bdffd5ae7a",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795422233.052298,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-relog-1",
+    "provider": "haiku",
+    "request_id": "481582cc2cac43c59354e0e5e7d9ec45",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795422233.396919,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4996,
+     "tokens_upper": 4996,
+     "booked_tokens": 4996,
+     "usd": 0.00019337,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-relog-1",
+    "provider": "haiku",
+    "request_id": "68e09331d36f4cb39e4c9687d995f768",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795422235.648641,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-relog-1",
+    "provider": "haiku",
+    "request_id": "37794186e42b4ccfb38d2c1676700a2a",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795422236.003958,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 6153,
+     "tokens_upper": 6153,
+     "booked_tokens": 6153,
+     "usd": 0.00052684,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-kvgrpc-1",
+    "provider": "haiku",
+    "request_id": "6204fe62d77149eba9cc9373b2fbb0bb",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795423567.152549,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-kvgrpc-1",
+    "provider": "haiku",
+    "request_id": "c084d74c0b424f4d87a168a3b82fa833",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795423567.531061,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4944,
+     "tokens_upper": 4944,
+     "booked_tokens": 4944,
+     "usd": 0.000877775,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-kvgrpc-1",
+    "provider": "haiku",
+    "request_id": "2216d8b0e2e943119f897a66513b16d1",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795423573.0817332,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-kvgrpc-1",
+    "provider": "haiku",
+    "request_id": "a1c1fb1b5e044dcca44bbef9a6ce92ba",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795423573.450468,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5507,
+     "tokens_upper": 5507,
+     "booked_tokens": 5507,
+     "usd": 0.000321745,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-kvgrpc-1",
+    "provider": "haiku",
+    "request_id": "42b5262671344d65b0d3633624e6edf0",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795423577.579047,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-kvgrpc-1",
+    "provider": "haiku",
+    "request_id": "82114ce7a8524734927afe64a2cfde7d",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795423577.966444,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 6596,
+     "tokens_upper": 6596,
+     "booked_tokens": 6596,
+     "usd": 0.00049148,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-qopt-1",
+    "provider": "haiku",
+    "request_id": "f129dcc0d174442085bacfefd2e2c55f",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795425524.977694,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-qopt-1",
+    "provider": "haiku",
+    "request_id": "8ffbad416d1e413b961624085ebccc5c",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795425525.404713,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4583,
+     "tokens_upper": 4583,
+     "booked_tokens": 4583,
+     "usd": 0.000697275,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-qopt-1",
+    "provider": "haiku",
+    "request_id": "2fa0d21bacc34bd9a89078aa04f9f48d",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795425528.9674828,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-qopt-1",
+    "provider": "haiku",
+    "request_id": "7ea1a8b41b52487ba6304e01f3ef9266",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795425529.322378,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5032,
+     "tokens_upper": 5032,
+     "booked_tokens": 5032,
+     "usd": 0.00021962,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-qopt-1",
+    "provider": "haiku",
+    "request_id": "44b82241c1be40e6993492668fd38a24",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795425532.144233,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-qopt-1",
+    "provider": "haiku",
+    "request_id": "0ecb90c714da4386b8bcf1d13fba4067",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795425532.528925,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 6387,
+     "tokens_upper": 6387,
+     "booked_tokens": 6387,
+     "usd": 0.000531995,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcov-1",
+    "provider": "haiku",
+    "request_id": "fc2502356bcf4569b6858d7d56a7dfdc",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795431677.297076,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcov-1",
+    "provider": "haiku",
+    "request_id": "732c174437cf4292a30b38a44fb2f732",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795431677.673771,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4604,
+     "tokens_upper": 4604,
+     "booked_tokens": 4604,
+     "usd": 0.000707775,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcov-1",
+    "provider": "haiku",
+    "request_id": "15dcf85658c6401488c4b320c35f2b3a",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795431680.633719,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcov-1",
+    "provider": "haiku",
+    "request_id": "fbe9eb5680934a0099e1f4f8452c7b8b",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795431681.0092402,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4975,
+     "tokens_upper": 4975,
+     "booked_tokens": 4975,
+     "usd": 0.000183245,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcov-1",
+    "provider": "haiku",
+    "request_id": "00bdb7b9eb5346de8caffa871b409c36",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795431684.81456,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcov-1",
+    "provider": "haiku",
+    "request_id": "acd457ad64b0491db40b5ea21d6c77d8",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795431685.164673,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5866,
+     "tokens_upper": 5866,
+     "booked_tokens": 5866,
+     "usd": 0.000397705,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-modsci-1",
+    "provider": "haiku",
+    "request_id": "aba353b436064cf2b23d84a3e46d5e07",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435283.777194,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-modsci-1",
+    "provider": "haiku",
+    "request_id": "5374edc8fee04d708c0f159c17e478b9",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435284.246308,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4635,
+     "tokens_upper": 4635,
+     "booked_tokens": 4635,
+     "usd": 0.000723275,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-modsci-1",
+    "provider": "haiku",
+    "request_id": "2d38744c40d94aaea39403d3393c9c0d",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435287.7541819,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-modsci-1",
+    "provider": "haiku",
+    "request_id": "56f30e4c319742c98940b65144689791",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435288.149697,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5074,
+     "tokens_upper": 5074,
+     "booked_tokens": 5074,
+     "usd": 0.00022112,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-modsci-1",
+    "provider": "haiku",
+    "request_id": "562b639f43bb454e8c36572f9350f701",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435291.3995478,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-modsci-1",
+    "provider": "haiku",
+    "request_id": "292acc87f2ab4635b2ef4fe81de12c9b",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435291.9019892,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 6315,
+     "tokens_upper": 6315,
+     "booked_tokens": 6315,
+     "usd": 0.000476515,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-fixgit-1",
+    "provider": "haiku",
+    "request_id": "92a666ea05d04ee2be8451a41e9f923e",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435961.12623,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-fixgit-1",
+    "provider": "haiku",
+    "request_id": "b33a30d333fd4d5f9018c553205e3585",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435961.4880629,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4687,
+     "tokens_upper": 4687,
+     "booked_tokens": 4687,
+     "usd": 0.000490525,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-fixgit-1",
+    "provider": "haiku",
+    "request_id": "b385904f7bcf4dcdb5a7a69a2e1407b3",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435965.1805692,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-fixgit-1",
+    "provider": "haiku",
+    "request_id": "23ab4b1d504b4591b72f4e9efe5d3d41",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435965.508051,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5115,
+     "tokens_upper": 5115,
+     "booked_tokens": 5115,
+     "usd": 0.00022212,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-fixgit-1",
+    "provider": "haiku",
+    "request_id": "3afcf1acc0aa44499300f869feb1c3b1",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435967.817526,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-fixgit-1",
+    "provider": "haiku",
+    "request_id": "5d089cbae74d4086b19a1518072a25b5",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795435968.197902,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 6300,
+     "tokens_upper": 6300,
+     "booked_tokens": 6300,
+     "usd": 0.00050691,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-chess-2",
+    "provider": "haiku",
+    "request_id": "94d682d9a2134ee5a27502acba988ed4",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795441522.1371489,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-chess-2",
+    "provider": "haiku",
+    "request_id": "cd1cdb92829448e88de353aeb8a46fb0",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795441522.4974878,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4798,
+     "tokens_upper": 4798,
+     "booked_tokens": 4798,
+     "usd": 0.000804775,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-chess-2",
+    "provider": "haiku",
+    "request_id": "6479e862818842c2a7d4669507a298ac",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795441526.764642,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-chess-2",
+    "provider": "haiku",
+    "request_id": "17d59888b5094c4884cd15afad97ecd8",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795441527.189676,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5182,
+     "tokens_upper": 5182,
+     "booked_tokens": 5182,
+     "usd": 0.000213995,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-chess-2",
+    "provider": "haiku",
+    "request_id": "bc91e5f394e84ae09f3ef9b09cc6cf56",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795441529.2575748,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-chess-2",
+    "provider": "haiku",
+    "request_id": "b99ad01edd2e4d5eab6d82d02eff5b5a",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795441529.623067,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 6730,
+     "tokens_upper": 6730,
+     "booked_tokens": 6730,
+     "usd": 0.00062252,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-constr-1",
+    "provider": "haiku",
+    "request_id": "1ba5b5a0844145a3a08712b627a00ec5",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443040.8112059,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-constr-1",
+    "provider": "haiku",
+    "request_id": "70bdf5fefd804330b7baf4875870bd31",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443041.204691,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4770,
+     "tokens_upper": 4770,
+     "booked_tokens": 4770,
+     "usd": 0.000532025,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-constr-1",
+    "provider": "haiku",
+    "request_id": "bd947f4532b3414f9f18e01ce35daa7f",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443044.7148778,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-constr-1",
+    "provider": "haiku",
+    "request_id": "de5f1b42a3024c7c907c8442112f10ee",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443045.079916,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5241,
+     "tokens_upper": 5241,
+     "booked_tokens": 5241,
+     "usd": 0.000253995,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-constr-1",
+    "provider": "haiku",
+    "request_id": "51edca0dd50b4797aa73bdb334d0eb12",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443047.968961,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-constr-1",
+    "provider": "haiku",
+    "request_id": "f463b930b5544973948cdce32e4bfc57",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443048.317916,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 6429,
+     "tokens_upper": 6429,
+     "booked_tokens": 6429,
+     "usd": 0.00047449,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcode-1",
+    "provider": "haiku",
+    "request_id": "814f350974b0471ba119836c4c234e44",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443802.750572,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcode-1",
+    "provider": "haiku",
+    "request_id": "6af27d7d1d3f433c85c09c9fb1312252",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443803.142978,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4936,
+     "tokens_upper": 4936,
+     "booked_tokens": 4936,
+     "usd": 0.000615025,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcode-1",
+    "provider": "haiku",
+    "request_id": "ce21b78774d44edba736f742f1675eb0",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443807.2556858,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcode-1",
+    "provider": "haiku",
+    "request_id": "9e3903da9ad6481c9029455469222d17",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443807.590595,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5368,
+     "tokens_upper": 5368,
+     "booked_tokens": 5368,
+     "usd": 0.000255245,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcode-1",
+    "provider": "haiku",
+    "request_id": "f903bd7403674efeade9d6a6a36f6ab1",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443809.703134,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-gcode-1",
+    "provider": "haiku",
+    "request_id": "ea9212a4048c46e8a1097f16b8241fa3",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795443810.057527,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 6846,
+     "tokens_upper": 6846,
+     "booked_tokens": 6846,
+     "usd": 0.000589275,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-hterm-1",
+    "provider": "haiku",
+    "request_id": "db50068323f443939bb50791af4df8d4",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795446165.9151108,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-hterm-1",
+    "provider": "haiku",
+    "request_id": "729dc6470a7445b08f9f6246bb320cfc",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795446166.3352551,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4726,
+     "tokens_upper": 4726,
+     "booked_tokens": 4726,
+     "usd": 0.000768775,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-hterm-1",
+    "provider": "haiku",
+    "request_id": "18641343e3df42a88c258ed2f78343e0",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795446169.7140749,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-hterm-1",
+    "provider": "haiku",
+    "request_id": "6fe41c71475d43738353a8dfc928fff0",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795446170.118028,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5130,
+     "tokens_upper": 5130,
+     "booked_tokens": 5130,
+     "usd": 0.000214995,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-hterm-1",
+    "provider": "haiku",
+    "request_id": "ed89e611f1c846d3b4118f81473a185c",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795446172.471342,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-hterm-1",
+    "provider": "haiku",
+    "request_id": "6df08c98057b4f81b1c9876d1da06892",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795446172.8352299,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5799,
+     "tokens_upper": 5799,
+     "booked_tokens": 5799,
+     "usd": 0.00028305,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-hterm-1",
+    "provider": "haiku",
+    "request_id": "9cdae817e9a046db9e38e46f0d321896",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795446175.315347,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-hterm-1",
+    "provider": "haiku",
+    "request_id": "a3684d13e116418a99653b2a6f3cc0e6",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795446175.709734,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 6701,
+     "tokens_upper": 6701,
+     "booked_tokens": 6701,
+     "usd": 0.000454115,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-lste-1",
+    "provider": "haiku",
+    "request_id": "2c54f2a11e32480c80638767ad72e573",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795447434.497955,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-lste-1",
+    "provider": "haiku",
+    "request_id": "57c01c406a12480ba688ec7a5d19ee53",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795447434.8873339,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4881,
+     "tokens_upper": 4881,
+     "booked_tokens": 4881,
+     "usd": 0.000587525,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-lste-1",
+    "provider": "haiku",
+    "request_id": "33245c1dae4341cc87c87dc296b561fd",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795447438.804898,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-lste-1",
+    "provider": "haiku",
+    "request_id": "b83cb748baf24221a58c3b9495ab2a5e",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795447439.181431,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5393,
+     "tokens_upper": 5393,
+     "booked_tokens": 5393,
+     "usd": 0.00028837,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-lste-1",
+    "provider": "haiku",
+    "request_id": "e17d73eea81f4899adee23e89875e15d",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795447442.578953,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-lste-1",
+    "provider": "haiku",
+    "request_id": "e7d9f8a9c6af48b4b4c280e73d816b29",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795447442.935416,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 6728,
+     "tokens_upper": 6728,
+     "booked_tokens": 6728,
+     "usd": 0.000533225,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-wcomp-1",
+    "provider": "haiku",
+    "request_id": "b3f7636e851c44dcb03b25c4538488dc",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795450197.26074,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-wcomp-1",
+    "provider": "haiku",
+    "request_id": "232feafceddb4cf485010707ece51e01",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795450197.6669881,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4534,
+     "tokens_upper": 4534,
+     "booked_tokens": 4534,
+     "usd": 0.000672775,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-wcomp-1",
+    "provider": "haiku",
+    "request_id": "a65c25bc6fad4dd6b0376c9cd5516e3f",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795450200.506818,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-wcomp-1",
+    "provider": "haiku",
+    "request_id": "238ae735f85d41cfb7c644a0ebe56480",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795450200.863049,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 4947,
+     "tokens_upper": 4947,
+     "booked_tokens": 4947,
+     "usd": 0.000195495,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-wcomp-1",
+    "provider": "haiku",
+    "request_id": "23dd51f6632d49f7a22f06e3914cd811",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795450203.719219,
+    "cost": {
+     "requests": 1,
+     "count_requests": 1,
+     "tokens": 0,
+     "tokens_upper": 0,
+     "booked_tokens": 0,
+     "usd": 0.0,
+     "unknown": 0,
+     "resent": 0
+    }
+   },
+   {
+    "process": "rsi-cline1-cp-low-wcomp-1",
+    "provider": "haiku",
+    "request_id": "09a76b4355d140ccb06bef945bdd09c8",
+    "lane": "technical-native",
+    "group": null,
+    "created": 1795450204.10214,
+    "cost": {
+     "requests": 1,
+     "count_requests": 0,
+     "tokens": 5863,
+     "tokens_upper": 5863,
+     "booked_tokens": 5863,
+     "usd": 0.00041363,
+     "unknown": 0,
+     "resent": 0
+    }
+   }
+  ]
+ },
+ "taken": [
+  "c1-low-eig"
+ ],
+ "open_formal": false,
+ "text": "不开正式轮"
+}

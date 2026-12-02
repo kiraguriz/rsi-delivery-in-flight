@@ -1,0 +1,541 @@
+{
+  "cell_id": "gs-low-emv-1",
+  "processes": [
+    {
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "leg": 1,
+      "terminal": true,
+      "abandoned": null,
+      "fixes": [
+        "luna_unsent_retry_v1_20261110",
+        "rsi_ladder_v2_20261110",
+        "luna_resend_v1_20261111",
+        "rsi_ladder_v2_20261110",
+        "rsi_ladder_v2_20261110",
+        "haiku_cap_closed_v1_20261111",
+        "original_curriculum_output_v1_20261111",
+        "rsi_gline_v1_20261129",
+        "ledger_read_wait_v1_20261124",
+        "writer_concrete_v3_20261124",
+        "task_limit_stall_v1_20261126",
+        "unoffered_item_ending_v1_20261127",
+        "rsi_gline_v1_20261129",
+        "rsi_gline_v1_20261129"
+      ],
+      "unsent_retries": [],
+      "requests_without_result": [],
+      "failure": null,
+      "elapsed_seconds": 4378.002897024155,
+      "vm_stopped": true,
+      "lock_sha256": "0a2a9c9839c5b2da4db01e86f9b4f9a37f31307f6233793028184053ded01aba",
+      "known_reply_cuts": [],
+      "checker_cuts": {
+        "log_lines": 0,
+        "replies": 0
+      },
+      "proxy_refusals": [],
+      "reverse_check": {
+        "model_calls": 0,
+        "passed": true,
+        "rows": [
+          {
+            "candidate": "empty",
+            "command": "true",
+            "passed": true,
+            "rewards": [
+              0.0,
+              0.0
+            ],
+            "seconds": 32.2,
+            "task": "extract-moves-from-video",
+            "utc": "2026-11-29T15:26:10.191868+00:00"
+          }
+        ],
+        "rule": "Every grading of every candidate must give native reward exactly 0; otherwise the run stops before any model request",
+        "utc": "2026-11-29T15:26:10.192069+00:00"
+      },
+      "failure_type": null,
+      "secured": true,
+      "stop_reason": null,
+      "infrastructure_faults": [],
+      "abandoned_reason": null,
+      "preflight_fault": {},
+      "pressure": null,
+      "transport": {
+        "LUNA_RESENDS.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "LUNA_UNSENT_RETRIES.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "LUNA_INCOMPLETE_RESENDS.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "LUNA_WITHOUT_TOOL_CALL.jsonl": {
+          "count": 2,
+          "by": [
+            {
+              "block": 1,
+              "part": "sh",
+              "count": 2
+            }
+          ]
+        },
+        "HAIKU_ERROR_RESENDS.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "CAP_TRUNCATIONS.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "PRESSURE_STALE_WAITS.jsonl": {
+          "count": 24,
+          "by": [
+            {
+              "block": null,
+              "part": null,
+              "count": 24
+            }
+          ]
+        }
+      },
+      "pressure_groups": null,
+      "cost_by_provider": {
+        "luna": {
+          "requests": 222,
+          "count_requests": 0,
+          "tokens": 8430936,
+          "tokens_upper": 8430936,
+          "booked_tokens": 8430936,
+          "usd": 0.18527607999999987,
+          "unknown": 0,
+          "resent": 0
+        },
+        "haiku": {
+          "requests": 56,
+          "count_requests": 28,
+          "tokens": 325464,
+          "tokens_upper": 325464,
+          "booked_tokens": 325464,
+          "usd": 0.02467573,
+          "unknown": 0,
+          "resent": 0
+        }
+      }
+    }
+  ],
+  "blocks": [
+    {
+      "block": 1,
+      "leg": 1,
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "finished": true,
+      "order": [
+        "screen_hold"
+      ],
+      "clean": {
+        "screen_hold": true
+      },
+      "whole": true,
+      "part_seconds": {
+        "screen_hold": 4245
+      },
+      "groups": {
+        "screen_hold": "b01-sh"
+      },
+      "planned": [
+        "screen_hold"
+      ],
+      "groups_started_order": [
+        "screen_hold"
+      ],
+      "attempt_states": {
+        "screen_hold": {
+          "b01-sh-a1": "completed",
+          "b01-sh-a2": "completed",
+          "b01-sh-a3": "completed",
+          "b01-sh-a4": "completed",
+          "b01-sh-a5": "completed",
+          "b01-sh-a6": "completed",
+          "b01-sh-a7": "completed",
+          "b01-sh-a8": "completed"
+        }
+      }
+    }
+  ],
+  "rows": [
+    {
+      "id": "b01-sh-a1",
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 1,
+      "started": true,
+      "start_epoch": 1795965988.6951208,
+      "ended": true,
+      "actor_status": "safety_ceiling",
+      "state": "actor_ended",
+      "active_seconds": 2074.9438540935516,
+      "turns": null,
+      "round": 1,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "limit",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1795968063.638975,
+      "requests_after_note_ready": null,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a2",
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 2,
+      "started": true,
+      "start_epoch": 1795966028.696932,
+      "ended": true,
+      "actor_status": "safety_ceiling",
+      "state": "actor_ended",
+      "active_seconds": 2093.1378808021545,
+      "turns": null,
+      "round": 1,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "limit",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1795968121.8348129,
+      "requests_after_note_ready": null,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a3",
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 3,
+      "started": true,
+      "start_epoch": 1795966068.6971688,
+      "ended": true,
+      "actor_status": "safety_ceiling",
+      "state": "actor_ended",
+      "active_seconds": 2177.1441752910614,
+      "turns": null,
+      "round": 1,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "limit",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1795968245.841344,
+      "requests_after_note_ready": null,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a4",
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 4,
+      "started": true,
+      "start_epoch": 1795966108.698594,
+      "ended": true,
+      "actor_status": "safety_ceiling",
+      "state": "actor_ended",
+      "active_seconds": 2005.3019189834595,
+      "turns": null,
+      "round": 1,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "limit",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1795968114.000513,
+      "requests_after_note_ready": null,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a5",
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 5,
+      "started": true,
+      "start_epoch": 1795968063.6426592,
+      "ended": true,
+      "actor_status": "safety_ceiling",
+      "state": "actor_ended",
+      "active_seconds": 2046.4005267620087,
+      "turns": null,
+      "round": 2,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "limit",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1795970110.043186,
+      "requests_after_note_ready": null,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a6",
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 6,
+      "started": true,
+      "start_epoch": 1795968114.003074,
+      "ended": true,
+      "actor_status": "safety_ceiling",
+      "state": "actor_ended",
+      "active_seconds": 1826.584717988968,
+      "turns": null,
+      "round": 2,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "limit",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1795969940.587792,
+      "requests_after_note_ready": null,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a7",
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 7,
+      "started": true,
+      "start_epoch": 1795968154.01054,
+      "ended": true,
+      "actor_status": "safety_ceiling",
+      "state": "actor_ended",
+      "active_seconds": 1904.7561128139496,
+      "turns": null,
+      "round": 2,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "limit",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1795970058.7666528,
+      "requests_after_note_ready": null,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a8",
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 8,
+      "started": true,
+      "start_epoch": 1795968245.846018,
+      "ended": true,
+      "actor_status": "safety_ceiling",
+      "state": "actor_ended",
+      "active_seconds": 1935.8397707939148,
+      "turns": null,
+      "round": 2,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "limit",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1795970181.6857889,
+      "requests_after_note_ready": null,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    }
+  ],
+  "groups": [
+    {
+      "group": "b01-sh",
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "mode": "screen_hold",
+      "seconds": 4192.9911596775055,
+      "practice_seconds": 4192.9911596775055,
+      "source_position": null,
+      "source_seconds": null,
+      "note_ready_seconds": null,
+      "early_items": 1,
+      "memory_wait_seconds": 0.0,
+      "statuses": {
+        "safety_ceiling": 8
+      },
+      "block": 1,
+      "writer": null,
+      "attempt_seconds": [
+        2074.9443457126617,
+        2093.1394238471985,
+        2177.144760131836,
+        2005.3027820587158,
+        2046.401752948761,
+        1826.5855507850647,
+        1904.7628998756409,
+        1935.8407278060913
+      ],
+      "first_start_epoch": 1795965988.6946292,
+      "note_ready_epoch": null,
+      "finished": true,
+      "split": null,
+      "has_note": false,
+      "barrier": null,
+      "barrier_start": null,
+      "late_note": false,
+      "registered_starts": {
+        "b01-sh-a1": 1795965988.6946292,
+        "b01-sh-a2": 1795966028.695389,
+        "b01-sh-a3": 1795966068.696584,
+        "b01-sh-a4": 1795966108.697731,
+        "b01-sh-a5": 1795968063.641433,
+        "b01-sh-a6": 1795968114.0022411,
+        "b01-sh-a7": 1795968154.003753,
+        "b01-sh-a8": 1795968245.845061
+      },
+      "peers": [],
+      "in_flight_count": 0,
+      "timing_boundaries": [],
+      "writer_replies": 0,
+      "empty_retries": 0,
+      "no_note_reason": "no source",
+      "writer_rejections": [],
+      "faults": [],
+      "checker_cuts": {
+        "log_lines": 0,
+        "replies": 0
+      },
+      "task_faults": [],
+      "hold": null,
+      "reasons": [],
+      "clean": true,
+      "haiku_usd": 0.023318875000000003,
+      "total_usd": 0.2085271549999999
+    }
+  ],
+  "phases": [],
+  "sections": [
+    {
+      "process": "rsi-gline1-gs-low-emv-1-1",
+      "section": "b01-sh practice",
+      "seconds": 4193.0
+    }
+  ],
+  "utc": "2026-11-29T16:37:18Z",
+  "scores_read": false,
+  "reviewer_comment": "公开故障分类 clean",
+  "summary": {
+    "gave_up": 0,
+    "stop_refusals": 0,
+    "barrier": {
+      "groups": 0,
+      "unreleased": 0,
+      "reasons": {
+        "note": 0,
+        "no_note": 0,
+        "timeout": 0
+      },
+      "seconds": null
+    },
+    "blocks_started": [
+      1
+    ],
+    "clean_groups": 1,
+    "ended_before_ready": [],
+    "note_groups": 0,
+    "randomized_peers": 0,
+    "unclean_peers": [],
+    "deliver": 0,
+    "withhold": 0,
+    "unclean_groups": [],
+    "positions": 8,
+    "graded": 8,
+    "ended_without_score": []
+  },
+  "files_opened": "START, PUBLIC_LOCK, GROUP, phase-result, phase*_INTERRUPTED, BLOCK, LEG, SCHEDULE, TERMINAL, CLEANUP, ABANDONED and the names of the ending markers; never a score, delivery inputs and receipt, BOARD, SOURCE, known reply cut logs, transport log counts and the WORK_START lock digest, SPLIT, BARRIER, LATE_NOTE, writer reply markers, attempt audit seals, stop refusal counts and provider ledgers"
+}

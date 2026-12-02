@@ -1,0 +1,31 @@
+== Neon 1: peers that had just started when the note was posted
+under 25 s: 31 of 133 | youngest above: 37.6
+e1-low-sched fresh deliver 5/5 withhold 2/8 | second grade 5/5 2/8
+e1-low-sched mid deliver 21/21 withhold 10/17 | second grade 21/21 10/17
+e1-low-eig fresh deliver 1/1 withhold 1/5 | second grade 1/1 2/5
+e1-low-eig mid deliver 15/17 withhold 4/11 | second grade 14/17 4/11
+e1-low-chess fresh deliver 6/6 withhold 2/6 | second grade 6/6 2/6
+e1-low-chess mid deliver 16/19 withhold 13/17 | second grade 16/19 13/17
+groups with such a peer: 31 of 38
+mid stratum, first grade (difference, p): (0.336, 5.999940000599994e-05) | second grade: (0.3164, 0.00013999860001399987)
+e1-low-sched mid stratum mean remaining seconds 221 531 ratio 0.42
+e1-low-eig mid stratum mean remaining seconds 283 100 ratio 2.82
+e1-low-chess mid stratum mean remaining seconds 254 290 ratio 0.87
+scheduler withheld fresh 8 mean remaining 1041
+scheduler withheld mid 17 mean remaining 531
+== Neon 4: odd groups, peers without a request after the note, endings at the limit
+{'extra to deliver': 7, 'extra to withhold': 2}
+deliver no request after the note 7/9 | with one 57/60 | at the limit 8/10 | gave up 3/4
+withhold no request after the note 7/7 | with one 25/57 | at the limit 0/8 | gave up 2/25
+without scheduler: 0.4021 | without eigenval: 0.3739
+== Astra 1: withheld peers and later starters
+met a later starter before ending: 47 {'e1-low-sched': 22, 'e1-low-eig': 8, 'e1-low-chess': 17}
+a delivered peer ended, then a new start, then its own end: 41 {'e1-low-sched': 22, 'e1-low-eig': 5, 'e1-low-chess': 14}
+== Astra 2: refused stop requests
+withheld peers that gave up: 25 | refused once 23 twice 22 five times 16 | refused after the note 20 twice after 18
+delivered peers that gave up: 4 | refused once 2
+refused before the note {'deliver': '35/38', 'withhold': '22/36'}
+not refused before the note {'deliver': '29/31', 'withhold': '10/28'}
+e1-low-sched withheld peers refused after the note: 15 of 25
+e1-low-eig withheld peers refused after the note: 11 of 16
+e1-low-chess withheld peers refused after the note: 6 of 23

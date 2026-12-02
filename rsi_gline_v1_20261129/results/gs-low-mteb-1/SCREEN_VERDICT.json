@@ -1,0 +1,72 @@
+{
+  "cell": "gs-low-mteb-1",
+  "category": "infra",
+  "reasons": [
+    "ledger",
+    "database is locked",
+    "missing GROUP.json",
+    "missing or failed delivery audit"
+  ],
+  "gates": [
+    false,
+    false,
+    false,
+    false,
+    false
+  ],
+  "passed": false,
+  "in_flight": 0,
+  "registered_in_flight": 0,
+  "wrong_in_flight": 0,
+  "source_first": 0,
+  "stable": false,
+  "haiku_usd": 0.114990935,
+  "process_haiku_usd": 0.11642494500000002,
+  "seconds": null,
+  "first_correct": 1,
+  "started_positions": [
+    "b01-sh-a1",
+    "b01-sh-a2",
+    "b01-sh-a3",
+    "b01-sh-a4",
+    "b01-sh-a5",
+    "b01-sh-a6",
+    "b01-sh-a7",
+    "b01-sh-a8"
+  ],
+  "missing_first": [
+    "b01-sh-a8"
+  ],
+  "missing_second": [
+    "b01-sh-a8"
+  ],
+  "group_cost_usd": 0.44087123500000003,
+  "process_costs": {
+    "rsi-gline1-gs-low-mteb-1-1": {
+      "luna": {
+        "requests": 69,
+        "count_requests": 0,
+        "tokens": 1597738,
+        "tokens_upper": 1725738,
+        "booked_tokens": 2756661,
+        "usd": 0.6319481,
+        "unknown": 1,
+        "resent": 1
+      },
+      "haiku": {
+        "requests": 184,
+        "count_requests": 92,
+        "tokens": 2032703,
+        "tokens_upper": 2032703,
+        "booked_tokens": 2032703,
+        "usd": 0.11642494500000002,
+        "unknown": 0,
+        "resent": 0
+      }
+    }
+  },
+  "status": "pending",
+  "second_pass": "stop",
+  "reason": "待第一个有效组",
+  "public_sha256": "acb45fa587f36da0cde5a8347bea172b7901db20bf82a041b01eacdab5b720be"
+}

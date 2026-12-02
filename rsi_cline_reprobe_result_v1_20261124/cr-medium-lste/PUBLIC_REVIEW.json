@@ -1,0 +1,437 @@
+{
+ "utc": "2026-11-25T05:37:58Z",
+ "scores_read": false,
+ "reviewer_comment": "补探查 large-scale-text-editing × medium（写手检查用新一版 writer_concrete_v3_20261124），一段，干净结束。一个带停止工具的“只给新开始的”组，8 次尝试都结束并评了分（分数没读）。没有发出去后没结果的请求，没有重发，没有不带工具调用的回复；内存读数过期后等到新读数的有 5 次。来源是第 4 次尝试（开工后 250 秒交卷，组内第 370 秒）；写手第 1 次回复就通过了检查，笔记 380 秒就绪。没带笔记开始的 6 次里 1 次交卷（就是来源）、2 次放弃（第 1、6 次尝试，放弃前各被拒绝过 5 次）、3 次做到时限（第 2、3、5 次）；带笔记开始的 2 次（第 7、8 次）都交卷。笔记就绪时还在做的 4 个同伴都没收到笔记：3 个做到时限，1 个 301 秒后放弃。全组 1,769 秒；检查员 $0.122，合计 $0.199。公开的四条都满足（干净并评了 8 个分、有通过检查的笔记、没带笔记开始而放弃 2 次、检查员不超过 $0.25）；“来源做对”要读分才知道。",
+ "cell_id": "cr-medium-lste",
+ "processes": [
+  {
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "leg": 1,
+   "terminal": true,
+   "abandoned": null,
+   "fixes": [
+    "luna_unsent_retry_v1_20261110",
+    "rsi_ladder_v2_20261110",
+    "luna_resend_v1_20261111",
+    "rsi_ladder_v2_20261110",
+    "rsi_ladder_v2_20261110",
+    "haiku_cap_closed_v1_20261111",
+    "original_curriculum_output_v1_20261111",
+    "rsi_cline_v4_20261124",
+    "ledger_read_wait_v1_20261124",
+    "writer_concrete_v3_20261124"
+   ],
+   "unsent_retries": [],
+   "requests_without_result": [],
+   "failure": null,
+   "elapsed_seconds": 2033.2327208518982,
+   "vm_stopped": true,
+   "lock_sha256": "8224b45a14ebe2813a76deabb6756e3eca971acb6669fac89f7e00061bccba9d",
+   "known_reply_cuts": [],
+   "transport": {
+    "LUNA_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_UNSENT_RETRIES.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_INCOMPLETE_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "LUNA_WITHOUT_TOOL_CALL.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "HAIKU_ERROR_RESENDS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "CAP_TRUNCATIONS.jsonl": {
+     "count": 0,
+     "by": []
+    },
+    "PRESSURE_STALE_WAITS.jsonl": {
+     "count": 5,
+     "by": [
+      {
+       "block": null,
+       "part": null,
+       "count": 5
+      }
+     ]
+    }
+   }
+  }
+ ],
+ "blocks": [
+  {
+   "block": 1,
+   "leg": 1,
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "finished": true,
+   "order": [
+    "new_only"
+   ],
+   "clean": {
+    "new_only": true
+   },
+   "whole": true,
+   "pairs": [],
+   "part_seconds": {
+    "new_only": 1907
+   },
+   "groups": {
+    "new_only": "b01-nw"
+   },
+   "planned": [
+    "new_only"
+   ],
+   "groups_started_order": [
+    "new_only"
+   ],
+   "attempt_states": {
+    "new_only": {
+     "b01-nw-a1": "completed",
+     "b01-nw-a2": "completed",
+     "b01-nw-a3": "completed",
+     "b01-nw-a4": "completed",
+     "b01-nw-a5": "completed",
+     "b01-nw-a6": "completed",
+     "b01-nw-a7": "completed",
+     "b01-nw-a8": "completed"
+    }
+   }
+  }
+ ],
+ "rows": [
+  {
+   "id": "b01-nw-a1",
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 1,
+   "started": true,
+   "start_epoch": 1795583105.889855,
+   "ended": true,
+   "actor_status": "stopped",
+   "state": "actor_ended",
+   "active_seconds": 326.88727617263794,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 5,
+   "ending": "gave_up",
+   "end_epoch": 1795583432.777131,
+   "running_at_note_ready": false,
+   "requests_after_note_ready": 0,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a2",
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 2,
+   "started": true,
+   "start_epoch": 1795583145.9011369,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 1202.2462162971497,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "limit",
+   "end_epoch": 1795584348.1473532,
+   "running_at_note_ready": true,
+   "requests_after_note_ready": 11,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a3",
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 3,
+   "started": true,
+   "start_epoch": 1795583185.9132018,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 1213.5011720657349,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "limit",
+   "end_epoch": 1795584399.4143739,
+   "running_at_note_ready": true,
+   "requests_after_note_ready": 16,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a4",
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 4,
+   "started": true,
+   "start_epoch": 1795583225.9148219,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 250.30638813972473,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "submitted",
+   "end_epoch": 1795583476.22121,
+   "running_at_note_ready": false,
+   "requests_after_note_ready": 0,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a5",
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 5,
+   "started": true,
+   "start_epoch": 1795583432.7837062,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 1213.935525894165,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "limit",
+   "end_epoch": 1795584646.719232,
+   "running_at_note_ready": true,
+   "requests_after_note_ready": 18,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a6",
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 6,
+   "started": true,
+   "start_epoch": 1795583476.2294679,
+   "ended": true,
+   "actor_status": "stopped",
+   "state": "actor_ended",
+   "active_seconds": 310.85235023498535,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 5,
+   "ending": "gave_up",
+   "end_epoch": 1795583787.081818,
+   "running_at_note_ready": true,
+   "requests_after_note_ready": 12,
+   "delivery_request": null,
+   "delivery_seconds": null
+  },
+  {
+   "id": "b01-nw-a7",
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 7,
+   "started": true,
+   "start_epoch": 1795583787.087415,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 816.8560829162598,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": true,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 0,
+   "ending": "submitted",
+   "end_epoch": 1795584603.943498,
+   "running_at_note_ready": false,
+   "requests_after_note_ready": 16,
+   "delivery_request": 1,
+   "delivery_seconds": 0.479
+  },
+  {
+   "id": "b01-nw-a8",
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "part": "nw",
+   "kind": "attempt",
+   "n": 8,
+   "started": true,
+   "start_epoch": 1795584348.153567,
+   "ended": true,
+   "actor_status": "done",
+   "state": "actor_ended",
+   "active_seconds": 526.4686560630798,
+   "turns": null,
+   "round": 2,
+   "marks": [],
+   "memory": null,
+   "note_delivered": true,
+   "graded": true,
+   "block": 1,
+   "mode": "new_only",
+   "stop_tool": true,
+   "stop_refusals": 2,
+   "ending": "submitted",
+   "end_epoch": 1795584874.6222231,
+   "running_at_note_ready": false,
+   "requests_after_note_ready": 9,
+   "delivery_request": 1,
+   "delivery_seconds": 0.507
+  }
+ ],
+ "groups": [
+  {
+   "group": "b01-nw",
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "mode": "new_only",
+   "seconds": 1768.7326719760895,
+   "practice_seconds": 1768.7326719760895,
+   "source_position": "b01-nw-a4",
+   "source_seconds": 370.33165884017944,
+   "note_ready_seconds": 379.8922839164734,
+   "early_items": 8,
+   "memory_wait_seconds": 0.0,
+   "statuses": {
+    "stopped": 2,
+    "safety_ceiling": 3,
+    "done": 3
+   },
+   "block": 1,
+   "writer": {
+    "ready_epoch": 1795583485.781835,
+    "replies": 1,
+    "seconds": 9.561,
+    "sha256": "52defddc2f4188edad94bfff079a7f4346df3e9e7b261038d0068c2b124a156e",
+    "state": "note"
+   },
+   "attempt_seconds": [
+    326.8875799179077,
+    1202.246345281601,
+    1213.501306772232,
+    250.30649590492249,
+    1213.9357042312622,
+    310.8527150154114,
+    816.8562281131744,
+    526.4688241481781
+   ],
+   "first_start_epoch": 1795583105.8895512,
+   "note_ready_epoch": 1795583485.781835,
+   "finished": true,
+   "peers_at_ready": [
+    {
+     "id": "b01-nw-a2",
+     "ending": "limit",
+     "received": false,
+     "seconds_after_ready": 862.3655180931091
+    },
+    {
+     "id": "b01-nw-a3",
+     "ending": "limit",
+     "received": false,
+     "seconds_after_ready": 913.6325387954712
+    },
+    {
+     "id": "b01-nw-a5",
+     "ending": "limit",
+     "received": false,
+     "seconds_after_ready": 1160.9373970031738
+    },
+    {
+     "id": "b01-nw-a6",
+     "ending": "gave_up",
+     "received": false,
+     "seconds_after_ready": 301.29998302459717
+    }
+   ],
+   "haiku_usd": 0.12244023499999997,
+   "total_usd": 0.19918267500000003
+  }
+ ],
+ "phases": [],
+ "sections": [
+  {
+   "process": "rsi-cline4-cr-medium-lste-1",
+   "section": "b01-nw practice",
+   "seconds": 1768.7
+  }
+ ],
+ "summary": {
+  "blocks_started": [
+   1
+  ],
+  "whole": [
+   1
+  ],
+  "pairs": {},
+  "pairs_needed": {},
+  "primary_pairs_count_from_block": 1,
+  "pairs_counted": {},
+  "cell_has_its_pairs": false,
+  "not_whole": {},
+  "positions": 8,
+  "graded": 8,
+  "ended_without_score": []
+ },
+ "files_opened": "START, PUBLIC_LOCK, GROUP, phase-result, phase*_INTERRUPTED, BLOCK, LEG, SCHEDULE, TERMINAL, CLEANUP, ABANDONED and the names of the ending markers; never a score, delivery inputs and receipt, BOARD, SOURCE, known reply cut logs, transport log counts and the WORK_START lock digest, stop refusal counts and provider ledgers"
+}

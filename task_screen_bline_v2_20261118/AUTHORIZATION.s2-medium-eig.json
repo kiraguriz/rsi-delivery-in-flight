@@ -1,0 +1,49 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "s2-medium-eig",
+ "user_approval_date": "2026-11-10",
+ "user_approval_text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究"
+ },
+ "later_user_words": [
+  {
+   "date": "2026-11-18",
+   "text": "可以试试",
+   "answers": "Claude 把收窄后的论文主句写给用户看（把做成的笔记马上送给还在做的同伴，对比只留给之后才开始的同伴），问：“这样写可以吗？你点头我就按这个口径改论文提纲，并开始写新的运行包。”"
+  }
+ ],
+ "context": "11/18 Claude 和 GPT 6.2 Astra 辩论后定出下一轮的正式计划（rsi_bline_design_v2_20261118/FINAL_PLAN.zh-CN.md）并报给了用户；用户问了收窄后的主句怎么写，看后说“可以试试”。",
+ "reading": "按 11/10 的交托，由 Claude 定预算发起。用户没有逐项批准这次筛查，上面那句“可以试试”答的是主句怎么写和开始写运行包。这是正式计划的第 0 步：7 个候选点各跑 3 块一轮后共享组（task_screen_bline_v2_20261118，规则开跑前提交），选出进正式轮的题。筛查的尝试不并进任何判断。",
+ "limits_set_by": "Claude",
+ "cell_limits": {
+  "budget_usd": 8.0,
+  "max_requests": 4000,
+  "max_tokens": 100000000,
+  "work_seconds": 14400
+ },
+ "limits_changed": {
+  "date": "2026-11-18",
+  "by": "Claude",
+  "what": "这个单元的美元保险上限从 $4 改成 $8。请求数、token、时钟的上限和整轮上限都没动。",
+  "why": "s2-low-ptcli 的第 1 段在第 1 块停了：15:17 四次尝试同时在检查员手里，三个在途的 Haiku 请求各按 $1.08 预留，第四个请求被这个单元自己的 $4 上限挡下，当时实际只记了 $0.04。原来的 $4 是按预计花费定的，没算在途请求的预留。这是 Claude 定上限时的疏漏，不是花超了。",
+  "user_words": "没有新的用户原话；按 11/10 的交托由 Claude 改，已写进当前进度并告诉用户。"
+ },
+ "round_caps": {
+  "hours": 96,
+  "budget_usd": 54.0,
+  "max_requests": 60000,
+  "max_tokens": 1200000000,
+  "haiku_usd": 25.0,
+  "of": "筛查、正式轮、scheduler 的 8 块合计；筛查 7 个单元的上限加起来在这之内"
+ },
+ "other_limits": {
+  "cleanup_minutes_per_leg": 30,
+  "luna_ceiling": "none",
+  "haiku_ceiling_usd_this_round": 93.83,
+  "haiku_ceiling_usd_overall": 100.0
+ }
+}

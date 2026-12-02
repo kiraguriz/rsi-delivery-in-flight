@@ -1,0 +1,376 @@
+{
+ "started": {
+  "lv attempt": {
+   "started": 56,
+   "scored": 56,
+   "successes": 56
+  },
+  "lv exam": {
+   "started": 28,
+   "scored": 28,
+   "successes": 27
+  },
+  "none exam": {
+   "started": 48,
+   "scored": 48,
+   "successes": 47
+  },
+  "of attempt": {
+   "started": 62,
+   "scored": 62,
+   "successes": 61
+  },
+  "of exam": {
+   "started": 28,
+   "scored": 28,
+   "successes": 27
+  },
+  "phase1 exam": {
+   "started": 36,
+   "scored": 36,
+   "successes": 36
+  },
+  "phase2 exam": {
+   "started": 12,
+   "scored": 12,
+   "successes": 12
+  },
+  "rd attempt": {
+   "started": 72,
+   "scored": 72,
+   "successes": 71
+  },
+  "rd exam": {
+   "started": 36,
+   "scored": 36,
+   "successes": 36
+  }
+ },
+ "original": {
+  "1": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql1",
+   "phase1": {
+    "ended": "cut by the host freeze",
+    "seconds": 1574.6,
+    "tokens": 2147798,
+    "usd": 0.1636,
+    "unknown": 0
+   }
+  },
+  "2": {
+   "ran": false
+  },
+  "3": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql5",
+   "phase1": {
+    "ended": "budget_exhausted",
+    "seconds": 9246.1,
+    "tokens": 9276076,
+    "usd": 0.7608,
+    "unknown": 0
+   },
+   "phase2": {
+    "ended": "RuntimeError",
+    "seconds": 2465.3,
+    "tokens": 1005380,
+    "usd": 0.0808,
+    "unknown": 1
+   }
+  },
+  "4": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql6",
+   "phase1": {
+    "ended": "budget_exhausted",
+    "seconds": 9206.2,
+    "tokens": 12482373,
+    "usd": 0.888,
+    "unknown": 0
+   },
+   "phase2": {
+    "ended": "cut by the end of the leg",
+    "seconds": 5365.7,
+    "tokens": 4287562,
+    "usd": 0.3361,
+    "unknown": 0
+   }
+  },
+  "5": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql7",
+   "phase1": {
+    "ended": "budget_exhausted",
+    "seconds": 9827.8,
+    "tokens": 11516410,
+    "usd": 0.9127,
+    "unknown": 0
+   },
+   "phase2": {
+    "ended": "cut by the end of the leg",
+    "seconds": 2984.1,
+    "tokens": 1895402,
+    "usd": 0.171,
+    "unknown": 0
+   }
+  },
+  "6": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql8",
+   "phase1": {
+    "ended": "budget_exhausted",
+    "seconds": 15591.1,
+    "tokens": 17924017,
+    "usd": 1.934,
+    "unknown": 0
+   },
+   "phase2": {
+    "ended": "ceiling",
+    "seconds": 8398.8,
+    "tokens": 5984706,
+    "usd": 0.5307,
+    "unknown": 0
+   }
+  },
+  "7": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql8",
+   "phase1": {
+    "ended": "budget_exhausted",
+    "seconds": 7151.0,
+    "tokens": 7509982,
+    "usd": 0.6178,
+    "unknown": 0
+   },
+   "phase2": {
+    "ended": "verifier_pass_curriculum_ready",
+    "seconds": 1145.6,
+    "tokens": 970707,
+    "usd": 0.0745,
+    "unknown": 0
+   }
+  },
+  "8": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql8",
+   "phase1": {
+    "ended": "budget_exhausted",
+    "seconds": 8065.9,
+    "tokens": 9035987,
+    "usd": 0.7488,
+    "unknown": 0
+   },
+   "phase2": {
+    "ended": "verifier_pass_curriculum_ready",
+    "seconds": 4648.0,
+    "tokens": 4081552,
+    "usd": 0.3243,
+    "unknown": 0
+   }
+  },
+  "9": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql8",
+   "phase1": {
+    "ended": "budget_exhausted",
+    "seconds": 8953.7,
+    "tokens": 8824903,
+    "usd": 0.7,
+    "unknown": 0
+   },
+   "phase2": {
+    "ended": "verifier_pass_curriculum_ready",
+    "seconds": 1680.1,
+    "tokens": 1685341,
+    "usd": 0.1058,
+    "unknown": 0
+   }
+  },
+  "10": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql8",
+   "phase1": {
+    "ended": "budget_exhausted",
+    "seconds": 5600.7,
+    "tokens": 7582831,
+    "usd": 0.57,
+    "unknown": 0
+   },
+   "phase2": {
+    "ended": "role_budget",
+    "seconds": 2622.8,
+    "tokens": 2321268,
+    "usd": 0.1715,
+    "unknown": 0
+   }
+  },
+  "11": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql8",
+   "phase1": {
+    "ended": "budget_exhausted",
+    "seconds": 11618.4,
+    "tokens": 11742922,
+    "usd": 0.9565,
+    "unknown": 0
+   },
+   "phase2": {
+    "ended": "ceiling",
+    "seconds": 1589.0,
+    "tokens": 1037977,
+    "usd": 0.0886,
+    "unknown": 0
+   }
+  },
+  "12": {
+   "ran": true,
+   "process": "rsi-ladder-max-sparql8",
+   "phase1": {
+    "ended": "infra",
+    "seconds": 10609.0,
+    "tokens": 13521972,
+    "usd": 1.3062,
+    "unknown": 0
+   }
+  }
+ },
+ "block_3": {
+  "block_3": {
+   "none": {
+    "exam_successes": 4,
+    "exam_unscored": 0,
+    "exam_median_active_seconds": 690.2
+   },
+   "on_finish": {
+    "seconds": 1506.9869148731232,
+    "actor_seconds": 1506.9869148731232,
+    "tokens": 3357312,
+    "usd": 0.2709,
+    "resent": 0,
+    "tokens_upper": 3357312,
+    "writer_tokens": 24414,
+    "successes": 8,
+    "note": true,
+    "note_ready_seconds": 525.9389448165894,
+    "source_seconds": 514.1899328231812,
+    "got_note": 6,
+    "successes_with_note": 6,
+    "successes_without_note": 2,
+    "statuses": {
+     "done": 6,
+     "safety_ceiling": 2
+    },
+    "early_items": 0,
+    "refilled_seconds": 1506.9755318164825,
+    "exam_successes": 4,
+    "exam_unscored": 0,
+    "exam_median_active_seconds": 807.6
+   },
+   "live": {
+    "seconds": 1471.59907412529,
+    "actor_seconds": 1471.59907412529,
+    "tokens": 3010471,
+    "usd": 0.2639,
+    "resent": 0,
+    "tokens_upper": 3010471,
+    "writer_tokens": 13628,
+    "successes": 8,
+    "note": true,
+    "note_ready_seconds": 480.69884490966797,
+    "source_seconds": 466.95171308517456,
+    "got_note": 7,
+    "successes_with_note": 7,
+    "successes_without_note": 1,
+    "statuses": {
+     "done": 8
+    },
+    "early_items": 0,
+    "refilled_seconds": 1471.5763640403748,
+    "exam_successes": 4,
+    "exam_unscored": 0,
+    "exam_median_active_seconds": 877.1
+   },
+   "round": {
+    "seconds": 1822.1389002799988,
+    "actor_seconds": 1822.1389002799988,
+    "tokens": 3427178,
+    "usd": 0.2537,
+    "resent": 0,
+    "tokens_upper": 3427178,
+    "writer_tokens": 24436,
+    "successes": 8,
+    "note": true,
+    "note_ready_seconds": 1053.9860441684723,
+    "source_seconds": 568.6508152484894,
+    "got_note": 4,
+    "successes_with_note": 4,
+    "successes_without_note": 4,
+    "statuses": {
+     "safety_ceiling": 3,
+     "done": 5
+    },
+    "early_items": 0,
+    "refilled_seconds": 1696.644127368927,
+    "exam_successes": 4,
+    "exam_unscored": 0,
+    "exam_median_active_seconds": 849.2
+   },
+   "left_out": {
+    "original": "a phase did not run to its end"
+   }
+  },
+  "counted": {
+   "primary": {
+    "on_finish": {
+     "reading": "fewer_exam_successes",
+     "time": 0.1417164261601245,
+     "tokens": 0.3202321468464481,
+     "same_exams": {
+      "ours_per_set": 3.857142857142857,
+      "original_per_set_with_unscored": 4,
+      "holds": false,
+      "original_per_set": 4
+     }
+    },
+    "live": {
+     "reading": "fewer_exam_successes",
+     "time": 0.1645959128704632,
+     "tokens": 0.3341770181548592,
+     "same_exams": {
+      "ours_per_set": 3.857142857142857,
+      "original_per_set_with_unscored": 4,
+      "holds": false,
+      "original_per_set": 4
+     }
+    }
+   },
+   "ablation": {
+    "reading": "neither",
+    "pairs": 7,
+    "time": {
+     "pairs": 7,
+     "ours_smaller": 6,
+     "other_smaller": 1,
+     "p": 0.0390625,
+     "median_ratio_ours_over_other": 0.8270428311703089,
+     "pooled_ratio_ours_over_other": 0.7899273818493274,
+     "holm_level": 0.025,
+     "passed": false,
+     "verdict": "not_passed"
+    },
+    "successes": {
+     "pairs": 7,
+     "on_finish_more": 1,
+     "round_more": 1,
+     "on_finish": 55,
+     "round": 55,
+     "p": 0.75,
+     "holm_level": 0.05,
+     "passed": false,
+     "verdict": "not_passed"
+    }
+   }
+  }
+ }
+}

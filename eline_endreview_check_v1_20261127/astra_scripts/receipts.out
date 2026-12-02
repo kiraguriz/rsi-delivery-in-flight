@@ -1,0 +1,12 @@
+sched 1 5.582855843371815 {'haiku': Counter({'tokens': 14005765, 'tokens_upper': 14005765, 'booked_tokens': 14005765, 'requests': 1520, 'counts': 760, 'usd': 0.8699331550000007}), 'luna': Counter({'booked_tokens': 65554313, 'tokens_upper': 63692402, 'tokens': 63436402, 'requests': 2534, 'usd': 2.2944480999999977})} 2
+tokens sched 1 645976.6923076923
+tokens sched 0 1195866.48
+eig 1 3.9489762564500173 {'haiku': Counter({'tokens': 22733453, 'tokens_upper': 22733453, 'booked_tokens': 22733453, 'requests': 2074, 'counts': 1037, 'usd': 1.1468481950000005}), 'luna': Counter({'tokens': 41749267, 'tokens_upper': 41749267, 'booked_tokens': 41749267, 'requests': 3601, 'usd': 1.107530379999999})} 0
+tokens eig 1 873348.6666666666
+tokens eig 0 707109.3125
+chess 1 2.0103212896320555 {'haiku': Counter({'tokens': 24217694, 'tokens_upper': 24217694, 'booked_tokens': 24217694, 'requests': 1128, 'counts': 564, 'usd': 1.190982245000001}), 'luna': Counter({'tokens': 9884313, 'tokens_upper': 9884313, 'booked_tokens': 9884313, 'requests': 864, 'usd': 0.27555713999999987})} 0
+chess 2 3.9048616398043103 {'haiku': Counter({'tokens': 56564067, 'tokens_upper': 56564067, 'booked_tokens': 56564067, 'requests': 2754, 'counts': 1377, 'usd': 2.8456622850000044}), 'luna': Counter({'tokens': 21309312, 'tokens_upper': 21309312, 'booked_tokens': 21309312, 'requests': 1813, 'usd': 0.5477636800000005})} 0
+tokens chess 1 1422396.6
+tokens chess 0 1264835.608695652
+total Counter({'booked_tokens': 256018184, 'tokens_upper': 254156273, 'tokens': 253900273, 'requests': 16288, 'counts': 3738, 'usd': 10.278725180000004, 'haiku': 6.053425880000006, 'luna': 4.225299299999998})
+types only Counter({('eig', 1, 'replies'): 3601, ('eig', 1, 'tool'): 3601, ('sched', 1, 'replies'): 2532, ('sched', 1, 'tool'): 2532, ('chess', 2, 'replies'): 1813, ('chess', 2, 'tool'): 1813, ('chess', 1, 'replies'): 864, ('chess', 1, 'tool'): 864}) [('chess', 1, 'b05-sp-a1', 200, 'completed', [(b'image_generation_call', None), (b'function_call', b'program')])]

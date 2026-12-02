@@ -1,0 +1,185 @@
+{
+ "utc": "2026-11-16T00:22:15Z",
+ "scores_read": false,
+ "reviewer_comment": "Locked on 2026-11-15 after all five screen legs ended cleanly (16:02-18:21), before any native score of the screen was read. One leg, one block, one round group of four attempts started together at Luna max; none saw a note. The rule that uses these scores is task_screen_max_v1_20261115, committed before the first request.",
+ "cell_id": "s-max-raman",
+ "processes": [
+  {
+   "process": "rsi-bline-max-raman1",
+   "leg": 1,
+   "terminal": true,
+   "abandoned": null,
+   "fixes": [
+    "luna_unsent_retry_v1_20261110",
+    "rsi_ladder_v2_20261110",
+    "luna_resend_v1_20261111",
+    "rsi_ladder_v2_20261110",
+    "rsi_ladder_v2_20261110",
+    "haiku_cap_closed_v1_20261111",
+    "original_curriculum_output_v1_20261111",
+    "luna_incomplete_resend_v1_20261112, luna_auto_reply_v1_20261113, haiku_error_resend_v1_20261113",
+    "rsi_bline_v1_20261114"
+   ],
+   "unsent_retries": [],
+   "requests_without_result": [],
+   "failure": null,
+   "elapsed_seconds": 1213.5274691581726,
+   "vm_stopped": true
+  }
+ ],
+ "blocks": [
+  {
+   "block": 1,
+   "leg": 1,
+   "process": "rsi-bline-max-raman1",
+   "finished": true,
+   "order": [
+    "round"
+   ],
+   "clean": {
+    "round": true
+   },
+   "whole": true,
+   "pairs": [],
+   "part_seconds": {
+    "round": 1089
+   },
+   "groups": {
+    "round": "b01-rd"
+   }
+  }
+ ],
+ "rows": [
+  {
+   "id": "b01-rd-a1",
+   "process": "rsi-bline-max-raman1",
+   "part": "rd",
+   "kind": "attempt",
+   "n": 1,
+   "started": true,
+   "start_epoch": 1794781768.027513,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 940.561794757843,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1
+  },
+  {
+   "id": "b01-rd-a2",
+   "process": "rsi-bline-max-raman1",
+   "part": "rd",
+   "kind": "attempt",
+   "n": 2,
+   "started": true,
+   "start_epoch": 1794781808.0291681,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 910.219251871109,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1
+  },
+  {
+   "id": "b01-rd-a3",
+   "process": "rsi-bline-max-raman1",
+   "part": "rd",
+   "kind": "attempt",
+   "n": 3,
+   "started": true,
+   "start_epoch": 1794781848.03427,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 977.1711668968201,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1
+  },
+  {
+   "id": "b01-rd-a4",
+   "process": "rsi-bline-max-raman1",
+   "part": "rd",
+   "kind": "attempt",
+   "n": 4,
+   "started": true,
+   "start_epoch": 1794781888.038579,
+   "ended": true,
+   "actor_status": "safety_ceiling",
+   "state": "actor_ended",
+   "active_seconds": 932.286572933197,
+   "turns": null,
+   "round": 1,
+   "marks": [],
+   "memory": null,
+   "note_delivered": false,
+   "graded": true,
+   "block": 1
+  }
+ ],
+ "groups": [
+  {
+   "group": "b01-rd",
+   "process": "rsi-bline-max-raman1",
+   "mode": "round",
+   "seconds": 1057.1781661510468,
+   "practice_seconds": 1057.1781661510468,
+   "source_position": null,
+   "source_seconds": null,
+   "note_ready_seconds": null,
+   "early_items": 0,
+   "memory_wait_seconds": 0.0,
+   "statuses": {
+    "safety_ceiling": 4
+   },
+   "block": 1,
+   "writer": null,
+   "attempt_seconds": [
+    940.5620369911194,
+    910.2194998264313,
+    977.1716878414154,
+    932.2870650291443
+   ]
+  }
+ ],
+ "phases": [],
+ "sections": [
+  {
+   "process": "rsi-bline-max-raman1",
+   "section": "b01-rd practice",
+   "seconds": 1057.2
+  }
+ ],
+ "summary": {
+  "blocks_started": [
+   1
+  ],
+  "whole": [
+   1
+  ],
+  "pairs": {},
+  "pairs_needed": {},
+  "primary_pairs_count_from_block": 1,
+  "pairs_counted": {},
+  "cell_has_its_pairs": false,
+  "not_whole": {},
+  "positions": 4,
+  "graded": 4,
+  "ended_without_score": []
+ },
+ "files_opened": "START, PUBLIC_LOCK, GROUP, phase-result, phase*_INTERRUPTED, BLOCK, LEG, SCHEDULE, TERMINAL, CLEANUP, ABANDONED and the names of the ending markers; never a score"
+}

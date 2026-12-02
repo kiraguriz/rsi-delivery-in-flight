@@ -1,0 +1,50 @@
+{
+ "approved_by_user": true,
+ "delegated": false,
+ "run_family": "rsi-ladder",
+ "cell_id": "c1-low-eig",
+ "user_approval_date": "2026-11-24",
+ "user_approval_text": "跑这 6 块 (Recommended)",
+ "user_approval_answers": "11/23 约 11:00，Claude 报了探查的结果（12 道新题没有一道五条门槛都过，按事先定的规则正式轮不开），说明建议只在 largest-eigenval × low 一道题上把 2×2 跑完、而这超出了事先定的“只有 1 道就不开”，然后用选择题问：“C 线探查的 12 道新题都没过门槛，按事先定的规则正式轮不开。要不要只在 largest-eigenval × low 这一道题上把 2×2 跑完（6 块、24 个组，约 7–8 小时，检查员约 $3.5，结果只作描述）？”两个选项是“跑这 6 块 (Recommended)”（说明：只在这一道题上检验“同伴走不掉时，把笔记送到在途的人有没有用”。按锁定的规则一道题不够下判断，结果只作描述。坏块照报不补。跑完再按结果改论文主句。）和“不跑，直接写论文”。用户选了“跑这 6 块 (Recommended)”；Claude 在 11/24 01:43 看到这个回答。",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究",
+  "renewed": {
+   "date": "2026-11-23",
+   "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究。至少接下来10天是这样的"
+  }
+ },
+ "reading": "用户同意的是：只在 largest-eigenval × low 这一道题上跑 2×2，共 6 块、24 个组，结果只作描述。这是对设计里“连 largest-eigenval 在内至少 2 道题才开正式轮，只有 1 道就不开”的偏离，选题结果（rsi_cline_probe_result_v1_20261123/SELECTION.json）写的仍是“不开正式轮”，不改。这个单元照运行包里固定的 6 块和封存好的排法跑，每块 A、B、C、D 四个组；坏块照报，不补块、不重跑、不放宽上限。判断规则不改：主判断和条件判断都要 2 道题各 5 对，所以读法固定是“配对不足，判断不完整”，效应量、区间、p 值和同伴去向表只作描述，写明“只在这一道题上”。各项上限是 Claude 按 11/10 的交托定的，用户没有逐项批准；用户看到并同意的数是“6 块、24 个组，约 7–8 小时，检查员约 $3.5”。",
+ "limits_set_by": "Claude",
+ "cell_limits": {
+  "budget_usd": 22.0,
+  "max_requests": 30000,
+  "max_tokens": 600000000,
+  "work_seconds": 79200
+ },
+ "haiku_guard_usd": 12.0,
+ "limits_note": "保险上限只为防失控，不是预计花费。依据是试跑那一组的实测（1,022 秒、606 个请求、1,150 万 token、$0.296，其中检查员 $0.158）：24 个组预计约 7–8 小时、约 $7，其中检查员约 $3.8。上限按实测乘 24 再翻倍，加上在途请求的预留；检查员上限 $12 = 预计的两倍 $7.68 加四个检查员同时在途的预留 $4.32。时钟 22 小时是 6 块 × 每块最坏情况 13,200 秒，另有 30 分钟收尾；它只保证最后一块不会因为剩余时间不够而开不了。开跑前检查：整轮已用的加上这个单元的上限，不超过整轮上限。",
+ "round_caps": {
+  "hours": 60,
+  "budget_usd": 45.0,
+  "max_requests": 70000,
+  "max_tokens": 1500000000,
+  "haiku_usd": 16.0,
+  "of": "这一轮的探查、试跑、正式单元合计，只数 rsi-cline1- 开头的运行"
+ },
+ "round_used_before_this_cell": {
+  "hours": 7.07,
+  "budget_usd": 2.65,
+  "haiku_usd": 1.76,
+  "max_requests": 4296,
+  "max_tokens": 60630016
+ },
+ "other_limits": {
+  "cleanup_minutes_per_leg": 30,
+  "luna_ceiling": "none",
+  "haiku_ceiling_usd_this_round": 99.0,
+  "haiku_ceiling_usd_overall": 100.0,
+  "haiku_ledger_before_this_round_usd": 83.0,
+  "haiku_ledger_before_this_cell_usd": 84.76
+ }
+}

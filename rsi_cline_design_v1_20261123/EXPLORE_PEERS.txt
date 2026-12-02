@@ -1,0 +1,41 @@
+cell           arm        peers  right      median_remaining_s  statuses
+b2-low-sched   new_only      30  13/30           319            {'stopped': 16, 'done': 13, 'safety_ceiling': 1}
+b2-low-sched   on_finish     26  24/26           171            {'stopped': 2, 'done': 24}
+
+b2-medium-eig  new_only      27  21/27           220            {'done': 22, 'safety_ceiling': 3, None: 1, 'stopped': 1}
+b2-medium-eig  on_finish     26  22/26           180            {'safety_ceiling': 4, 'done': 20, 'stopped': 2}
+
+b2-high-sparql new_only      31  25/31           118            {'done': 31}
+b2-high-sparql on_finish     30  25/30           117            {'done': 30}
+
+b2-medium-mjcf new_only      12  7/12            383            {'safety_ceiling': 7, 'stopped': 5}
+b2-medium-mjcf on_finish      6  6/6             332            {'safety_ceiling': 5, 'done': 1}
+
+--- on_finish only: assigned vs actually delivered
+b2-low-sched   delivered 23 right 21/23 | not delivered 3 right 3/3 (later requests of the undelivered: [0, 0, 0])
+b2-medium-eig  delivered 22 right 18/22 | not delivered 4 right 4/4 (later requests of the undelivered: [0, 0, 0, 0])
+b2-high-sparql delivered 17 right 16/17 | not delivered 13 right 9/13 (later requests of the undelivered: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0])
+b2-medium-mjcf delivered 3 right 3/3 | not delivered 3 right 3/3 (later requests of the undelivered: [0, 0, 0])
+
+--- split by how long the peer had been running when the note was ready (seconds), per cell
+b2-low-sched   elapsed short (cut 285s): new_only n=13 right 8/13 rem 241 | on_finish n=15 right 14/15 rem 184
+b2-low-sched   elapsed long  (cut 285s): new_only n=17 right 5/17 rem 320 | on_finish n=11 right 10/11 rem 134
+
+b2-medium-eig  elapsed short (cut 160s): new_only n=13 right 11/13 rem 235 | on_finish n=13 right 10/13 rem 169
+b2-medium-eig  elapsed long  (cut 160s): new_only n=14 right 10/14 rem 206 | on_finish n=13 right 12/13 rem 279
+
+b2-high-sparql elapsed short (cut 108s): new_only n=14 right 13/14 rem 165 | on_finish n=16 right 15/16 rem 170
+b2-high-sparql elapsed long  (cut 108s): new_only n=17 right 12/17 rem 76 | on_finish n=14 right 10/14 rem 58
+
+b2-medium-mjcf elapsed short (cut 434s): new_only n=7 right 2/7 rem 335 | on_finish n=2 right 2/2 rem 591
+b2-medium-mjcf elapsed long  (cut 434s): new_only n=5 right 5/5 rem 430 | on_finish n=4 right 4/4 rem 167
+
+--- per cell: note timing
+b2-low-sched   new_only   groups 7 with note 7 median note-ready s 437 median group s 1432
+b2-low-sched   on_finish  groups 7 with note 7 median note-ready s 367 median group s 692
+b2-medium-eig  new_only   groups 8 with note 7 median note-ready s 305 median group s 927
+b2-medium-eig  on_finish  groups 8 with note 7 median note-ready s 347 median group s 986
+b2-high-sparql new_only   groups 8 with note 8 median note-ready s 218 median group s 598
+b2-high-sparql on_finish  groups 8 with note 8 median note-ready s 205 median group s 579
+b2-medium-mjcf new_only   groups 8 with note 3 median note-ready s 667 median group s 1420
+b2-medium-mjcf on_finish  groups 8 with note 3 median note-ready s 1128 median group s 1544

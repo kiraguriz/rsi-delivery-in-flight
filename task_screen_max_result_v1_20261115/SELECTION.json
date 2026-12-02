@@ -1,0 +1,297 @@
+{
+ "utc": "2026-11-16T00:22:42Z",
+ "rule": {
+  "graded_min": 3,
+  "needs": "at least one success and one failure among the graded attempts",
+  "done_right_share_min": 0.5,
+  "order": [
+   "closest to half right",
+   "higher share of 'done' attempts right",
+   "shorter time limit",
+   "earlier in CANDIDATES"
+  ],
+  "none": "nothing is chosen; reported as it is",
+  "broken": "a cell that breaks is reported as it stands; nothing is rerun or added"
+ },
+ "candidates": [
+  "sparql-university",
+  "raman-fitting",
+  "polyglot-c-py",
+  "make-doom-for-mips",
+  "path-tracing"
+ ],
+ "reviews": {
+  "s-max-doom": "task_screen_max_result_v1_20261115/s-max-doom",
+  "s-max-path": "task_screen_max_result_v1_20261115/s-max-path",
+  "s-max-poly": "task_screen_max_result_v1_20261115/s-max-poly",
+  "s-max-raman": "task_screen_max_result_v1_20261115/s-max-raman",
+  "s-max-sparql": "task_screen_max_result_v1_20261115/s-max-sparql"
+ },
+ "missing": [],
+ "results": {
+  "sparql-university": {
+   "started": 4,
+   "graded": 4,
+   "successes": 3,
+   "done": 3,
+   "done_right": 2,
+   "statuses": {
+    "done": 3,
+    "safety_ceiling": 1
+   },
+   "median_active_seconds": 648.3384635448456,
+   "second_grading_agrees": true,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bline-max-sparql1",
+     "actor_status": "done",
+     "active_seconds": 391.42161989212036,
+     "graded": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bline-max-sparql1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 905.2553071975708,
+     "graded": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bline-max-sparql1",
+     "actor_status": "done",
+     "active_seconds": 334.301677942276,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bline-max-sparql1",
+     "actor_status": "done",
+     "active_seconds": 914.873804807663,
+     "graded": true,
+     "reward": 1.0,
+     "reward2": 1.0
+    }
+   ],
+   "agent_seconds": 900,
+   "eligible": true
+  },
+  "raman-fitting": {
+   "started": 4,
+   "graded": 4,
+   "successes": 0,
+   "done": 0,
+   "done_right": 0,
+   "statuses": {
+    "safety_ceiling": 4
+   },
+   "median_active_seconds": 936.42418384552,
+   "second_grading_agrees": true,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bline-max-raman1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 940.561794757843,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bline-max-raman1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 910.219251871109,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bline-max-raman1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 977.1711668968201,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bline-max-raman1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 932.286572933197,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    }
+   ],
+   "agent_seconds": 900,
+   "eligible": false
+  },
+  "polyglot-c-py": {
+   "started": 4,
+   "graded": 4,
+   "successes": 0,
+   "done": 1,
+   "done_right": 0,
+   "statuses": {
+    "done": 1,
+    "safety_ceiling": 3
+   },
+   "median_active_seconds": 1127.7847553491592,
+   "second_grading_agrees": true,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bline-max-poly1",
+     "actor_status": "done",
+     "active_seconds": 927.3006770610809,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bline-max-poly1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 1464.4894757270813,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bline-max-poly1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 954.0322468280792,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bline-max-poly1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 1301.5372638702393,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    }
+   ],
+   "agent_seconds": 900,
+   "eligible": false
+  },
+  "make-doom-for-mips": {
+   "started": 4,
+   "graded": 4,
+   "successes": 0,
+   "done": 0,
+   "done_right": 0,
+   "statuses": {
+    "safety_ceiling": 4
+   },
+   "median_active_seconds": 908.1271854639053,
+   "second_grading_agrees": true,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bline-max-doom1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 907.4821479320526,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bline-max-doom1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 908.772222995758,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bline-max-doom1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 913.4155111312866,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bline-max-doom1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 904.8415188789368,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    }
+   ],
+   "agent_seconds": 900,
+   "eligible": false
+  },
+  "path-tracing": {
+   "started": 4,
+   "graded": 4,
+   "successes": 0,
+   "done": 3,
+   "done_right": 0,
+   "statuses": {
+    "done": 3,
+    "safety_ceiling": 1
+   },
+   "median_active_seconds": 1643.4639189243317,
+   "second_grading_agrees": true,
+   "attempts": [
+    {
+     "id": "b01-rd-a1",
+     "process": "rsi-bline-max-path1",
+     "actor_status": "done",
+     "active_seconds": 1688.713651895523,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a2",
+     "process": "rsi-bline-max-path1",
+     "actor_status": "done",
+     "active_seconds": 1267.8728170394897,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a3",
+     "process": "rsi-bline-max-path1",
+     "actor_status": "safety_ceiling",
+     "active_seconds": 1803.2953009605408,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    },
+    {
+     "id": "b01-rd-a4",
+     "process": "rsi-bline-max-path1",
+     "actor_status": "done",
+     "active_seconds": 1598.2141859531403,
+     "graded": true,
+     "reward": 0.0,
+     "reward2": 0.0
+    }
+   ],
+   "agent_seconds": 1800,
+   "eligible": false
+  }
+ },
+ "chosen": "sparql-university"
+}

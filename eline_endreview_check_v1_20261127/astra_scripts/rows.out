@@ -1,0 +1,32 @@
+event sched 1 b03-sp-a3 b03-sp-a3 luna_request_without_result True
+event sched 1 b14-sp-a1 b14-sp-a1 luna_request_without_result True
+sched correct,started (82, 112) missing 0 disagree 0 stopped correct (0, 28) clean,note,n-rosters 14 13 13 group seconds,note latency,peers 1406.0880997862134 405.9794958921579 3.923076923076923
+arm 1 (26, 26) repeat 26 mean/median 204.3463294506073 141.0241584777832 got (26, 26) endings {'done': (26, 26)} flips {} overlap 14 after-treated-refill 12
+stops [] refusals all 32 0
+arm 0 (12, 25) repeat 12 mean/median 694.1043090438843 622.928936958313 got (0, 0) endings {'safety_ceiling': (0, 2), 'done': (12, 12), 'stopped': (0, 11)} flips {} overlap 22 after-treated-refill 22
+stops [(0, 3, 0), (1, 0, 0), (3, 2, 0), (0, 3, 0), (0, 5, 0), (0, 0, 0), (0, 5, 0), (0, 2, 0), (0, 5, 0), (1, 4, 0), (0, 5, 0)] refusals all 20 46
+event eig 1 b05-sp-a2 None cap_truncation_exhausted None
+event eig 1 b08-sp-a3 None luna_reply_without_tool_call None
+wrong source eig b01-sp 0
+eig correct,started (55, 112) missing 0 disagree 11 stopped correct (14, 68) clean,note,n-rosters 14 13 12 group seconds,note latency,peers 990.4022486891065 532.9559467205635 2.6153846153846154
+arm 1 (16, 18) repeat 15 mean/median 273.95411543051404 156.41330993175507 got (13, 14) endings {'stopped': (3, 4), 'done': (10, 10), 'safety_ceiling': (3, 3), None: (0, 1)} flips {(1, 0): 1} overlap 12 after-treated-refill 5
+stops [(4, 1, 1), (0, 0, 1), (0, 2, 0), (0, 0, 1)] refusals all 31 3
+arm 0 (5, 16) repeat 6 mean/median 163.83297702670097 97.1533100605011 got (0, 0) endings {'stopped': (2, 12), 'done': (3, 4)} flips {(0, 1): 2, (1, 0): 1} overlap 8 after-treated-refill 5
+stops [(2, 2, 1), (0, 5, 0), (4, 1, 0), (3, 2, 0), (3, 0, 0), (3, 2, 0), (0, 5, 0), (1, 4, 0), (0, 5, 0), (4, 1, 0), (3, 0, 1), (2, 3, 0)] refusals all 31 31
+event chess 2 b06-sp-a4 None cap_truncation_exhausted None
+writer retry chess b08-sp 1
+writer retry chess b11-sp 1
+chess correct,started (74, 109) missing 1 disagree 0 stopped correct (0, 20) clean,note,n-rosters 13 13 13 group seconds,note latency,peers 1458.9111649073088 581.4721516095675 3.6923076923076925
+arm 1 (22, 25) repeat 22 mean/median 291.5909294605255 310.576651096344 got (18, 20) endings {'done': (17, 18), 'safety_ceiling': (5, 7)} flips {} overlap 19 after-treated-refill 9
+stops [] refusals all 30 0
+arm 0 (15, 23) repeat 15 mean/median 398.93994027635324 271.76884722709656 got (0, 0) endings {'done': (14, 14), 'safety_ceiling': (0, 6), 'stopped': (0, 2), None: (1, 1)} flips {} overlap 17 after-treated-refill 14
+stops [(0, 0, 0), (0, 5, 0)] refusals all 40 16
+FAULTS {'rsi-eline1-e1-low-sched-1': {('LUNA_RESENDS', 'luna_request_without_result'): 2, ('PRESSURE_STALE_WAITS', 'pressure_stale_wait'): 35}, 'rsi-eline1-e1-low-eig-1': {('CAP_TRUNCATIONS', 'cap_truncation'): 3, ('CAP_TRUNCATIONS', 'cap_truncation_exhausted'): 1, ('LUNA_WITHOUT_TOOL_CALL', 'luna_reply_without_tool_call'): 1, ('PRESSURE_STALE_WAITS', 'pressure_stale_wait'): 36}, 'rsi-eline1-e1-low-chess-1': {('CAP_TRUNCATIONS', 'cap_truncation'): 1, ('CAP_TRUNCATIONS', 'cap_truncation_resampled'): 1, ('PRESSURE_STALE_WAITS', 'pressure_stale_wait'): 14}, 'rsi-eline1-e1-low-chess-2': {('CAP_TRUNCATIONS', 'cap_truncation'): 11, ('CAP_TRUNCATIONS', 'cap_truncation_resampled'): 6, ('CAP_TRUNCATIONS', 'cap_truncation_exhausted'): 1, ('PRESSURE_STALE_WAITS', 'pressure_stale_wait'): 21}}
+stop-group 1 ever/pre/post/multiple-ever/multiple-post/max5 2 1 2 2 1 1
+at least one refusal before ready 1 True (35, 38) 1
+at least one refusal before ready 1 False (29, 31) 3
+stop-group 0 ever/pre/post/multiple-ever/multiple-post/max5 23 12 20 22 18 16
+at least one refusal before ready 0 True (22, 36) 12
+at least one refusal before ready 0 False (10, 28) 13
+group signs Counter({1: 25, 0: 9, -1: 2})
+boundaries [('b01-sp-a3', 'chess', 1, 1.6867640018463135)]

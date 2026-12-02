@@ -1,0 +1,165 @@
+{
+ "started": "2026-12-01T20:40:28.508272+00:00",
+ "ended": "2026-12-01T20:49:42.552881+00:00",
+ "task": "prove-plus-comm",
+ "leg": "rsi-gline1-gs-low-ppc-1-1",
+ "image": "alexgshaw/prove-plus-comm:20251031",
+ "image_env": [
+  "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin"
+ ],
+ "rows": [
+  {
+   "label": "pristine-workspace",
+   "workdir": "/workspace",
+   "image": "alexgshaw/prove-plus-comm:20251031",
+   "reward": 0.0
+  },
+  {
+   "label": "b01-sh-a1-app",
+   "workdir": "/app",
+   "image": "ppc-control:b01-sh-a1",
+   "reward": 0.0,
+   "position": "b01-sh-a1"
+  },
+  {
+   "label": "b01-sh-a1-workspace",
+   "workdir": "/workspace",
+   "image": "ppc-control:b01-sh-a1",
+   "reward": 1.0,
+   "position": "b01-sh-a1"
+  },
+  {
+   "label": "b01-sh-a2-app",
+   "workdir": "/app",
+   "image": "ppc-control:b01-sh-a2",
+   "reward": 0.0,
+   "position": "b01-sh-a2"
+  },
+  {
+   "label": "b01-sh-a2-workspace",
+   "workdir": "/workspace",
+   "image": "ppc-control:b01-sh-a2",
+   "reward": 1.0,
+   "position": "b01-sh-a2"
+  },
+  {
+   "label": "b01-sh-a3-app",
+   "workdir": "/app",
+   "image": "ppc-control:b01-sh-a3",
+   "reward": 0.0,
+   "position": "b01-sh-a3"
+  },
+  {
+   "label": "b01-sh-a3-workspace",
+   "workdir": "/workspace",
+   "image": "ppc-control:b01-sh-a3",
+   "reward": 1.0,
+   "position": "b01-sh-a3"
+  },
+  {
+   "label": "b01-sh-a4-app",
+   "workdir": "/app",
+   "image": "ppc-control:b01-sh-a4",
+   "reward": 0.0,
+   "position": "b01-sh-a4"
+  },
+  {
+   "label": "b01-sh-a4-workspace",
+   "workdir": "/workspace",
+   "image": "ppc-control:b01-sh-a4",
+   "reward": 1.0,
+   "position": "b01-sh-a4"
+  },
+  {
+   "label": "b01-sh-a5-app",
+   "workdir": "/app",
+   "image": "ppc-control:b01-sh-a5",
+   "reward": 0.0,
+   "position": "b01-sh-a5"
+  },
+  {
+   "label": "b01-sh-a5-workspace",
+   "workdir": "/workspace",
+   "image": "ppc-control:b01-sh-a5",
+   "reward": 1.0,
+   "position": "b01-sh-a5"
+  },
+  {
+   "label": "b01-sh-a6-app",
+   "workdir": "/app",
+   "image": "ppc-control:b01-sh-a6",
+   "reward": 0.0,
+   "position": "b01-sh-a6"
+  },
+  {
+   "label": "b01-sh-a6-workspace",
+   "workdir": "/workspace",
+   "image": "ppc-control:b01-sh-a6",
+   "reward": 1.0,
+   "position": "b01-sh-a6"
+  },
+  {
+   "label": "b01-sh-a7-app",
+   "workdir": "/app",
+   "image": "ppc-control:b01-sh-a7",
+   "reward": 0.0,
+   "position": "b01-sh-a7"
+  },
+  {
+   "label": "b01-sh-a7-workspace",
+   "workdir": "/workspace",
+   "image": "ppc-control:b01-sh-a7",
+   "reward": 1.0,
+   "position": "b01-sh-a7"
+  },
+  {
+   "label": "b01-sh-a8-app",
+   "workdir": "/app",
+   "image": "ppc-control:b01-sh-a8",
+   "reward": 0.0,
+   "position": "b01-sh-a8"
+  },
+  {
+   "label": "b01-sh-a8-workspace",
+   "workdir": "/workspace",
+   "image": "ppc-control:b01-sh-a8",
+   "reward": 1.0,
+   "position": "b01-sh-a8"
+  }
+ ],
+ "original_scores": {
+  "b01-sh-a1": [
+   0.0,
+   0.0
+  ],
+  "b01-sh-a2": [
+   0.0,
+   0.0
+  ],
+  "b01-sh-a3": [
+   0.0,
+   0.0
+  ],
+  "b01-sh-a4": [
+   0.0,
+   0.0
+  ],
+  "b01-sh-a5": [
+   0.0,
+   0.0
+  ],
+  "b01-sh-a6": [
+   0.0,
+   0.0
+  ],
+  "b01-sh-a7": [
+   0.0,
+   0.0
+  ],
+  "b01-sh-a8": [
+   0.0,
+   0.0
+  ]
+ },
+ "model_requests": 0
+}

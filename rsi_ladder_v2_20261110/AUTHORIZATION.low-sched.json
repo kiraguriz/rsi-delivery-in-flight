@@ -1,0 +1,12 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "low-sched",
+ "user_approval_date": "2026-11-10",
+ "user_approval_text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究",
+ "reading": "A standing delegation, not an approval of this particular cell. On 2026-11-10 the user handed the research to Claude to lead and keep advancing (AGENTS.md, 工作方式 and 授权与安全): Claude decides the next step, sets each real run's limits and launches it; the user did not see this cell's plan before its launch, it is reported in 当前进度.md and in the session. What this is: the cell scheduler x Luna low of the effort ladder, eight whole blocks (at most eleven started), each block the five parts of the pilot; one approval for all the cell's legs, whose limits are one total over the legs.",
+ "limits_set_by": "Claude",
+ "cell_limits": {"budget_usd": 50.0, "max_requests": 50000, "max_tokens": 800000000, "work_seconds": 288000},
+ "other_limits": {"cleanup_minutes_per_leg": 30, "luna_ceiling": "none", "haiku_ceiling_usd": 100.0}
+}

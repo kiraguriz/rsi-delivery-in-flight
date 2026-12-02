@@ -1,0 +1,188 @@
+{
+ "schema": "muse-validation/1",
+ "run_id": "muse-validate-20261118-190834",
+ "profile_sha256": "fc93fb77bd5fa9d96607177a996a6ecab4af8f66e5df32b066f90713c1f79498",
+ "model": "muse-ember-1.0",
+ "cap": {
+  "usd": 1.0,
+  "requests": 20,
+  "tokens": 3000000,
+  "seconds": 900
+ },
+ "steps": {
+  "plain": {
+   "stop_reason": "end_turn",
+   "blocks": [
+    {
+     "type": "redacted_thinking",
+     "chars": 1426
+    },
+    {
+     "type": "text",
+     "chars": 5
+    }
+   ],
+   "usage": {
+    "input_tokens": 32,
+    "output_tokens": 97,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "output_tokens_details": {
+     "thinking_tokens": 87
+    }
+   },
+   "booked_usd": 5.17e-05,
+   "seconds": 1.036,
+   "billed_input": 32,
+   "text_is_ready": true,
+   "counted_input": 172
+  },
+  "tool_call": {
+   "stop_reason": "tool_use",
+   "blocks": [
+    {
+     "type": "redacted_thinking",
+     "chars": 1426
+    },
+    {
+     "type": "text",
+     "chars": 40
+    },
+    {
+     "type": "tool_use",
+     "chars": 22
+    }
+   ],
+   "usage": {
+    "input_tokens": 501,
+    "output_tokens": 163,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "output_tokens_details": {
+     "thinking_tokens": 96
+    }
+   },
+   "booked_usd": 0.0001316,
+   "seconds": 0.729,
+   "billed_input": 501,
+   "counted_input": 641,
+   "calls": [
+    {
+     "name": "program",
+     "input": {
+      "command": "echo 83"
+     }
+    }
+   ]
+  },
+  "tool_result_carried_back": {
+   "stop_reason": "end_turn",
+   "blocks": [
+    {
+     "type": "redacted_thinking",
+     "chars": 1426
+    },
+    {
+     "type": "text",
+     "chars": 2
+    }
+   ],
+   "usage": {
+    "input_tokens": 183,
+    "output_tokens": 124,
+    "cache_read_input_tokens": 500,
+    "cache_creation_input_tokens": 0,
+    "output_tokens_details": {
+     "thinking_tokens": 114
+    }
+   },
+   "booked_usd": 8.23e-05,
+   "seconds": 0.764,
+   "billed_input": 683
+  },
+  "long_with_tool": {
+   "stop_reason": "end_turn",
+   "blocks": [
+    {
+     "type": "redacted_thinking",
+     "chars": 1426
+    },
+    {
+     "type": "text",
+     "chars": 5
+    }
+   ],
+   "usage": {
+    "input_tokens": 3694,
+    "output_tokens": 96,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 0,
+    "output_tokens_details": {
+     "thinking_tokens": 86
+    }
+   },
+   "booked_usd": 0.0004174,
+   "seconds": 0.985,
+   "billed_input": 3694,
+   "counted_input": 3834
+  },
+  "effort": {
+   "minimal": {
+    "error": "rejected",
+    "status": 400
+   },
+   "high": {
+    "stop_reason": "end_turn",
+    "answer": "27",
+    "output_tokens": 1212,
+    "thinking_tokens": 1184,
+    "seconds": 1.89,
+    "booked_usd": 0.0006125
+   },
+   "max": {
+    "stop_reason": "end_turn",
+    "answer": "27",
+    "output_tokens": 1096,
+    "thinking_tokens": 1061,
+    "seconds": 2.349,
+    "booked_usd": 0.0005545
+   }
+  },
+  "compaction": {
+   "request_taken": false,
+   "compaction_block_returned": false,
+   "outcome": "rejected",
+   "status": 400
+  }
+ },
+ "ledger": {
+  "requests": 15,
+  "states": [
+   "known",
+   "rejected"
+  ],
+  "booked_usd": 0.00185,
+  "unresolved": 0,
+  "reserved_usd_per_generation": [
+   0.3015,
+   0.303,
+   0.312
+  ],
+  "booked_cost_equals_the_rule": true,
+  "whole_ledger": {
+   "requests": 20,
+   "held_usd": 0.00217,
+   "by_state": {
+    "known": {
+     "requests": 18,
+     "usd": 0.00217
+    },
+    "rejected": {
+     "requests": 2,
+     "usd": 0.0
+    }
+   }
+  }
+ },
+ "utc": "2026-11-19T01:08:47Z"
+}

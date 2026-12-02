@@ -1,0 +1,427 @@
+{
+ "v2-low-sched": {
+  "started_blocks": 9,
+  "finished_blocks": 6,
+  "exams": {
+   "none": {
+    "all_started": {
+     "started": 36,
+     "scored": 36,
+     "successes": 18
+    },
+    "summary": "12/24"
+   },
+   "original_phase1": {
+    "all_started": {
+     "started": 20,
+     "scored": 17,
+     "successes": 6
+    },
+    "summary": "5/12"
+   },
+   "live": {
+    "all_started": {
+     "started": 28,
+     "scored": 27,
+     "successes": 27
+    },
+    "summary": "20/20"
+   },
+   "on_finish": {
+    "all_started": {
+     "started": 24,
+     "scored": 24,
+     "successes": 24
+    },
+    "summary": "24/24"
+   },
+   "round": {
+    "all_started": {
+     "started": 32,
+     "scored": 32,
+     "successes": 31
+    },
+    "summary": "24/24"
+   },
+   "original": {
+    "all_started": {
+     "started": 12,
+     "scored": 12,
+     "successes": 8
+    },
+    "summary": "8/12"
+   }
+  },
+  "attempts": {
+   "live": {
+    "all_started": {
+     "started": 56,
+     "scored": 53,
+     "successes": 46,
+     "got_note": 39,
+     "successes_with_note": 39
+    },
+    "summary": "37/40"
+   },
+   "on_finish": {
+    "all_started": {
+     "started": 48,
+     "scored": 48,
+     "successes": 44,
+     "got_note": 40,
+     "successes_with_note": 36
+    },
+    "summary": "44/48"
+   },
+   "round": {
+    "all_started": {
+     "started": 64,
+     "scored": 63,
+     "successes": 24,
+     "got_note": 12,
+     "successes_with_note": 10
+    },
+    "summary": "18/48"
+   }
+  },
+  "refilled": {
+   "pairs": 6,
+   "blocks": [
+    2,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "first_smaller": 6,
+   "pooled_ratio": 0.417,
+   "p": 0.015625
+  },
+  "note": {
+   "ready": {
+    "pairs": 5,
+    "blocks": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "first_smaller": 5,
+    "pooled_ratio": 0.125,
+    "p": 0.03125
+   },
+   "source": {
+    "pairs": 5,
+    "blocks": [
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "first_smaller": 4,
+    "pooled_ratio": 0.227,
+    "p": 0.09375
+   },
+   "source_to_ready_seconds": {
+    "on_finish": [
+     12,
+     12,
+     10,
+     13,
+     13
+    ],
+    "round": [
+     683,
+     1356,
+     740,
+     1231,
+     1577
+    ]
+   }
+  }
+ },
+ "xhigh-trial": {
+  "started_blocks": 4,
+  "finished_blocks": 2,
+  "exams": {
+   "none": {
+    "all_started": {
+     "started": 16,
+     "scored": 16,
+     "successes": 16
+    },
+    "summary": "8/8"
+   },
+   "live": {
+    "all_started": {
+     "started": 12,
+     "scored": 12,
+     "successes": 12
+    },
+    "summary": "8/8"
+   },
+   "on_finish": {
+    "all_started": {
+     "started": 8,
+     "scored": 8,
+     "successes": 8
+    },
+    "summary": "8/8"
+   },
+   "round": {
+    "all_started": {
+     "started": 12,
+     "scored": 12,
+     "successes": 12
+    },
+    "summary": "8/8"
+   },
+   "original_phase1": {
+    "all_started": {
+     "started": 4,
+     "scored": 4,
+     "successes": 4
+    },
+    "summary": "4/4"
+   },
+   "original": {
+    "all_started": {
+     "started": 4,
+     "scored": 4,
+     "successes": 4
+    },
+    "summary": "4/4"
+   }
+  },
+  "attempts": {
+   "live": {
+    "all_started": {
+     "started": 24,
+     "scored": 24,
+     "successes": 24,
+     "got_note": 20,
+     "successes_with_note": 20
+    },
+    "summary": "16/16"
+   },
+   "on_finish": {
+    "all_started": {
+     "started": 16,
+     "scored": 16,
+     "successes": 16,
+     "got_note": 14,
+     "successes_with_note": 14
+    },
+    "summary": "16/16"
+   },
+   "round": {
+    "all_started": {
+     "started": 24,
+     "scored": 24,
+     "successes": 24,
+     "got_note": 12,
+     "successes_with_note": 12
+    },
+    "summary": "16/16"
+   }
+  },
+  "refilled": {
+   "pairs": 2,
+   "blocks": [
+    2,
+    4
+   ],
+   "first_smaller": 2,
+   "pooled_ratio": 0.612,
+   "p": 0.25
+  },
+  "note": {
+   "ready": {
+    "pairs": 2,
+    "blocks": [
+     2,
+     4
+    ],
+    "first_smaller": 2,
+    "pooled_ratio": 0.458,
+    "p": 0.25
+   },
+   "source": {
+    "pairs": 2,
+    "blocks": [
+     2,
+     4
+    ],
+    "first_smaller": 1,
+    "pooled_ratio": 1.021,
+    "p": 0.75
+   },
+   "source_to_ready_seconds": {
+    "on_finish": [
+     19,
+     48
+    ],
+    "round": [
+     1364,
+     193
+    ]
+   }
+  }
+ },
+ "v3-low-sched": {
+  "started_blocks": 9,
+  "finished_blocks": 7,
+  "exams": {
+   "none": {
+    "all_started": {
+     "started": 36,
+     "scored": 36,
+     "successes": 19
+    },
+    "summary": "16/28"
+   },
+   "live": {
+    "all_started": {
+     "started": 28,
+     "scored": 28,
+     "successes": 25
+    },
+    "summary": "25/28"
+   },
+   "on_finish": {
+    "all_started": {
+     "started": 28,
+     "scored": 28,
+     "successes": 28
+    },
+    "summary": "28/28"
+   },
+   "original_phase1": {
+    "all_started": {
+     "started": 32,
+     "scored": 32,
+     "successes": 20
+    },
+    "summary": "16/28"
+   },
+   "original": {
+    "all_started": {
+     "started": 28,
+     "scored": 28,
+     "successes": 19
+    },
+    "summary": "19/28"
+   },
+   "round": {
+    "all_started": {
+     "started": 32,
+     "scored": 32,
+     "successes": 32
+    },
+    "summary": "28/28"
+   }
+  },
+  "attempts": {
+   "live": {
+    "all_started": {
+     "started": 56,
+     "scored": 56,
+     "successes": 49,
+     "got_note": 39,
+     "successes_with_note": 39
+    },
+    "summary": "49/56"
+   },
+   "on_finish": {
+    "all_started": {
+     "started": 56,
+     "scored": 56,
+     "successes": 43,
+     "got_note": 43,
+     "successes_with_note": 36
+    },
+    "summary": "43/56"
+   },
+   "round": {
+    "all_started": {
+     "started": 64,
+     "scored": 64,
+     "successes": 34,
+     "got_note": 20,
+     "successes_with_note": 20
+    },
+    "summary": "29/56"
+   }
+  },
+  "refilled": {
+   "pairs": 7,
+   "blocks": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9
+   ],
+   "first_smaller": 5,
+   "pooled_ratio": 0.781,
+   "p": 0.109375
+  },
+  "note": {
+   "ready": {
+    "pairs": 7,
+    "blocks": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "first_smaller": 6,
+    "pooled_ratio": 0.312,
+    "p": 0.015625
+   },
+   "source": {
+    "pairs": 7,
+    "blocks": [
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     9
+    ],
+    "first_smaller": 5,
+    "pooled_ratio": 0.586,
+    "p": 0.1484375
+   },
+   "source_to_ready_seconds": {
+    "on_finish": [
+     16,
+     13,
+     12,
+     11,
+     16,
+     13,
+     10
+    ],
+    "round": [
+     819,
+     1087,
+     773,
+     375,
+     1468,
+     1012,
+     773
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+next-turn opportunities sched 1 26 at least 1,2,3 26 26 23 instant,30,60,120 26 24 16 5
+pre-stop sched 1 [(13, 13), (13, 13)]
+next-turn opportunities sched 0 25 at least 1,2,3 23 23 22 instant,30,60,120 23 23 23 23
+pre-stop sched 0 [(4, 13), (8, 12)]
+next-turn opportunities eig 1 18 at least 1,2,3 14 14 14 instant,30,60,120 14 11 9 8
+pre-stop eig 1 [(5, 7), (11, 11)]
+next-turn opportunities eig 0 16 at least 1,2,3 14 14 13 instant,30,60,120 14 13 10 6
+pre-stop eig 0 [(1, 5), (4, 11)]
+next-turn opportunities chess 1 25 at least 1,2,3 20 20 17 instant,30,60,120 20 15 9 8
+pre-stop chess 1 [(11, 11), (11, 14)]
+next-turn opportunities chess 0 23 at least 1,2,3 20 18 13 instant,30,60,120 20 17 17 13
+pre-stop chess 0 [(5, 10), (10, 13)]
+ver recorded refusals Counter({(0, 'n_post'): 22, (1, 'pre'): 20, (0, 'has_post'): 20, (1, 'n_post'): 17, (1, 'has_post'): 13, (0, 'pre'): 13})
+boundary [0.52, 0.5763888888888888, 0.22282608695652173] 0.4397383252818035
+no eig [0.52, 0.22782608695652173] 0.3739130434782609
+wrong source omitted [0.52, 0.5966386554621849, 0.22782608695652173] 0.44815491413956887

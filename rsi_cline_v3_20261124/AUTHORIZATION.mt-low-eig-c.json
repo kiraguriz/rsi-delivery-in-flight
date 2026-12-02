@@ -1,0 +1,43 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "mt-low-eig-c",
+ "user_approval_date": "2026-11-24",
+ "user_approval_text": "Haiku 上限不提，按 $100 以内跑。同时及时准备好切换到 Muse Ember，Haiku 一用完就能接上。",
+ "user_approval_answers": "Claude 报了 C 线第二批的计划，说检查员 Haiku 的额度只够一道题左右，问要不要把 Haiku 上限提到 $120。用户答“Haiku 上限不提，按 $100 以内跑。同时及时准备好切换到 Muse Ember，Haiku 一用完就能接上。”之后 Claude 说明 Muse 的请求没有照搬 Haiku 的报错重发，用户答“Muse 也照 Haiku 的做法，遇到服务器报错（500/502/503/529）可以重发。”Muse 的花费上限是用户 2026-11-18 定的：“muse 上限定 140”。",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究",
+  "renewed": {
+   "date": "2026-11-23",
+   "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究。至少接下来10天是这样的"
+  }
+ },
+ "reading": "用户 11/24 说的是把换到 Muse Ember 这件事及时准备好。准备里包括先真跑两个试跑组确认接法跑得通，这是 Claude 按 11/10 的交托定的，写在 rsi_cline_design_v2_20261124/DESIGN.zh-CN.md 的“放不进 Haiku 的题”一节，用户没有逐项批准。这一个单元是 largest-eigenval × low 上一个不带停止工具的“只给新开始的”组（C 组的跑法），检查员是 Muse Ember（muse-ember-1.0，档位 high），执行者和写手不变。只跑一块、一个组（8 次尝试），不进任何判断，坏了照报、不重跑。跑完和 Haiku 在同一道题上的公开记录对照。",
+ "limits_set_by": "Claude",
+ "cell_limits": {
+  "budget_usd": 10.0,
+  "max_requests": 4000,
+  "max_tokens": 60000000,
+  "work_seconds": 7200
+ },
+ "muse_guard_usd": 4.0,
+ "limits_note": "保险上限只为防失控，不是预计花费。一个组预计 15–30 分钟、约 $0.2–0.5，其中检查员（Muse）约 $0.05–0.2。Muse 一笔生成请求预留 $0.348，四个检查员同时在途时预留约 $1.4，所以 Muse 的上限定 $4。",
+ "round_caps": {
+  "hours": 60,
+  "budget_usd": 45.0,
+  "max_requests": 70000,
+  "max_tokens": 1500000000,
+  "haiku_usd": 16.0,
+  "muse_usd": 20.0,
+  "of": "C 线整轮合计，数 rsi-cline1-、rsi-cline2-、rsi-cline3- 开头的运行；Muse 另有本轮上限 $20"
+ },
+ "other_limits": {
+  "cleanup_minutes_per_leg": 30,
+  "luna_ceiling": "none",
+  "muse_ceiling_usd_overall": 140.0,
+  "muse_ledger_before_usd": 0.0042,
+  "haiku": "这个单元不发 Haiku 请求"
+ }
+}

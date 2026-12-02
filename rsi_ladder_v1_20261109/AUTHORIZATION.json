@@ -1,0 +1,9 @@
+{
+ "approved_by_user": true,
+ "run_family": "rsi-ladder",
+ "run_id": "rsi-ladder-low-sched1",
+ "user_approval_date": "2026-11-10",
+ "user_approval_text": "批准试跑",
+ "reading": "The user's answer to the question 批准试跑 1 块吗？, asked together with the pilot's content and limits: scheduler, Luna low, one block (no memory, original, on_finish, live, round; each followed by 4 exams); 12 hours plus 30 minutes of cleanup; $10 for both providers together; 20,000 requests; 300 million tokens. The procedure stated with the question: commit the three packages and the status files, write this file, a read-only check, then launch. A pilot: descriptive only, never pooled with a later run of the cell. Scheduled monitoring was not part of this approval.",
+ "limits": {"budget_usd": 10.0, "max_requests": 20000, "max_tokens": 300000000, "work_hours": 12, "luna_ceiling": "none", "haiku_ceiling_usd": 100.0}
+}

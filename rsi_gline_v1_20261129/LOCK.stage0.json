@@ -1,0 +1,223 @@
+{
+  "vm_start": [
+    "/opt/homebrew/bin/colima",
+    "start",
+    "--profile",
+    "tb2",
+    "--cpu",
+    "8",
+    "--memory",
+    "8"
+  ],
+  "vm_stop": [
+    "/opt/homebrew/bin/colima",
+    "stop",
+    "--profile",
+    "tb2"
+  ],
+  "pull": [
+    "pull",
+    "--platform",
+    "linux/amd64",
+    "<ref>"
+  ],
+  "clone_api": "vm.make_verifier_executor(vm, hide_actor_memory=True)",
+  "clone_cleanup": "find /tmp -mindepth 1 -maxdepth 1 -exec rm -rf -- {} +",
+  "reverse_api": "rsi_bline_v1_20261114.preflight.reverse_one",
+  "head_args": [
+    "-o",
+    "/dev/null",
+    "-w",
+    "%{http_code}"
+  ],
+  "container_limits": [
+    "--cpus=1",
+    "--memory=2g",
+    "--platform",
+    "linux/amd64"
+  ],
+  "formal_split_seeds": [
+    2026112951,
+    2026112952,
+    2026112953
+  ],
+  "formal_judgment": {
+    "unit": "Peers in clean groups, excluding end_epoch <= ready_epoch before counting either arm.",
+    "assignment": "Uniform within each group conditional on its observed arm counts for this endpoint.",
+    "correct": "Equal-cell mean of pooled deliver minus withhold success proportions. Exact upper tail by hypergeometric convolution. Judge max(complete-case p, worst-fill p). Report best fill.",
+    "time": "Equal-cell mean log ratio of arithmetic mean remaining seconds (deliver / withhold). Lower tail, plus one.",
+    "time_draws": 200000,
+    "time_seed": 2026112962,
+    "cell_time_seeds": [
+      2026112971,
+      2026112972,
+      2026112973
+    ],
+    "tolerance": 1e-12,
+    "ci_draws": 10000,
+    "score_seed": 2026112963,
+    "ci_time_seed": 2026112964,
+    "ci_max_attempts": 200000,
+    "interval": "Percentile 95%, resample groups with observations on this endpoint by cell with replacement. Discard draws with an empty arm. No interval for a missing arm or insufficient valid draws.",
+    "minimum_two_arm_groups": 6,
+    "minimum_per_arm": 10,
+    "holm": [
+      0.025,
+      0.05
+    ],
+    "max_bad_per_cell": 3,
+    "minimum_configurations": 2,
+    "decision": "Count all eligible peers before omitting missing grades. Exclude units with more than three bad groups or no start. Use only endpoint-eligible units for effects, intervals and randomization. Fewer than two remaining units: incomplete. Fewer than two eligible units: short. Apply direction before Holm. Repeat both endpoints and Holm for second grades."
+  },
+  "screen_rules": "8 paired integer grades, public clean, valid note, >=2 peers alive at ready and started before source end, correct source, identical grades, leg Haiku <=0.40 and GROUP.seconds <=2*task limit+600. Two valid passing groups and >=2 wrong peers. At most one infrastructure replacement per task. Shift only after gates 1 and 4: >=7/8 or >=14/16 to none, zero to medium. Stop at three; formal requires two.",
+  "schema": "rsi-gline/1-stage0-lock",
+  "commit": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+  "tasks": [
+    {
+      "task": "custom-memory-heap-crash",
+      "short": "cmhc",
+      "seconds": 1800,
+      "instruction_sha256": "53c68ae14a3c3af9a97c40bfd9bdc30a5d98b37eaa2f69f763475745f70f108d"
+    },
+    {
+      "task": "mteb-retrieve",
+      "short": "mteb",
+      "seconds": 1800,
+      "instruction_sha256": "0f6289f5492b6d814833fba328c3aeb93a722d8aecad4bfb5e7c8c2979dc8678",
+      "command": [
+        "python3",
+        "-c",
+        "import mteb"
+      ]
+    },
+    {
+      "task": "extract-moves-from-video",
+      "short": "emv",
+      "seconds": 1800,
+      "instruction_sha256": "2d8634fcd1119de91a86fa246d225bf29b37539e456bf24b946c62d42dab04f5",
+      "hosts": [
+        "www.youtube.com"
+      ]
+    },
+    {
+      "task": "prove-plus-comm",
+      "short": "ppc",
+      "seconds": 900,
+      "instruction_sha256": "7618ac930d942f27376189fe6535d0e69150fa3eba2db24759ae86b2675d21fe"
+    },
+    {
+      "task": "caffe-cifar-10",
+      "short": "caffe",
+      "seconds": 1200,
+      "instruction_sha256": "55c0dd21c7f26c9e7b0a5fefb2cd2aadf8f958c2b6e5e14aa47b12754a957d07",
+      "command": [
+        "python3",
+        "-c",
+        "import caffe"
+      ]
+    },
+    {
+      "task": "cobol-modernization",
+      "short": "cobol",
+      "seconds": 900,
+      "instruction_sha256": "a87074f1141b7345394cd88053d0debb0dc8f7de95308882c6538ee9a3b359da"
+    },
+    {
+      "task": "hf-model-inference",
+      "short": "hfmi",
+      "seconds": 900,
+      "instruction_sha256": "29151c5b2306f522f38fa905de3d34566865829355e5ca0895f4fca04d51dcc1",
+      "command": [
+        "python3",
+        "-c",
+        "import transformers"
+      ]
+    },
+    {
+      "task": "mailman",
+      "short": "mail",
+      "seconds": 1800,
+      "instruction_sha256": "240d03a73e38087d40c55460d48a098c70143e911a279cffe2468f642322cdee"
+    },
+    {
+      "task": "adaptive-rejection-sampler",
+      "short": "ars",
+      "seconds": 900,
+      "instruction_sha256": "3530999e72b651f260dabab69c2594cefae66e55123136b72663efe71546007e"
+    }
+  ],
+  "fetch_sha256": "1ae4faa23e845aed6d9d5d31701d2d527b34fc584e676fb8fb501ea556c6909a",
+  "images_sha256": "d5f555c6720c00c546e22d5cc8ffac9889e97a9ebe8d81400b995d5581328340",
+  "disk": [
+    "/opt/homebrew/bin/colima",
+    "ssh",
+    "--profile",
+    "tb2",
+    "--",
+    "df",
+    "-B1",
+    "--output=avail",
+    "/var/lib/docker"
+  ],
+  "min_free_bytes": 42949672960,
+  "reverse": "true",
+  "clone": "true",
+  "clone_timeout": 300,
+  "valgrind": [
+    [
+      "valgrind",
+      "--version"
+    ],
+    [
+      "valgrind",
+      "/bin/true"
+    ]
+  ],
+  "url_regex": "https?://[^\\s)>\\]\"'`]+",
+  "head": [
+    "curl",
+    "-sI",
+    "--max-time",
+    "20"
+  ],
+  "python_head": "import sys,urllib.request,urllib.error\nclass NoRedirect(urllib.request.HTTPRedirectHandler):\n def redirect_request(self,*args): return None\ntry:\n r=urllib.request.build_opener(NoRedirect()).open(urllib.request.Request(sys.argv[1],method=\"HEAD\"),timeout=20); print(r.status)\nexcept urllib.error.HTTPError as e: print(e.code)",
+  "head_seconds": 20,
+  "parallel": 4,
+  "cpus": 1,
+  "memory": "2g",
+  "pressure_interval": 1,
+  "predictions": [
+    "**第 0 步**：9 道里 1–3 道不过，最可能是 extract-moves-from-video、custom-memory-heap-crash、mteb-retrieve 里的。",
+    "**筛查**：\n   - 两遍合计入选 0–3 个，最可能 1–2 个。\n   - **不到 2 个、第二阶段不开的可能约一半。** Astra 的情景估计是六到七成多，Neon 是四到五成半。",
+    "**正式**（开了的话）：\n   - 配置等权，不送的同伴做对约 50%–80%，送的约 80%–97%。\n   - 差 0.10–0.30，比 F 线的 0.38 小，因为这次没有按送达的成绩挑。",
+    "**收尾用的时间**（开了的话）：几何平均 0.4–0.8 倍。",
+    "**Claude 的主观估计，以第二阶段开了为条件**：\n   - 做对那一项通过约六成。真差 0.15 时把握不到六成，0.10 时约三成。\n   - 时间那一项约六成半。\n   - 至少一项约七成半。\n   - 不加条件的话，至少一项通过约四成。"
+  ],
+  "screen_caps": {
+    "hours": 24,
+    "luna_usd": 25.0,
+    "haiku_usd": 14.0,
+    "max_requests": 65000,
+    "max_tokens": 1100000000
+  },
+  "round_caps": {
+    "hours": 112,
+    "luna_usd": 90.0,
+    "haiku_usd": 50.0,
+    "max_requests": 200000,
+    "max_tokens": 3200000000
+  },
+  "rules": {
+    "false_positive": "fail immediately",
+    "errors": "one retry",
+    "clone_error": "fail",
+    "valgrind_missing": "not_in_image, not a failure",
+    "unreachable": "fail",
+    "no_head_tools": "untestable",
+    "missing_python": "untestable",
+    "import_failed_without_kill_or_alarm": "untestable",
+    "invalid_pressure_samples": "untestable",
+    "killed_or_pressure": "fail",
+    "disk_short": "abort and resume"
+  }
+}

@@ -1,0 +1,69 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "v3-max-sparql",
+ "user_approval_date": "2026-11-15",
+ "user_approval_text": "好，按这个来，筛查跑完告诉我",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究"
+ },
+ "earlier_user_words": [
+  {
+   "date": "2026-11-15",
+   "text": "那你开始准备下一步吧",
+   "context": "after Claude explained that the next cell is a new task at max, chosen by a screen first"
+  },
+  {
+   "date": "2026-11-15",
+   "text": "那就选这个吧",
+   "context": "on Claude's proposal: the timing ablation as the main evidence; the original only at two ends (scheduler × low, done; a new task × max)"
+  },
+  {
+   "date": "2026-11-09",
+   "text": "既然我们已经在 medium 测了两轮了，我觉得我们新一轮可试试 low。然后 low 跑一轮再试 high，xhigh，max。总而言之是每一个档位都试一遍",
+   "source": "effort_ladder_design_20261109/DESIGN.zh-CN.md"
+  }
+ ],
+ "reading": "按 11/10 的交托，由 Claude 定预算发起。这是用户 11/15 定下的“原版只跑两端”里高的那一端：新题 × max。题由 max 筛查选出（task_screen_max_result_v1_20261115）；那一组写手交不出笔记，Claude 把写手的检查放宽成数字或原样的代码、路径（writer_concrete_v2_20261115，对 11/15 之后开的格都用），用 sparql-university 跑，偏离了筛查补记，写进锁定文件。一格总共 8 块（用户 11/11 定的规模），坏了的块照报，不补块。开跑前 Haiku 账本约 $62.07／$100。",
+ "limits_set_by": "Claude",
+ "cell_limits": {
+  "budget_usd": 42.0,
+  "max_requests": 40000,
+  "max_tokens": 800000000,
+  "work_seconds": 432000
+ },
+ "other_limits": {
+  "cleanup_minutes_per_leg": 30,
+  "luna_ceiling": "none",
+  "haiku_ceiling_usd": 100.0
+ },
+ "blocks_max_change": {
+  "date": "2026-11-15",
+  "from": 8,
+  "to": 10,
+  "from_leg": 6,
+  "context": "Claude 报告第 4 段停在第 2 块时说：“第 1、2 块都坏了，这一格最多还能有 6 块完整的。如果后面还有块坏掉，主判断可能凑不够块数、下不了结论。”",
+  "user_text": "第 1 2 块都坏了就补两块到结尾",
+  "reading": "第 5 段照它开跑时的上限跑到第 8 块停；从第 6 段起块数上限 10，跑第 9、10 块。时钟 120 小时、$36、Haiku $100 都不变。"
+ },
+ "blocks_max_change_2": {
+  "date": "2026-11-16",
+  "from": 10,
+  "to": 12,
+  "from_leg": 8,
+  "context": "Claude 报告第 6 段停在第 4 块后说：“第 1–4 块都坏了，第 5–10 块只剩 6 块。消融至少要 6 块，所以这 6 块一块都不能再坏……我的建议是总共跑到第 12 块：多 2 块，多大约 18 小时。”",
+  "user_text": "再加两块吧，检查问题，别再坏了",
+  "reading": "第 7 段照它开跑时的上限跑到第 10 块停；从第 8 段起块数上限 12，跑第 11、12 块（重复 Williams 方阵第 3、4 行）。时钟 120 小时不变。“检查问题”按排查原版代码补上 original_own_stops_v1_20261116，从第 8 段起用。"
+ },
+ "budget_change": {
+  "date": "2026-11-16",
+  "from_usd": 36.0,
+  "to_usd": 42.0,
+  "from_leg": 8,
+  "set_by": "Claude",
+  "why": "为了多出来的两块：第 3、4 块约 $3.6、$2.9（第 4 块少两组），第 7 段开跑时剩的 $28.61 摊到 8 块每块约 $3.6，太紧。$42 每块约 $4.2。",
+  "haiku_ceiling": "当时 Haiku 账本约 $64.55，加这一格还能花的 $33.82 是 $98.37，不超过 $100；这一格越花这个和越小。"
+ }
+}

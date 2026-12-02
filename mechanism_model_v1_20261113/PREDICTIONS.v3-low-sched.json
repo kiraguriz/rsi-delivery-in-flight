@@ -1,0 +1,118 @@
+{
+ "cell": "v3-low-sched",
+ "written_utc": "2026-11-14T03:05:32Z",
+ "scores_of_this_cell_read": false,
+ "model_filled_from": "v2 low cell (rsi_ladder_low_sched_first9_20261111), its whole groups only",
+ "pools": {
+  "p": 0.349,
+  "no_note_success_median": 283,
+  "no_note_failure_median": 928,
+  "n_success": 23,
+  "n_failure": 33,
+  "at_start": {
+   "n": 40,
+   "success": 38,
+   "median": 161
+  },
+  "mid_flight": {
+   "n": 40,
+   "success": 38,
+   "median_rest": 126
+  },
+  "writer_median": 13,
+  "note_sigma": 0.45
+ },
+ "means": {
+  "round": {
+   "seconds": 1850,
+   "successes": 4.77
+  },
+  "on_finish": {
+   "seconds": 997,
+   "successes": 6.85
+  }
+ },
+ "by_pairs": {
+  "6": {
+   "ablation_time_ratio": {
+    "p05": 0.375,
+    "median": 0.527,
+    "p95": 0.775
+   },
+   "ablation_extra_successes_per_group": {
+    "p05": 0.333,
+    "median": 2.167,
+    "p95": 3.825
+   },
+   "ablation_passes": {
+    "pairs": 6,
+    "time": 0.53375,
+    "successes": 0.412,
+    "both": 0.40525
+   },
+   "live_over_on_finish_time_ratio": {
+    "p05": 0.675,
+    "median": 1.006,
+    "p95": 1.516
+   }
+  },
+  "7": {
+   "ablation_time_ratio": {
+    "p05": 0.384,
+    "median": 0.536,
+    "p95": 0.763
+   },
+   "ablation_extra_successes_per_group": {
+    "p05": 0.429,
+    "median": 2.143,
+    "p95": 3.571
+   },
+   "ablation_passes": {
+    "pairs": 7,
+    "time": 0.747,
+    "successes": 0.58025,
+    "both": 0.56975
+   },
+   "live_over_on_finish_time_ratio": {
+    "p05": 0.693,
+    "median": 0.988,
+    "p95": 1.44
+   }
+  },
+  "8": {
+   "ablation_time_ratio": {
+    "p05": 0.393,
+    "median": 0.533,
+    "p95": 0.748
+   },
+   "ablation_extra_successes_per_group": {
+    "p05": 0.5,
+    "median": 2.125,
+    "p95": 3.5
+   },
+   "ablation_passes": {
+    "pairs": 8,
+    "time": 0.79475,
+    "successes": 0.62375,
+    "both": 0.6125
+   },
+   "live_over_on_finish_time_ratio": {
+    "p05": 0.7,
+    "median": 0.999,
+    "p95": 1.438
+   }
+  }
+ },
+ "reading": {
+  "within": "the model is enough for this cell",
+  "below_p05": "round groups at low do worse than the model allows: look at how round first-round attempts end without a note against on_finish attempts before their note",
+  "above_p95": "sharing on finish helps less than the model says"
+ },
+ "files": {
+  "ATTEMPTS.json": "00df270be5641dbd9a613cb3b36d18217ac1440e330a6ede0de9bdaeb660251d",
+  "data.py": "c88e417f67dfb6080cc8d95c2b8637037c2cc697797620892a329e2a9c25c63d",
+  "model.py": "816f3604016eae227b2b851537dd2946d1ff597738a95c7cf749629cc762aacd",
+  "fit.py": "f89892dba51203d92848c1e9e66190a674b39de2b9cf3e84d01edf28e26088cf",
+  "predict.py": "d79fcae83dbf1c4d5f3f2cb556738b03bea2d2d91e7c20c3aca2e0ad42575917"
+ }
+}

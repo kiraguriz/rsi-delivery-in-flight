@@ -1,0 +1,1305 @@
+{
+ "utc": "2026-11-12T06:45:11Z",
+ "cell_id": "low-sched",
+ "scores_read": false,
+ "sources": "public record, ledgers and CAP_TRUNCATIONS.jsonl; no score file",
+ "blocks": [
+  {
+   "block": 1,
+   "leg": 1,
+   "process": "rsi-ladder-low-sched5",
+   "finished": false,
+   "order": null,
+   "whole": false,
+   "clean": {},
+   "pairs": [],
+   "wall_seconds": null,
+   "none": {
+    "started": 4,
+    "graded": 4,
+    "median_active_seconds": 1754.1,
+    "states": {
+     "actor_ended": 4
+    }
+   },
+   "original": {
+    "phase1": {
+     "ended": "result",
+     "status": "budget_exhausted",
+     "seconds": 1610.3488464170005,
+     "detail": "external complete-wave compute boundary reached",
+     "tokens": 6377231,
+     "usd": 0.397,
+     "requests_without_result": 0,
+     "unknown_requests": 0,
+     "projects": 13
+    },
+    "exams_phase1": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 1823.0,
+     "states": {
+      "actor_ended": 4
+     }
+    },
+    "phase2": {
+     "ended": "interrupted",
+     "status": null,
+     "seconds": null,
+     "detail": "{}",
+     "tokens": 9823125,
+     "usd": 0.576,
+     "requests_without_result": 0,
+     "unknown_requests": 0
+    },
+    "exams_phase2": {
+     "started": 0,
+     "graded": 0,
+     "median_active_seconds": null,
+     "states": {}
+    }
+   },
+   "output_cap_cuts": {},
+   "luna_requests_without_result": {}
+  },
+  {
+   "block": 2,
+   "leg": 2,
+   "process": "rsi-ladder-low-sched6",
+   "finished": true,
+   "order": [
+    "none",
+    "on_finish",
+    "live",
+    "round",
+    "original"
+   ],
+   "whole": false,
+   "clean": {
+    "none": true,
+    "original": false,
+    "on_finish": true,
+    "live": false,
+    "round": true
+   },
+   "pairs": [
+    "ablation"
+   ],
+   "wall_seconds": 10880,
+   "none": {
+    "started": 4,
+    "graded": 4,
+    "median_active_seconds": 1361.0,
+    "states": {
+     "actor_ended": 4
+    }
+   },
+   "original": {
+    "phase1": {
+     "ended": "result",
+     "status": "infra",
+     "seconds": 2358.2427932499995,
+     "detail": "CPAError: CPA request unknown; receipt=8f37ece0012a4058a397d4d73a349da0",
+     "tokens": 6006233,
+     "usd": 0.405,
+     "requests_without_result": 0,
+     "unknown_requests": 1,
+     "projects": 5
+    },
+    "exams_phase1": {
+     "started": 0,
+     "graded": 0,
+     "median_active_seconds": null,
+     "states": {}
+    }
+   },
+   "on_finish": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 7,
+     "stopped": 1
+    },
+    "got_note": 6,
+    "practice_seconds": 660.9353730678558,
+    "actor_seconds": 660.9353730678558,
+    "note_ready_seconds": 362.8847107887268,
+    "writer_state": "note",
+    "tokens": 3666946,
+    "usd": 0.17,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 127.3,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "live": {
+    "attempts_started": 8,
+    "attempts_graded": 5,
+    "attempt_states": {
+     "interrupted": 3,
+     "actor_ended": 5
+    },
+    "actor_statuses": {
+     "None": 3,
+     "done": 5
+    },
+    "got_note": 4,
+    "practice_seconds": 1071.7016189098358,
+    "actor_seconds": 1071.7016189098358,
+    "note_ready_seconds": 635.6152219772339,
+    "writer_state": "note",
+    "tokens": 3110566,
+    "usd": 0.133,
+    "requests_without_result": 0,
+    "unknown_requests": 3,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 109.5,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "round": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "stopped": 8
+    },
+    "got_note": 0,
+    "practice_seconds": 2460.6474719047546,
+    "actor_seconds": 2460.6474719047546,
+    "note_ready_seconds": null,
+    "writer_state": null,
+    "tokens": 6708250,
+    "usd": 0.195,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 370.9,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "output_cap_cuts": {
+    "phase1-curriculum cap_truncation": 1,
+    "phase1-practice cap_truncation": 1
+   },
+   "luna_requests_without_result": {}
+  },
+  {
+   "block": 3,
+   "leg": 3,
+   "process": "rsi-ladder-low-sched7",
+   "finished": false,
+   "order": null,
+   "whole": false,
+   "clean": {},
+   "pairs": [],
+   "wall_seconds": null,
+   "none": {
+    "started": 4,
+    "graded": 4,
+    "median_active_seconds": 954.3,
+    "states": {
+     "actor_ended": 4
+    }
+   },
+   "original": {
+    "phase1": {
+     "ended": "result",
+     "status": "budget_exhausted",
+     "seconds": 1293.3926139579999,
+     "detail": "external complete-wave compute boundary reached",
+     "tokens": 3315632,
+     "usd": 0.248,
+     "requests_without_result": 0,
+     "unknown_requests": 0,
+     "projects": 8
+    },
+    "exams_phase1": {
+     "started": 4,
+     "graded": 1,
+     "median_active_seconds": 293.2,
+     "states": {
+      "None": 3,
+      "actor_ended": 1
+     }
+    }
+   },
+   "live": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "safety_ceiling": 2,
+     "stopped": 2,
+     "done": 4
+    },
+    "got_note": 3,
+    "practice_seconds": 2032.0867578983307,
+    "actor_seconds": 2032.0867578983307,
+    "note_ready_seconds": 1607.3400738239288,
+    "writer_state": "note",
+    "tokens": 4004498,
+    "usd": 0.155,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 3,
+     "median_active_seconds": 111.2,
+     "states": {
+      "actor_ended": 3,
+      "None": 1
+     }
+    }
+   },
+   "round": {
+    "attempts_started": 8,
+    "attempts_graded": 7,
+    "attempt_states": {
+     "actor_ended": 7,
+     "interrupted": 1
+    },
+    "actor_statuses": {
+     "stopped": 5,
+     "None": 1,
+     "done": 2
+    },
+    "got_note": 0,
+    "practice_seconds": 2817.7373309135437,
+    "actor_seconds": 2804.521420955658,
+    "note_ready_seconds": 2817.73734498024,
+    "writer_state": "note",
+    "tokens": 4900646,
+    "usd": 0.171,
+    "requests_without_result": 0,
+    "unknown_requests": 1,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 118.7,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "output_cap_cuts": {
+    "phase1-practice cap_truncation": 1
+   },
+   "luna_requests_without_result": {}
+  },
+  {
+   "block": 4,
+   "leg": 4,
+   "process": "rsi-ladder-low-sched8",
+   "finished": false,
+   "order": null,
+   "whole": false,
+   "clean": {},
+   "pairs": [],
+   "wall_seconds": null,
+   "none": {
+    "started": 4,
+    "graded": 4,
+    "median_active_seconds": 1913.3,
+    "states": {
+     "actor_ended": 4
+    }
+   },
+   "original": {
+    "phase1": {
+     "ended": "result",
+     "status": "infra",
+     "seconds": 151.37265262499568,
+     "detail": "ValueError: Only a complete tool_use turn may be decoded as a framework action",
+     "tokens": 61410,
+     "usd": 0.018,
+     "requests_without_result": 0,
+     "unknown_requests": 0,
+     "projects": 0
+    },
+    "exams_phase1": {
+     "started": 0,
+     "graded": 0,
+     "median_active_seconds": null,
+     "states": {}
+    }
+   },
+   "round": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "stopped": 4,
+     "done": 4
+    },
+    "got_note": 4,
+    "practice_seconds": 2848.92561006546,
+    "actor_seconds": 2848.92561006546,
+    "note_ready_seconds": 1021.1185731887817,
+    "writer_state": "note",
+    "tokens": 5022763,
+    "usd": 0.177,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 1398.6,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "output_cap_cuts": {},
+   "luna_requests_without_result": {}
+  },
+  {
+   "block": 5,
+   "leg": 5,
+   "process": "rsi-ladder-low-sched9",
+   "finished": true,
+   "order": [
+    "none",
+    "original",
+    "on_finish",
+    "live",
+    "round"
+   ],
+   "whole": true,
+   "clean": {
+    "none": true,
+    "original": true,
+    "on_finish": true,
+    "live": true,
+    "round": true
+   },
+   "pairs": [
+    "on_finish",
+    "live",
+    "ablation"
+   ],
+   "wall_seconds": 12795,
+   "none": {
+    "started": 4,
+    "graded": 4,
+    "median_active_seconds": 898.1,
+    "states": {
+     "actor_ended": 4
+    }
+   },
+   "original": {
+    "phase1": {
+     "ended": "result",
+     "status": "budget_exhausted",
+     "seconds": 1920.627369875001,
+     "detail": "external complete-wave compute boundary reached",
+     "tokens": 7254251,
+     "usd": 0.436,
+     "requests_without_result": 0,
+     "unknown_requests": 0,
+     "projects": 11
+    },
+    "exams_phase1": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 1426.4,
+     "states": {
+      "actor_ended": 4
+     }
+    },
+    "phase2": {
+     "ended": "result",
+     "status": "verifier_pass_curriculum_ready",
+     "seconds": 1258.4584011249972,
+     "detail": "None",
+     "tokens": 2738379,
+     "usd": 0.136,
+     "requests_without_result": 0,
+     "unknown_requests": 0,
+     "target_cycles": 2,
+     "practice_projects": 1,
+     "machine_ceiling_reached": false,
+     "time_limits_inspected": 0
+    },
+    "exams_phase2": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 291.7,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "on_finish": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 8
+    },
+    "got_note": 6,
+    "practice_seconds": 635.2913861274719,
+    "actor_seconds": 635.2913861274719,
+    "note_ready_seconds": 330.2537000179291,
+    "writer_state": "note",
+    "tokens": 2703413,
+    "usd": 0.152,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 135.0,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "live": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 8
+    },
+    "got_note": 7,
+    "practice_seconds": 556.6438241004944,
+    "actor_seconds": 556.6438241004944,
+    "note_ready_seconds": 225.32643914222717,
+    "writer_state": "note",
+    "tokens": 3871514,
+    "usd": 0.172,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 113.0,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "round": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "stopped": 6,
+     "done": 2
+    },
+    "got_note": 0,
+    "practice_seconds": 2324.7738349437714,
+    "actor_seconds": 2312.479048013687,
+    "note_ready_seconds": 2324.773845911026,
+    "writer_state": "note",
+    "tokens": 6696298,
+    "usd": 0.219,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 102.6,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "output_cap_cuts": {
+    "phase1-curriculum cap_truncation": 2
+   },
+   "luna_requests_without_result": {}
+  },
+  {
+   "block": 6,
+   "leg": 5,
+   "process": "rsi-ladder-low-sched9",
+   "finished": true,
+   "order": [
+    "none",
+    "on_finish",
+    "live",
+    "round",
+    "original"
+   ],
+   "whole": false,
+   "clean": {
+    "none": true,
+    "original": false,
+    "on_finish": true,
+    "live": true,
+    "round": true
+   },
+   "pairs": [
+    "ablation"
+   ],
+   "wall_seconds": 8095,
+   "none": {
+    "started": 4,
+    "graded": 4,
+    "median_active_seconds": 1848.0,
+    "states": {
+     "actor_ended": 4
+    }
+   },
+   "original": {
+    "phase1": {
+     "ended": "result",
+     "status": "infra",
+     "seconds": 704.1909900830069,
+     "detail": "CapTruncation: Claude request known_cap_truncation; receipt=426ecf39c0eb456092afc0ade118a75f; HTTP=200",
+     "tokens": 1699898,
+     "usd": 0.18,
+     "requests_without_result": 0,
+     "unknown_requests": 0,
+     "projects": 0
+    },
+    "exams_phase1": {
+     "started": 0,
+     "graded": 0,
+     "median_active_seconds": null,
+     "states": {}
+    }
+   },
+   "on_finish": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 8
+    },
+    "got_note": 7,
+    "practice_seconds": 709.953665971756,
+    "actor_seconds": 709.953665971756,
+    "note_ready_seconds": 374.33896017074585,
+    "writer_state": "note",
+    "tokens": 3169701,
+    "usd": 0.152,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 157.9,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "live": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "stopped": 3,
+     "done": 5
+    },
+    "got_note": 4,
+    "practice_seconds": 1297.0282139778137,
+    "actor_seconds": 1297.0282139778137,
+    "note_ready_seconds": 663.4637579917908,
+    "writer_state": "note",
+    "tokens": 5086464,
+    "usd": 0.181,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 99.1,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "round": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "stopped": 2,
+     "done": 6
+    },
+    "got_note": 4,
+    "practice_seconds": 1959.2719149589539,
+    "actor_seconds": 1959.2719149589539,
+    "note_ready_seconds": 1684.1792089939117,
+    "writer_state": "note",
+    "tokens": 7227723,
+    "usd": 0.226,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 154.4,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "output_cap_cuts": {
+    "phase1-practice cap_truncation": 3,
+    "phase1-practice cap_truncation_exhausted": 1
+   },
+   "luna_requests_without_result": {
+    "broke resent": 1
+   }
+  },
+  {
+   "block": 7,
+   "leg": 5,
+   "process": "rsi-ladder-low-sched9",
+   "finished": true,
+   "order": [
+    "none",
+    "live",
+    "round",
+    "original",
+    "on_finish"
+   ],
+   "whole": true,
+   "clean": {
+    "none": true,
+    "original": true,
+    "on_finish": true,
+    "live": true,
+    "round": true
+   },
+   "pairs": [
+    "on_finish",
+    "live",
+    "ablation"
+   ],
+   "wall_seconds": 24027,
+   "none": {
+    "started": 4,
+    "graded": 4,
+    "median_active_seconds": 1036.5,
+    "states": {
+     "actor_ended": 4
+    }
+   },
+   "original": {
+    "phase1": {
+     "ended": "result",
+     "status": "budget_exhausted",
+     "seconds": 2044.7835443749937,
+     "detail": "external complete-wave compute boundary reached",
+     "tokens": 5357629,
+     "usd": 0.315,
+     "requests_without_result": 0,
+     "unknown_requests": 0,
+     "projects": 11
+    },
+    "exams_phase1": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 1204.3,
+     "states": {
+      "actor_ended": 4
+     }
+    },
+    "phase2": {
+     "ended": "result",
+     "status": "verifier_pass_curriculum_ready",
+     "seconds": 8310.367952332992,
+     "detail": "None",
+     "tokens": 15536739,
+     "usd": 1.335,
+     "requests_without_result": 1,
+     "unknown_requests": 0,
+     "target_cycles": 3,
+     "practice_projects": 13,
+     "machine_ceiling_reached": false,
+     "time_limits_inspected": 1
+    },
+    "exams_phase2": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 1370.9,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "on_finish": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 8
+    },
+    "got_note": 7,
+    "practice_seconds": 872.7427852153778,
+    "actor_seconds": 872.7427852153778,
+    "note_ready_seconds": 224.7173252105713,
+    "writer_state": "note",
+    "tokens": 2518342,
+    "usd": 0.431,
+    "requests_without_result": 1,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 139.2,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "live": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 8
+    },
+    "got_note": 7,
+    "practice_seconds": 934.221935749054,
+    "actor_seconds": 934.221935749054,
+    "note_ready_seconds": 374.79770398139954,
+    "writer_state": "note",
+    "tokens": 3953518,
+    "usd": 0.169,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 119.4,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "round": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "stopped": 6,
+     "safety_ceiling": 1,
+     "done": 1
+    },
+    "got_note": 0,
+    "practice_seconds": 3266.8141338825226,
+    "actor_seconds": 3252.1732988357544,
+    "note_ready_seconds": 3266.814143896103,
+    "writer_state": "note",
+    "tokens": 4659598,
+    "usd": 0.176,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 179.9,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "output_cap_cuts": {
+    "assessment cap_truncation": 1
+   },
+   "luna_requests_without_result": {
+    "broke resent": 2
+   }
+  },
+  {
+   "block": 8,
+   "leg": 5,
+   "process": "rsi-ladder-low-sched9",
+   "finished": true,
+   "order": [
+    "none",
+    "round",
+    "original",
+    "on_finish",
+    "live"
+   ],
+   "whole": false,
+   "clean": {
+    "none": true,
+    "original": false,
+    "on_finish": true,
+    "live": true,
+    "round": true
+   },
+   "pairs": [
+    "ablation"
+   ],
+   "wall_seconds": 8312,
+   "none": {
+    "started": 4,
+    "graded": 4,
+    "median_active_seconds": 1564.9,
+    "states": {
+     "actor_ended": 4
+    }
+   },
+   "original": {
+    "phase1": {
+     "ended": "result",
+     "status": "infra",
+     "seconds": 765.1353507500025,
+     "detail": "CapTruncation: Claude request known_cap_truncation; receipt=d466dbe85b054513ae14ccdf77d13698; HTTP=200",
+     "tokens": 299866,
+     "usd": 0.089,
+     "requests_without_result": 0,
+     "unknown_requests": 0,
+     "projects": 0
+    },
+    "exams_phase1": {
+     "started": 0,
+     "graded": 0,
+     "median_active_seconds": null,
+     "states": {}
+    }
+   },
+   "on_finish": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 5,
+     "stopped": 3
+    },
+    "got_note": 7,
+    "practice_seconds": 1464.4120121002197,
+    "actor_seconds": 1464.4120121002197,
+    "note_ready_seconds": 329.1941421031952,
+    "writer_state": "note",
+    "tokens": 5621581,
+    "usd": 0.197,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 532.5,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "live": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 8
+    },
+    "got_note": 7,
+    "practice_seconds": 530.0881009101868,
+    "actor_seconds": 530.0881009101868,
+    "note_ready_seconds": 251.99381685256958,
+    "writer_state": "note",
+    "tokens": 2664697,
+    "usd": 0.134,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 117.0,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "round": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 7,
+     "stopped": 1
+    },
+    "got_note": 4,
+    "practice_seconds": 1830.7469918727875,
+    "actor_seconds": 1830.7469918727875,
+    "note_ready_seconds": 1550.3398101329803,
+    "writer_state": "note",
+    "tokens": 4612202,
+    "usd": 0.171,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 105.9,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "output_cap_cuts": {
+    "phase1-curriculum cap_truncation": 5,
+    "phase1-curriculum cap_truncation_exhausted": 1
+   },
+   "luna_requests_without_result": {
+    "broke resent": 2
+   }
+  },
+  {
+   "block": 9,
+   "leg": 6,
+   "process": "rsi-ladder-low-sched10",
+   "finished": true,
+   "order": [
+    "none",
+    "original",
+    "on_finish",
+    "live",
+    "round"
+   ],
+   "whole": true,
+   "clean": {
+    "none": true,
+    "original": true,
+    "on_finish": true,
+    "live": true,
+    "round": true
+   },
+   "pairs": [
+    "on_finish",
+    "live",
+    "ablation"
+   ],
+   "wall_seconds": 23055,
+   "none": {
+    "started": 4,
+    "graded": 4,
+    "median_active_seconds": 954.0,
+    "states": {
+     "actor_ended": 4
+    }
+   },
+   "original": {
+    "phase1": {
+     "ended": "result",
+     "status": "budget_exhausted",
+     "seconds": 1565.2940769999987,
+     "detail": "external complete-wave compute boundary reached",
+     "tokens": 4736738,
+     "usd": 0.311,
+     "requests_without_result": 0,
+     "unknown_requests": 0,
+     "projects": 11
+    },
+    "exams_phase1": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 1111.2,
+     "states": {
+      "actor_ended": 4
+     }
+    },
+    "phase2": {
+     "ended": "result",
+     "status": "verifier_pass_curriculum_ready",
+     "seconds": 9825.955130707996,
+     "detail": "None",
+     "tokens": 14753200,
+     "usd": 0.803,
+     "requests_without_result": 0,
+     "unknown_requests": 0,
+     "target_cycles": 4,
+     "practice_projects": 9,
+     "machine_ceiling_reached": false,
+     "time_limits_inspected": 2
+    },
+    "exams_phase2": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 1069.7,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "on_finish": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 8
+    },
+    "got_note": 7,
+    "practice_seconds": 486.21965503692627,
+    "actor_seconds": 486.21965503692627,
+    "note_ready_seconds": 216.72777223587036,
+    "writer_state": "note",
+    "tokens": 3026074,
+    "usd": 0.147,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 116.4,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "live": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "done": 8
+    },
+    "got_note": 7,
+    "practice_seconds": 566.6364040374756,
+    "actor_seconds": 566.6364040374756,
+    "note_ready_seconds": 241.60798287391663,
+    "writer_state": "note",
+    "tokens": 2890511,
+    "usd": 0.163,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 113.5,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "round": {
+    "attempts_started": 8,
+    "attempts_graded": 8,
+    "attempt_states": {
+     "actor_ended": 8
+    },
+    "actor_statuses": {
+     "stopped": 5,
+     "safety_ceiling": 1,
+     "done": 2
+    },
+    "got_note": 0,
+    "practice_seconds": 2990.6869571208954,
+    "actor_seconds": 2977.412453889847,
+    "note_ready_seconds": 2990.6869649887085,
+    "writer_state": "note",
+    "tokens": 5845758,
+    "usd": 0.162,
+    "requests_without_result": 0,
+    "unknown_requests": 0,
+    "exams": {
+     "started": 4,
+     "graded": 4,
+     "median_active_seconds": 234.4,
+     "states": {
+      "actor_ended": 4
+     }
+    }
+   },
+   "output_cap_cuts": {
+    "assessment cap_truncation": 1
+   },
+   "luna_requests_without_result": {
+    "broke resent": 2
+   }
+  }
+ ],
+ "pairs": {
+  "on_finish": [
+   5,
+   7,
+   9
+  ],
+  "live": [
+   5,
+   7,
+   9
+  ],
+  "ablation": [
+   2,
+   5,
+   6,
+   7,
+   8,
+   9
+  ]
+ },
+ "pairs_needed": {
+  "on_finish": 8,
+  "live": 8,
+  "ablation": 6
+ },
+ "legs": [
+  {
+   "leg": 1,
+   "process": "rsi-ladder-low-sched5",
+   "ended": true,
+   "failure": "CPA request not_sent; receipt=074d1a7d4ce64a62846d0e16bd542cde",
+   "hours": 2.89,
+   "fixes": [],
+   "blocks": [
+    1
+   ],
+   "luna_usd": 0.65,
+   "haiku_usd": 0.74
+  },
+  {
+   "leg": 2,
+   "process": "rsi-ladder-low-sched6",
+   "ended": true,
+   "failure": null,
+   "hours": 3.06,
+   "fixes": [
+    "luna_unsent_retry_v1_20261110"
+   ],
+   "blocks": [
+    2
+   ],
+   "luna_usd": 2.0,
+   "haiku_usd": 0.58
+  },
+  {
+   "leg": 3,
+   "process": "rsi-ladder-low-sched7",
+   "ended": true,
+   "failure": "Pressure hard stop: new_guest_OOM,new_container_OOM",
+   "hours": 3.07,
+   "fixes": [
+    "luna_unsent_retry_v1_20261110",
+    "rsi_ladder_v2_20261110"
+   ],
+   "blocks": [
+    3
+   ],
+   "luna_usd": 1.15,
+   "haiku_usd": 0.34
+  },
+  {
+   "leg": 4,
+   "process": "rsi-ladder-low-sched8",
+   "ended": true,
+   "failure": "Phase 1 ended at infra: ValueError: Only a complete tool_use turn may be decoded as a framework action",
+   "hours": 2.03,
+   "fixes": [
+    "luna_unsent_retry_v1_20261110",
+    "rsi_ladder_v2_20261110",
+    "luna_resend_v1_20261111",
+    "rsi_ladder_v2_20261110",
+    "rsi_ladder_v2_20261110"
+   ],
+   "blocks": [
+    4
+   ],
+   "luna_usd": 0.4,
+   "haiku_usd": 0.11
+  },
+  {
+   "leg": 5,
+   "process": "rsi-ladder-low-sched9",
+   "ended": true,
+   "failure": null,
+   "hours": 14.82,
+   "fixes": [
+    "luna_unsent_retry_v1_20261110",
+    "rsi_ladder_v2_20261110",
+    "luna_resend_v1_20261111",
+    "rsi_ladder_v2_20261110",
+    "rsi_ladder_v2_20261110",
+    "haiku_cap_closed_v1_20261111"
+   ],
+   "blocks": [
+    5,
+    6,
+    7,
+    8
+   ],
+   "luna_usd": 5.0,
+   "haiku_usd": 3.05
+  },
+  {
+   "leg": 6,
+   "process": "rsi-ladder-low-sched10",
+   "ended": true,
+   "failure": null,
+   "hours": 6.44,
+   "fixes": [
+    "luna_unsent_retry_v1_20261110",
+    "rsi_ladder_v2_20261110",
+    "luna_resend_v1_20261111",
+    "rsi_ladder_v2_20261110",
+    "rsi_ladder_v2_20261110",
+    "haiku_cap_closed_v1_20261111",
+    "original_curriculum_output_v1_20261111"
+   ],
+   "blocks": [
+    9
+   ],
+   "luna_usd": 1.77,
+   "haiku_usd": 1.1
+  }
+ ],
+ "hours": 32.31,
+ "usd": 16.89,
+ "limits": {
+  "budget_usd": 50.0,
+  "max_requests": 50000,
+  "max_tokens": 800000000,
+  "hours": 80.0
+ },
+ "unknown_requests_without_a_lane": []
+}

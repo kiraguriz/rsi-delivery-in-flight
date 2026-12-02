@@ -1,0 +1,113 @@
+{
+ "schema": "muse-effort-check/1",
+ "run_id": "muse-effort-check-20261118-190936",
+ "model": "muse-ember-1.0",
+ "profile_sha256": "fc93fb77bd5fa9d96607177a996a6ecab4af8f66e5df32b066f90713c1f79498",
+ "cap": {
+  "usd": 1.0,
+  "requests": 10,
+  "seconds": 900
+ },
+ "rows": [
+  {
+   "puzzle": "residues",
+   "effort": "low",
+   "stop_reason": "end_turn",
+   "right": true,
+   "output_tokens": 649,
+   "thinking_tokens": 639,
+   "seconds": 1.259,
+   "booked_usd": 0.0003291
+  },
+  {
+   "puzzle": "residues",
+   "effort": "medium",
+   "stop_reason": "end_turn",
+   "right": true,
+   "output_tokens": 741,
+   "thinking_tokens": 731,
+   "seconds": 1.439,
+   "booked_usd": 0.0003751
+  },
+  {
+   "puzzle": "residues",
+   "effort": "high",
+   "stop_reason": "end_turn",
+   "right": true,
+   "output_tokens": 587,
+   "thinking_tokens": 577,
+   "seconds": 1.517,
+   "booked_usd": 0.0002981
+  },
+  {
+   "puzzle": "residues",
+   "effort": "max",
+   "stop_reason": "end_turn",
+   "right": true,
+   "output_tokens": 981,
+   "thinking_tokens": 959,
+   "seconds": 1.618,
+   "booked_usd": 0.0004951
+  },
+  {
+   "puzzle": "schedule",
+   "effort": "low",
+   "stop_reason": "end_turn",
+   "right": true,
+   "output_tokens": 191,
+   "thinking_tokens": 181,
+   "seconds": 1.084,
+   "booked_usd": 0.0001015
+  },
+  {
+   "puzzle": "schedule",
+   "effort": "medium",
+   "stop_reason": "end_turn",
+   "right": true,
+   "output_tokens": 157,
+   "thinking_tokens": 147,
+   "seconds": 0.498,
+   "booked_usd": 8.45e-05
+  },
+  {
+   "puzzle": "schedule",
+   "effort": "high",
+   "stop_reason": "end_turn",
+   "right": true,
+   "output_tokens": 238,
+   "thinking_tokens": 228,
+   "seconds": 0.749,
+   "booked_usd": 0.000125
+  },
+  {
+   "puzzle": "schedule",
+   "effort": "max",
+   "stop_reason": "end_turn",
+   "right": true,
+   "output_tokens": 373,
+   "thinking_tokens": 363,
+   "seconds": 1.083,
+   "booked_usd": 0.0001925
+  }
+ ],
+ "thinking_tokens_by_effort": {
+  "low": [
+   639,
+   181
+  ],
+  "medium": [
+   731,
+   147
+  ],
+  "high": [
+   577,
+   228
+  ],
+  "max": [
+   959,
+   363
+  ]
+ },
+ "booked_usd": 0.002001,
+ "utc": "2026-11-19T01:09:45Z"
+}

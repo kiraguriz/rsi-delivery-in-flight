@@ -1,0 +1,209 @@
+{
+  "schema": "rsi-eline/1-conditional-check",
+  "rule": {
+    "roster": "每个干净组在完整名单上独立等概率重分，送的人数固定为该组实际分到送的人数。",
+    "outcomes": "提前结束者只占名单位置，每项均值只用该项有值的在途同伴。",
+    "score": "各单元按臂计算正确率，送减不送，单元等权平均。首次评分和复评分别取上尾。",
+    "time": "各单元计算送与不送的平均剩余秒数之比，取对数后等权平均，取下尾。",
+    "undefined": "逐次略过任一臂无可用值的单元，用时另略过任一臂均值为零的单元。全部略过时，观测不给统计量和 p，重分统计量记零。",
+    "p": "单侧 p = (1 + 达到或超过观测极端程度的次数) / (1 + 重分次数)，容差 1e-12。"
+  },
+  "draws": 200000,
+  "score_seed": 2026112721,
+  "time_seed": 2026112722,
+  "per_cell": {
+    "e1-low-sched": {
+      "deliver": {
+        "roster_n": 26,
+        "n": 26
+      },
+      "withhold": {
+        "roster_n": 25,
+        "n": 25
+      },
+      "score": {
+        "deliver": {
+          "scored": 26,
+          "correct": 26,
+          "proportion": 1.0
+        },
+        "withhold": {
+          "scored": 25,
+          "correct": 12,
+          "proportion": 0.48
+        },
+        "d_c": 0.52,
+        "excluded_reason": null,
+        "p": 2.9999850000749997e-05
+      },
+      "second_score": {
+        "deliver": {
+          "scored": 26,
+          "correct": 26,
+          "proportion": 1.0
+        },
+        "withhold": {
+          "scored": 25,
+          "correct": 12,
+          "proportion": 0.48
+        },
+        "d_c": 0.52,
+        "excluded_reason": null,
+        "p": 2.9999850000749997e-05
+      },
+      "remaining_seconds": {
+        "deliver": {
+          "timed": 26,
+          "mean_remaining_seconds": 204.3463294506073
+        },
+        "withhold": {
+          "timed": 25,
+          "mean_remaining_seconds": 694.1043090438843
+        },
+        "r_c": 0.2944029114760727,
+        "excluded_reason": null,
+        "p": 9.999950000249999e-06
+      }
+    },
+    "e1-low-eig": {
+      "deliver": {
+        "roster_n": 18,
+        "n": 18
+      },
+      "withhold": {
+        "roster_n": 16,
+        "n": 16
+      },
+      "score": {
+        "deliver": {
+          "scored": 18,
+          "correct": 16,
+          "proportion": 0.8888888888888888
+        },
+        "withhold": {
+          "scored": 16,
+          "correct": 5,
+          "proportion": 0.3125
+        },
+        "d_c": 0.5763888888888888,
+        "excluded_reason": null,
+        "p": 0.000344998275008625
+      },
+      "second_score": {
+        "deliver": {
+          "scored": 18,
+          "correct": 15,
+          "proportion": 0.8333333333333334
+        },
+        "withhold": {
+          "scored": 16,
+          "correct": 6,
+          "proportion": 0.375
+        },
+        "d_c": 0.45833333333333337,
+        "excluded_reason": null,
+        "p": 0.0032049839750801245
+      },
+      "remaining_seconds": {
+        "deliver": {
+          "timed": 18,
+          "mean_remaining_seconds": 273.95411543051404
+        },
+        "withhold": {
+          "timed": 16,
+          "mean_remaining_seconds": 163.83297702670097
+        },
+        "r_c": 1.6721549006941738,
+        "excluded_reason": null,
+        "p": 0.9101354493227534
+      }
+    },
+    "e1-low-chess": {
+      "deliver": {
+        "roster_n": 25,
+        "n": 25
+      },
+      "withhold": {
+        "roster_n": 23,
+        "n": 23
+      },
+      "score": {
+        "deliver": {
+          "scored": 25,
+          "correct": 22,
+          "proportion": 0.88
+        },
+        "withhold": {
+          "scored": 23,
+          "correct": 15,
+          "proportion": 0.6521739130434783
+        },
+        "d_c": 0.22782608695652173,
+        "excluded_reason": null,
+        "p": 0.06372968135159324
+      },
+      "second_score": {
+        "deliver": {
+          "scored": 25,
+          "correct": 22,
+          "proportion": 0.88
+        },
+        "withhold": {
+          "scored": 23,
+          "correct": 15,
+          "proportion": 0.6521739130434783
+        },
+        "d_c": 0.22782608695652173,
+        "excluded_reason": null,
+        "p": 0.06372968135159324
+      },
+      "remaining_seconds": {
+        "deliver": {
+          "timed": 25,
+          "mean_remaining_seconds": 291.5909294605255
+        },
+        "withhold": {
+          "timed": 23,
+          "mean_remaining_seconds": 398.93994027635324
+        },
+        "r_c": 0.7309143558264308,
+        "excluded_reason": null,
+        "p": 0.09718451407742962
+      }
+    }
+  },
+  "pooled": {
+    "score": {
+      "D": 0.4414049919484702,
+      "p": 4.9999750001249995e-06
+    },
+    "second_score": {
+      "D": 0.40205314009661836,
+      "p": 4.9999750001249995e-06
+    },
+    "remaining_seconds": {
+      "L": -0.34071727823758874,
+      "geometric_mean_ratio": 0.7112599684548307,
+      "p": 0.022844885775571123
+    }
+  },
+  "locked": {
+    "reading": "first_only",
+    "first": {
+      "passed": true,
+      "p": 8.968417635496795e-09
+    },
+    "second": {
+      "passed": false,
+      "judged": true,
+      "p": 0.10899945500272498
+    }
+  },
+  "wording": {
+    "correct_more": true,
+    "faster": false,
+    "agrees_with_locked": true,
+    "text": "程序读作 first_only，两者对“做对更多”和“收尾更快”的判断一致。"
+  },
+  "analysis_sha256": "a35b9af098507180852772081bb11644a75f1a5d85a567e05ea4244b4fb9be81"
+}

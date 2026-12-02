@@ -1,0 +1,42 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "cp-low-hterm",
+ "user_approval_date": "2026-11-23",
+ "user_approval_text": "允许你再做一轮，这一轮需要多久",
+ "user_approval_answers": "Claude 报了 B 线正式轮的结果（主判断没过，开发题 scheduler 上又重现），摆了两条路：论文照测量报告写；或先再做一轮“在途送达在什么条件下有用”的事先锁定实验（新选题、新规则），并说倾向后者、检查员额度只剩约 $17、同样大小的一轮只够一次。用户答“允许你再做一轮，这一轮需要多久”。Claude 答大约 3 天、慢的话 4 天。",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究",
+  "renewed": {
+   "date": "2026-11-23",
+   "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究。至少接下来10天是这样的"
+  }
+ },
+ "reading": "用户 11/23 同意的是再做一轮。这一轮具体怎么做（同一道题上“带不带停止工具 × 笔记送不送到在途的人”的 2×2、探查哪些题、每题几块、各项上限、单元的先后、运行包怎么写）是 Claude 按 11/10 的交托定的，写在 rsi_cline_design_v1_20261123/DESIGN.zh-CN.md 里，用户没有逐项批准。这一个单元是 headless-terminal × low（探查单元，次序 10）：一个带停止工具的“只给新开始的”组（现行做法），用来看这道题上有没有人放弃、有没有人交出笔记；不进任何判断。前 6 个候选的公开记录锁定后，没有一个满足公开的门槛（5 个是没带笔记开始而放弃的不到 2 次，1 个是没有笔记），设计里写了“第 7–12 个只在前 6 个凑不够时才取”，所以按原定次序接着探查这 6 个；题目文件按 fetch.py 从固定版本取（不取参考答案），记在 TASK_FETCH.json。探查各只跑一块、一个组（8 次尝试），坏了照报、不重跑。",
+ "limits_set_by": "Claude",
+ "cell_limits": {
+  "budget_usd": 10.0,
+  "max_requests": 4000,
+  "max_tokens": 60000000,
+  "work_seconds": 7200
+ },
+ "haiku_guard_usd": 8.0,
+ "limits_note": "保险上限只为防失控，不是预计花费。前 6 个探查实测一个组 6–52 分钟（整段 9–105 分钟）、合计 $0.02–0.20，其中检查员 $0–0.14。检查员上限定 $8 是因为四个检查员同时在途时光预留就占 $4.32（11/18 定 $4 时坏过一块）。每一段开跑前检查：整轮已用的加上这个单元还剩的上限，不超过整轮上限。",
+ "round_caps": {
+  "hours": 60,
+  "budget_usd": 45.0,
+  "max_requests": 70000,
+  "max_tokens": 1500000000,
+  "haiku_usd": 16.0,
+  "of": "这一轮的探查、试跑、正式轮合计，只数 rsi-cline1- 开头的运行"
+ },
+ "other_limits": {
+  "cleanup_minutes_per_leg": 30,
+  "luna_ceiling": "none",
+  "haiku_ceiling_usd_this_round": 99.0,
+  "haiku_ceiling_usd_overall": 100.0,
+  "haiku_ledger_before_this_round_usd": 83.0
+ }
+}

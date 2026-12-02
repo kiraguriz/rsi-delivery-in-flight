@@ -1,0 +1,104 @@
+{
+  "schema": "rsi-gline/1-image-pull",
+  "images": [
+    {
+      "task": "custom-memory-heap-crash",
+      "ref": "alexgshaw/custom-memory-heap-crash:20251031",
+      "id": "sha256:1895d7d6240d5fb2ec774d6bfdd1057d170f8d199c15c582e4585d3c63802557",
+      "digests": [
+        "alexgshaw/custom-memory-heap-crash@sha256:1895d7d6240d5fb2ec774d6bfdd1057d170f8d199c15c582e4585d3c63802557"
+      ],
+      "bytes": 1267999268,
+      "seconds": 26.167853124905378,
+      "free_bytes": 102591201280
+    },
+    {
+      "task": "mteb-retrieve",
+      "ref": "alexgshaw/mteb-retrieve:20251031",
+      "id": "sha256:99dd676a21fd3124b7b8164cd93e8f0c51f1fdab2f84a831c61049eff78d063d",
+      "digests": [
+        "alexgshaw/mteb-retrieve@sha256:99dd676a21fd3124b7b8164cd93e8f0c51f1fdab2f84a831c61049eff78d063d"
+      ],
+      "bytes": 8810536725,
+      "seconds": 102.60503504099324,
+      "free_bytes": 81034539008
+    },
+    {
+      "task": "extract-moves-from-video",
+      "ref": "alexgshaw/extract-moves-from-video:20251031",
+      "id": "sha256:14a9dcca7d08ce53c5a0ed9fbd663a996ef28f207c199ed69d9ccf6064f8b184",
+      "digests": [
+        "alexgshaw/extract-moves-from-video@sha256:14a9dcca7d08ce53c5a0ed9fbd663a996ef28f207c199ed69d9ccf6064f8b184"
+      ],
+      "bytes": 29725529,
+      "seconds": 0.9951658330392092,
+      "free_bytes": 81034530816
+    },
+    {
+      "task": "prove-plus-comm",
+      "ref": "alexgshaw/prove-plus-comm:20251031",
+      "id": "sha256:e26741d01681a9da1beeff8b7b7b65fe2b921b8b122a306a3707a81ebd051f73",
+      "digests": [
+        "alexgshaw/prove-plus-comm@sha256:e26741d01681a9da1beeff8b7b7b65fe2b921b8b122a306a3707a81ebd051f73"
+      ],
+      "bytes": 491453113,
+      "seconds": 8.2784569170326,
+      "free_bytes": 79338864640
+    },
+    {
+      "task": "caffe-cifar-10",
+      "ref": "alexgshaw/caffe-cifar-10:20251031",
+      "id": "sha256:5b54d6e8f1b392cdeb819e28215853f500b72b8e08b91270c7a3693bf44d1fe2",
+      "digests": [
+        "alexgshaw/caffe-cifar-10@sha256:5b54d6e8f1b392cdeb819e28215853f500b72b8e08b91270c7a3693bf44d1fe2"
+      ],
+      "bytes": 209538723,
+      "seconds": 5.226962332846597,
+      "free_bytes": 78701879296
+    },
+    {
+      "task": "cobol-modernization",
+      "ref": "alexgshaw/cobol-modernization:20251031",
+      "id": "sha256:593ab9df3d83f771e927888b2d9436b380cdf7ec4d0af2a9f0802d541edebba0",
+      "digests": [
+        "alexgshaw/cobol-modernization@sha256:593ab9df3d83f771e927888b2d9436b380cdf7ec4d0af2a9f0802d541edebba0"
+      ],
+      "bytes": 162020401,
+      "seconds": 3.679479958023876,
+      "free_bytes": 78271004672
+    },
+    {
+      "task": "hf-model-inference",
+      "ref": "alexgshaw/hf-model-inference:20251031",
+      "id": "sha256:f96dd7d3c85c7257b404fd63ba8d24ced2478cd90232c20e297c372f953fa607",
+      "digests": [
+        "alexgshaw/hf-model-inference@sha256:f96dd7d3c85c7257b404fd63ba8d24ced2478cd90232c20e297c372f953fa607"
+      ],
+      "bytes": 6186003900,
+      "seconds": 0.41723691718652844,
+      "free_bytes": 78271004672
+    },
+    {
+      "task": "mailman",
+      "ref": "alexgshaw/mailman:20251031",
+      "id": "sha256:04fac73db7e2b4f49d43f09fbc2266a94d70131f07efa1393d370abc059f4094",
+      "digests": [
+        "alexgshaw/mailman@sha256:04fac73db7e2b4f49d43f09fbc2266a94d70131f07efa1393d370abc059f4094"
+      ],
+      "bytes": 161827504,
+      "seconds": 3.3976091670338064,
+      "free_bytes": 77762945024
+    },
+    {
+      "task": "adaptive-rejection-sampler",
+      "ref": "alexgshaw/adaptive-rejection-sampler:20251031",
+      "id": "sha256:985bed39e8448bc95f138b5f766b59003a95c4be171c96af8e76448338f3dd8f",
+      "digests": [
+        "alexgshaw/adaptive-rejection-sampler@sha256:985bed39e8448bc95f138b5f766b59003a95c4be171c96af8e76448338f3dd8f"
+      ],
+      "bytes": 29731756,
+      "seconds": 1.5237691670190543,
+      "free_bytes": 77762871296
+    }
+  ]
+}

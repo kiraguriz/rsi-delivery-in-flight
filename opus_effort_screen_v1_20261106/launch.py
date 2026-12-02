@@ -1,0 +1,32 @@
+"""Start the runner in its own session, so it outlives the session that started it (opus-effort-screen2 died with its session)."""
+import argparse
+import os
+import sys
+
+from . import protocol as p
+
+
+def main(authorization):
+    log = p.OUT_ROOT/f'launch{p.ATTEMPT}.log'
+    command = [sys.executable, '-B', '-m', __package__+'.runner', '--authorization', authorization]
+    if os.fork():
+        os._exit(0)
+    os.setsid()
+    pid = os.fork()
+    if pid:
+        print(pid, flush=True)
+        os._exit(0)
+    fd = os.open(log, os.O_CREAT | os.O_APPEND | os.O_WRONLY, 0o600)
+    os.dup2(fd, 1)
+    os.dup2(fd, 2)
+    null = os.open(os.devnull, os.O_RDONLY)
+    os.dup2(null, 0)
+    (p.OUT_ROOT/f'RUNNER{p.ATTEMPT}.pid').write_text(str(os.getpid()))
+    os.environ['PYTHONDONTWRITEBYTECODE'] = '1'
+    os.execv(sys.executable, command)
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--authorization', required=True)
+    main(parser.parse_args().authorization)

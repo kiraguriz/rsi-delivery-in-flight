@@ -1,0 +1,37 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "b2-high-sparql",
+ "user_approval_date": "2026-11-19",
+ "user_approval_text": "可以按计划开",
+ "user_approval_answers": "Claude 报了第二批筛查的结果（tune-mjcf × medium 入选，两批合计 3 道题），并问：“正式轮用这 3 道题、每题 8 块，照原计划开，可以吗？”，同时说明：门槛是三道题各至少 6 对，每题 8 块里最多能坏 2 块，判不了的风险大约在 2%–11% 之间；按实测粗算约 40–50 小时、约 $17，其中检查员约 $10–11；“你说可以，我就填每个单元的预算和时钟、写锁和批准文件，然后发起。”",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究"
+ },
+ "reading": "用户 11/19 同意的是：正式轮用入选的 3 道题、每题 8 块，照原计划开。原计划（FINAL_PLAN.zh-CN.md）里 scheduler × low 另跑 8 块、单列、排在最后。每个单元的保险上限、检查员上限、时钟、单元的先后、运行包怎么写，是 Claude 按 11/10 的交托定的，用户没有逐项批准。这一个单元是 sparql-university × high（正式单元，以前用过）。每题固定 8 块，坏块照报、不补块、不重跑；要多跑先问用户。",
+ "limits_set_by": "Claude",
+ "cell_limits": {
+  "budget_usd": 15.0,
+  "max_requests": 13000,
+  "max_tokens": 160000000,
+  "work_seconds": 57600
+ },
+ "haiku_guard_usd": 10.0,
+ "limits_note": "保险上限只为防失控，不是预计花费，怎么算的写在 budget.py 里。预计四个单元合计约 40–50 小时、约 $17（Haiku $10–11）。每一段开跑前检查：整轮已用的加上这个单元还剩的上限，不超过整轮上限；Haiku 这一轮最多 $25。",
+ "round_caps": {
+  "hours": 96,
+  "budget_usd": 54.0,
+  "max_requests": 60000,
+  "max_tokens": 1200000000,
+  "haiku_usd": 25.0,
+  "of": "两批筛查、正式轮、scheduler 的 8 块合计；和筛查用的是同一份上限，没有改。两批筛查已用 12.3 小时、$8.04、10,769 个请求、1.60 亿 token，其中 Haiku $5.25"
+ },
+ "other_limits": {
+  "cleanup_minutes_per_leg": 30,
+  "luna_ceiling": "none",
+  "haiku_ceiling_usd_this_round": 93.83,
+  "haiku_ceiling_usd_overall": 100.0
+ }
+}

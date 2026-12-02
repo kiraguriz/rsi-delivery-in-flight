@@ -1,0 +1,42 @@
+{
+ "approved_by_user": true,
+ "delegated": true,
+ "run_family": "rsi-ladder",
+ "cell_id": "cq-medium-lste",
+ "user_approval_date": "2026-11-24",
+ "user_approval_text": "主句暂时先别改，论文先放着。接着推进实验。",
+ "user_approval_answers": "Claude 把论文草稿和待定的主句交给用户，说明不依赖用户的事做完了、等用户对主句回话。用户答“主句暂时先别改，论文先放着。接着推进实验。” Claude 报了下一步（C 线第二批：换档位再探查，过关的新题照原设计跑 2×2）和检查员额度的情况，用户答“Haiku 上限不提，按 $100 以内跑。同时及时准备好切换到 Muse Ember，Haiku 一用完就能接上。”",
+ "standing_delegation": {
+  "date": "2026-11-10",
+  "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究",
+  "renewed": {
+   "date": "2026-11-23",
+   "text": "我希望你接下来把这个研究当做你自己的研究来推进。你来决定该怎么推进以达到目标，以及你会持续推进这个研究。至少接下来10天是这样的"
+  }
+ },
+ "reading": "用户 11/24 说的是接着推进实验，并定了 Haiku 不提上限、准备好换 Muse Ember。接着做哪个实验、怎么做（C 线第二批：把第一批的题挪一档再探查、候选的次序、五条门槛照旧、各项上限）是 Claude 按 11/10 的交托定的，写在 rsi_cline_design_v2_20261124/DESIGN.zh-CN.md 里，用户没有逐项批准。这一个单元是 large-scale-text-editing × medium（第二批的探查单元，次序 2；这道题第一批在 low 档的结果是 4/8，写手没交出笔记）：一个带停止工具的“只给新开始的”组（现行做法），用来看这道题这个档位上有没有人放弃、有没有人交出笔记；不进任何判断。只跑一块、一个组（8 次尝试），坏了照报、不重跑。检查员是 Haiku。",
+ "limits_set_by": "Claude",
+ "cell_limits": {
+  "budget_usd": 10.0,
+  "max_requests": 4000,
+  "max_tokens": 60000000,
+  "work_seconds": 7200
+ },
+ "haiku_guard_usd": 8.0,
+ "limits_note": "保险上限只为防失控，不是预计花费。一个组预计 20–35 分钟、约 $0.2–0.6，其中检查员约 $0.05–0.25。检查员上限定 $8 是因为四个检查员同时在途时光预留就占 $4.32。每一段开跑前检查：整轮已用的加上这个单元还剩的上限，不超过整轮上限。",
+ "round_caps": {
+  "hours": 60,
+  "budget_usd": 45.0,
+  "max_requests": 70000,
+  "max_tokens": 1500000000,
+  "haiku_usd": 16.0,
+  "of": "C 线整轮（第一批的探查、试跑、largest-eigenval 一格，加第二批的探查和正式轮）合计，数 rsi-cline1- 和 rsi-cline2- 开头的运行。第二批开始前已用 13.4 小时、$9.33、检查员 $4.32"
+ },
+ "other_limits": {
+  "cleanup_minutes_per_leg": 30,
+  "luna_ceiling": "none",
+  "haiku_ceiling_usd_this_round": 99.0,
+  "haiku_ceiling_usd_overall": 100.0,
+  "haiku_ledger_before_this_batch_usd": 87.32
+ }
+}
