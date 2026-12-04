@@ -1,0 +1,10 @@
+{
+  "task": "hf-model-inference",
+  "ref": "alexgshaw/hf-model-inference:20251031",
+  "id": "sha256:f96dd7d3c85c7257b404fd63ba8d24ced2478cd90232c20e297c372f953fa607",
+  "digests": [
+    "alexgshaw/hf-model-inference@sha256:f96dd7d3c85c7257b404fd63ba8d24ced2478cd90232c20e297c372f953fa607"
+  ],
+  "bytes": 6186003900,
+  "seconds": 62.293662125011906
+}

@@ -1,0 +1,10 @@
+{
+  "task": "sqlite-with-gcov",
+  "ref": "alexgshaw/sqlite-with-gcov:20251031",
+  "id": "sha256:f986820b00c74ce75db7288719d364df313fde7c7917bea6eb6352a08431a89f",
+  "digests": [
+    "alexgshaw/sqlite-with-gcov@sha256:f986820b00c74ce75db7288719d364df313fde7c7917bea6eb6352a08431a89f"
+  ],
+  "bytes": 42278767,
+  "seconds": 0.5175582910887897
+}

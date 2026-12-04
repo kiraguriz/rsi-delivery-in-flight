@@ -1,0 +1,35 @@
+{
+  "task": "sqlite-db-truncate",
+  "short": "sqltrunc",
+  "checks": {
+    "disk": {
+      "status": "pass",
+      "reason": "Docker 磁盘",
+      "free_bytes": 123204235264,
+      "seconds": 0.22427791613154113
+    },
+    "workdir": {
+      "status": "pass",
+      "reason": "/app"
+    },
+    "reverse": {
+      "status": "pass",
+      "reason": "两次均为零",
+      "attempts": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "seconds": 20.510681041050702
+    },
+    "clone": {
+      "status": "pass",
+      "reason": "克隆和清理完成",
+      "seconds": 1.4023823328316212
+    }
+  },
+  "status": "pass",
+  "lock_sha256": "67fbf64912840c1bad2863b178f52f21b9196e842e2cc4a660c169e16e1ce078",
+  "image_sha256": "e512bcd6fda3629730cc2e58378935db23f1a4bc83c96ba321062ccff4467d5b"
+}

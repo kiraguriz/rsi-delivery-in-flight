@@ -1,0 +1,10 @@
+{
+  "task": "headless-terminal",
+  "ref": "alexgshaw/headless-terminal:20251031",
+  "id": "sha256:eb7e209672bf6cef2785fafd9e13509b10626c327bcc2b37f5bf40ca83eaf3aa",
+  "digests": [
+    "alexgshaw/headless-terminal@sha256:eb7e209672bf6cef2785fafd9e13509b10626c327bcc2b37f5bf40ca83eaf3aa"
+  ],
+  "bytes": 62285180,
+  "seconds": 0.46440470800735056
+}

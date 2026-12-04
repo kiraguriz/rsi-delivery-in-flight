@@ -2,7 +2,7 @@
 
 > 2026-12-02，摘要和引言第 4 稿，正文用英文。主句是用户 12/02 定的窄句（[提纲第 4 稿](OUTLINE.zh-CN.md)）。数都来自已提交的总结、补充和分析文件，出处在文末；没有读新的分数，没有新的运行。[第 3 稿](../paper_draft_v3_20261124/INTRO_ABSTRACT.en.md)不改。
 
-Working title: **Handing the Recipe to Peers Still at Work: What Delivery in Flight Is and Is Not Worth in Parallel Agent Practice**
+Title: **Should a Note Reach Attempts Still in Flight? Randomized Evidence from Parallel Practice of Self-Improving Agents**
 
 ## Abstract
 
@@ -11,7 +11,7 @@ usual way to practise faster. When one of several parallel attempts at the same 
 reach the attempts that are still working? Earlier comparisons of synchronous and asynchronous practice, ours
 included, changed the schedule and the delivery together and measured whole groups, in which delivery touches only a
 few attempts. We change one factor at a time within each comparison, commit each round's rules before its first
-request (the exceptions are documented), and lock each public record before its scores are read. In Rounds 4 and 5 of six, the
+request (the exceptions are documented), and lock each public record before its scores are read. In Rounds 4 and 5 of seven, the
 peers still working when a note became ready were split at random, inside their group, into those assigned to
 receive the note with their next request and those that do not receive it in this attempt. On two configurations
 chosen after earlier results had been seen (two tasks at low effort, with GPT-6 Luna as the Actor and Claude Haiku 5.5
@@ -24,6 +24,7 @@ mean over the two tasks of the ratio of mean times; 0.28–0.44). With a stop to
 groups of eight attempts, two rounds with tests fixed in advance detected no difference (a time ratio of 1.01 in the
 first; 0.63 and 0.51 more successes per group, p = 0.24 in each, after Holm correction in the first). Whether the effect holds on
 configurations chosen by a rule committed in advance could not be tested: the screen selected none of 14 new points.
+A second screen, with Muse Ember as Actor and Writer and the Checker unchanged, selected one of 43; two were needed.
 Against a local port of RSIAgent, our groups used 11–17% of the practice time and 29–38% of the tokens in two cells,
 with no fewer exams right in one cell and, by the locked rule, fewer in the other, where exams were at their ceiling.
 Most of that gap lies in the step from the port to our own wave-synchronous group, which changes what is practised,
@@ -69,12 +70,13 @@ halves face the same note, at the same moment, from the same source.
 
 Inside each round, the rules, the sentence for every outcome and the minimum numbers were committed before its first
 request. Public records (what was delivered and when, what each attempt declared, how it ended) were locked before the
-scores they cover were read: per cell, per probe batch, and per group in Round 6's screen. Every started position is
+scores they cover were read: per cell, per probe batch, and per group in the screens of Rounds 6 and 7. Every started position is
 reported. Section 3.10 lists the exceptions: Round 2 ran its first task alone against its own rule, and admitted its
 second task after a change to the Writer's check made once the scores of five probes had been read; Round 4 added a
-check after the public outcomes of its first point had been seen and before any score was read; and in Round 6 an
-environment defect found during the screen led us to skip one task's second pass. Table 1 lists the main judgments
-fixed in advance in the six rounds and in the two system-level cells, and how they came out.
+check after the public outcomes of its first point had been seen and before any score was read; in Round 6 an
+environment defect found during the screen led us to skip one task's second pass; and in Round 7 three faults in our
+own code were repaired during the screen, and each group they broke was replaced once. Table 1 lists the main judgments
+fixed in advance in the seven rounds and in the two system-level cells, and how they came out.
 
 **Table 1. Main judgments fixed in advance, and their outcomes.** Ratios below 1 mean the first-named arm used less.
 Intervals are 95%; p-values are one-sided and raw unless marked Holm. Rounds 4 and 5 compare randomized peers; the
@@ -88,6 +90,7 @@ other rows compare whole groups or whole systems.
 | 4 | Peers in flight, randomized in the group (stop tool) | 3 points | 133 peers | right 92.3% against 48.2%, +0.44 (0.32 to 0.57; p ≈ 9×10⁻⁹); time to end 0.71 (0.53–0.94; locked test p 0.109) | share right passed; time not |
 | 5 | Peers in flight, randomized in the group (no stop tool) | 2 points | 117 peers | right 96.0% against 58.2%, +0.38 (0.25 to 0.51; p = 1.6×10⁻⁶); time to end 0.35 (0.28–0.44; p = 5×10⁻⁶) | both passed |
 | 6 | Screen of new configurations, then a test like Round 5's | 9 tasks not run by Luna before | 14 points | 0 selected; 2 were needed | not tested |
+| 7 | Same, with Muse Ember as Actor and Writer | 39 tasks not run by Muse as Actor | 43 points | 1 selected; 2 were needed | not tested |
 | port | Our two variants against the ported RSIAgent | scheduler × low | 7 pairs | time 0.13, 0.11; tokens 0.38, 0.29; exams right 28/28, 25/28 against 19/28 | passed |
 | port | Same | sparql × max | 6 and 3 blocks | time 0.14, 0.17; tokens 0.32, 0.35; exams right 23/24, 23/24 against 12/12 | costs passed; exams read as fewer |
 
@@ -122,7 +125,11 @@ What we found:
 - **New configurations: not tested.** A screen with rules written down in advance took nine tasks not run by Luna
   before, in an order fixed by a seed, and tried 14 task-and-effort points. None passed. Most usable points were solved
   by every attempt or by none; environment and infrastructure faults, a group without a source, the gates (Checker
-  cost among them) and grading instability account for the rest. This describes the pool; it is not a rate.
+  cost among them) and grading instability account for the rest. This describes the pool; it is not a rate. A second
+  screen took the same rules to Muse Ember as Actor and Writer, with Haiku still the Checker, on 39 tasks Muse had not
+  run as Actor, and tried 43 points; it selected one, where two were needed. At low effort Muse solved most tasks
+  outright: in the 29 groups that passed all five gates, 4 of 80 peers were wrong without the note. Neither screen
+  says anything against the effect.
 - **In Round 1 the schedule saved time.** On three screened tasks, the asynchronous procedure with delivery in flight
   took 0.78 of the time of wave-synchronous practice, with no difference detected in successes or tokens (a contrast
   named in the plan, outside the primary test). The saving came with the schedule; delivery alone was not shown to
@@ -150,13 +157,17 @@ Our contributions are:
    models and Writer, so that schedule, delivery and the stop tool can be changed one at a time;
 2. a within-group randomization of the peers in flight, which measures delivery where it can act and detected an
    effect at the level of peers where whole-group tests in earlier rounds had detected none;
-3. six rounds with rules committed in advance and their exceptions documented, reported with their negative results,
-   including a screen for new configurations that selected none;
+3. seven rounds with rules committed in advance and their exceptions documented, reported with their negative results,
+   including two screens for new configurations, with two Actor models, that selected none and one;
 4. a system-level comparison with a ported RSIAgent, broken down by step.
 
 The scope is narrow. The positive result is a pooled effect over two configurations chosen after earlier results
 were seen (three with the stop tool), carried in the share right mainly by the development task, with one Actor
 model, one Checker model and one benchmark, and a note is reused only on the task it came from.
+
+Code, the rules locked before each round, the public records and the analyses are at
+https://github.com/kiraguriz/rsi-delivery-in-flight. Task tests, model conversations and the text of the notes are
+not included.
 
 ---
 
@@ -164,7 +175,7 @@ model, one Checker model and one benchmark, and a note is reused only on the tas
 
 - 摘要和表 1 第 4、5 行，“Peers that receive the note do better”“With the stop tool”：[F 线总结](../rsi_fline_result_v1_20261128/SUMMARY.zh-CN.md)“结论”“每个点”“收尾用的时间”和[补充 1](../rsi_fline_result_v1_20261128/SUMMARY_ADDENDUM_1.zh-CN.md)；[E 线总结](../rsi_eline_result_v1_20261127/SUMMARY.zh-CN.md)“结论”“每个点”和[补充 1](../rsi_eline_result_v1_20261127/SUMMARY_ADDENDUM_1.zh-CN.md)第 1 节（31 个刚补位的同伴；做到一半的 52/57 对 27/45，等权 +0.34，事后的描述）。
 - “Time here is bounded”：F 线补充 1 第 3 节（不送一边剩余时间 scheduler 82%、largest-eigenval 59% 来自做到时限的人）。
-- 表 1 第 1 行和“The schedule saves time”：[B 线总结](../rsi_bline_v2_result_v1_20261121/SUMMARY.zh-CN.md)；第 3 稿结果表 3、表 5。第 2 行：[C 线两道题合判](../rsi_cline_lste_result_v1_20261125/SUMMARY.zh-CN.md)“结论”。第 3 行：[D 线总结](../rsi_dline_result_v1_20261126/SUMMARY.zh-CN.md)“结论”。第 6 行：[G 线总结](../rsi_gline_result_v1_20261201/SUMMARY.zh-CN.md)和[补充 1](../rsi_gline_result_v1_20261201/SUMMARY_ADDENDUM_1.zh-CN.md)。移植版两行：第 3 稿第 7 节表 9。
+- 表 1 第 1 行和“The schedule saves time”：[B 线总结](../rsi_bline_v2_result_v1_20261121/SUMMARY.zh-CN.md)；第 3 稿结果表 3、表 5。第 2 行：[C 线两道题合判](../rsi_cline_lste_result_v1_20261125/SUMMARY.zh-CN.md)“结论”。第 3 行：[D 线总结](../rsi_dline_result_v1_20261126/SUMMARY.zh-CN.md)“结论”。第 6 行：[G 线总结](../rsi_gline_result_v1_20261201/SUMMARY.zh-CN.md)和[补充 1](../rsi_gline_result_v1_20261201/SUMMARY_ADDENDUM_1.zh-CN.md)。第 7 行和发现里 Round 7 的几句：[H 线总结](../rsi_hline_result_v1_20261204/SUMMARY.zh-CN.md)和[补充 1](../rsi_hline_result_v1_20261204/SUMMARY_ADDENDUM_1.zh-CN.md)（29 组、80 人、错 4 人；“不说明 Muse 上没有这个效应”照补充 1 第 4 节）。移植版两行：第 3 稿第 7 节表 9。
 - “about three per group”：F 线整组表（落板时平均在途 2.85、3 人），E 线补充 1 第 2 节（chess-best-move 3.7 人）。“standard deviation of about 2.9 … some 200 pairs”：D 线总结（配对差的标准差约 2.9 次，测出半次约要 200 对）。
 - “Most points were either solved by every attempt or by none”：G 线补充 1 第 3 节。
 - DeLM、AgentRadio 的说法照第 3 稿（11/24 对着原文核过），最后一句改成这一稿的结论。
@@ -179,3 +190,7 @@ model, one Checker model and one benchmark, and a note is reused only on the tas
 
 核对后改的（12/02）：Neon、Astra 各做了一次只读核对，Claude 逐条对着原始文件核过再改；逐条的意见、核对结果和改在哪里见 [REVIEW_CHECK.zh-CN.md](REVIEW_CHECK.zh-CN.md)，两份原报告在 [review_20261202/](review_20261202/)。
 这一节改的主要是：Round 4、5（不是“最后两轮”）；“分到送达”；摘要补齐主句的限定；规则锁定按实际批次写、例外照列；排法和移植版差距的归因各收窄一步；表 1 改成“各轮主要判断”、注明 p 的口径。
+
+题目（12/02）：用户说“题目你想一个，署名我看看情况”。Claude 定了现在的题目，原来的工作题目和另一个候选不再用，理由见 [REVIEW_NOTES](REVIEW_NOTES.zh-CN.md) 第 2 条。署名还没定。
+
+H 线写进来（12/04，用户：“好，写进去吧”）：主句那一段原文不动，摘要在它后面加一句 Round 7（1/43）；“六轮”改成“七轮”；锁定和例外各加 Round 7；表 1 加第 7 行；“New configurations: not tested”加 Round 7 的几句；贡献第 3 条改成两次筛查。口径照 H 线补充 1 第 4 节：不写“Muse 上没有效应”“适合的题很少”，也不把 1/43 当比例。

@@ -1,0 +1,35 @@
+{
+  "task": "headless-terminal",
+  "short": "hterm",
+  "checks": {
+    "disk": {
+      "status": "pass",
+      "reason": "Docker 磁盘",
+      "free_bytes": 120372051968,
+      "seconds": 0.15059845801442862
+    },
+    "workdir": {
+      "status": "pass",
+      "reason": "/app"
+    },
+    "reverse": {
+      "status": "pass",
+      "reason": "两次均为零",
+      "attempts": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "seconds": 14.64145474997349
+    },
+    "clone": {
+      "status": "pass",
+      "reason": "克隆和清理完成",
+      "seconds": 1.3220332919154316
+    }
+  },
+  "status": "pass",
+  "lock_sha256": "67fbf64912840c1bad2863b178f52f21b9196e842e2cc4a660c169e16e1ce078",
+  "image_sha256": "de01d789981d71f943a6321e13e461cfe4036745f3656357edd9b79a9ee9f17b"
+}

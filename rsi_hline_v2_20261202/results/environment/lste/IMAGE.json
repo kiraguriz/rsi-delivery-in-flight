@@ -1,0 +1,10 @@
+{
+  "task": "large-scale-text-editing",
+  "ref": "alexgshaw/large-scale-text-editing:20251031",
+  "id": "sha256:719adca3f1388220546ce6a155eee56eff3c4fe318183100320606a210f6b59c",
+  "digests": [
+    "alexgshaw/large-scale-text-editing@sha256:719adca3f1388220546ce6a155eee56eff3c4fe318183100320606a210f6b59c"
+  ],
+  "bytes": 73316987,
+  "seconds": 0.5044317080173641
+}

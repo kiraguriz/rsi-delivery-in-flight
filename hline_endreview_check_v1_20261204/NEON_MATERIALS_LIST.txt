@@ -1,0 +1,21 @@
+===== CONTEXT.zh-CN.md =====
+===== SUMMARY_H.zh-CN.md =====
+===== RESEARCH_RULES.zh-CN.md =====
+===== PROGRESS_H.zh-CN.md =====
+===== DESIGN_H.zh-CN.md =====
+===== pkg/FIX_SCREEN_1.zh-CN.md =====
+===== pkg/FIX_SCREEN_2.zh-CN.md =====
+===== pkg/FIX_SCREEN_3.zh-CN.md =====
+===== pkg/SCREEN_RULINGS.json =====
+===== pkg/DELIVERY_REPORT.zh-CN.md =====
+===== selection_compact（由 pkg/results/SELECTION.json 压缩，Claude 生成）=====
+===== screen-driver.log（只保留判定行、开停行和报错的最后一行，Claude 摘）=====
+===== pkg/screen.py =====
+===== pkg/judgment.py（第 1–70 行）=====
+===== context/F_SUMMARY.zh-CN.md =====
+===== context/F_ADDENDUM_1.zh-CN.md =====
+===== context/G_SUMMARY.zh-CN.md =====
+===== context/G_ADDENDUM_1.zh-CN.md =====
+===== context/G_ENDREVIEW_CHECK.zh-CN.md =====
+===== context/H_TRIAL_SUMMARY.zh-CN.md =====
+===== context/H_PKG_REVIEW_CHECK.zh-CN.md =====

@@ -1,0 +1,12 @@
+{
+  "task": "build-cython-ext",
+  "removed": [
+    {
+      "ref": "alexgshaw/build-cython-ext:20251031",
+      "id": "sha256:3612a38fadb89a96f74a1a951fb0b0af734198fd160571eeaba6401593234594",
+      "task": "build-cython-ext",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

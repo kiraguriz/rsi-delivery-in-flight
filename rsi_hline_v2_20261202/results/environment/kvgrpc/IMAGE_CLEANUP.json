@@ -1,0 +1,12 @@
+{
+  "task": "kv-store-grpc",
+  "removed": [
+    {
+      "ref": "alexgshaw/kv-store-grpc:20251031",
+      "id": "sha256:3399400800dcb207634daa42bc1b052e831e285cc9d221eea66c47bc0fc79791",
+      "task": "kv-store-grpc",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

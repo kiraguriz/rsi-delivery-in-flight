@@ -1,0 +1,12 @@
+{
+  "task": "make-doom-for-mips",
+  "removed": [
+    {
+      "ref": "alexgshaw/make-doom-for-mips:20251031",
+      "id": "sha256:80a9459f1b94b692ea8346f68e6b864f6c4d984fbdf6ffd68ad332308300c2ec",
+      "task": "make-doom-for-mips",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

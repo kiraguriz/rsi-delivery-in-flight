@@ -1,0 +1,10 @@
+{
+  "task": "regex-log",
+  "ref": "alexgshaw/regex-log:20251031",
+  "id": "sha256:90101b2e815323a8da20528a1439bebc407eb9761c9c68a3d557730856c878e9",
+  "digests": [
+    "alexgshaw/regex-log@sha256:90101b2e815323a8da20528a1439bebc407eb9761c9c68a3d557730856c878e9"
+  ],
+  "bytes": 29725514,
+  "seconds": 0.4659986251499504
+}

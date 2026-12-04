@@ -1,0 +1,10 @@
+{
+  "task": "pytorch-model-cli",
+  "ref": "alexgshaw/pytorch-model-cli:20251031",
+  "id": "sha256:c996884b5fb5fb2c0c07d67da2c4f974f271f07234ed28e1a868240375c57a67",
+  "digests": [
+    "alexgshaw/pytorch-model-cli@sha256:c996884b5fb5fb2c0c07d67da2c4f974f271f07234ed28e1a868240375c57a67"
+  ],
+  "bytes": 44349611,
+  "seconds": 0.4774452089332044
+}

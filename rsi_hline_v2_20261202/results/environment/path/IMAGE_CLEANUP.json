@@ -1,0 +1,12 @@
+{
+  "task": "path-tracing",
+  "removed": [
+    {
+      "ref": "alexgshaw/path-tracing:20251031",
+      "id": "sha256:4b44725102cd627dfa895191a5a30d16dae3c5623bb43da6459f79135db6b482",
+      "task": "path-tracing",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

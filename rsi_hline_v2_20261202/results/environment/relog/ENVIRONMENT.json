@@ -1,0 +1,35 @@
+{
+  "task": "regex-log",
+  "short": "relog",
+  "checks": {
+    "disk": {
+      "status": "pass",
+      "reason": "Docker 磁盘",
+      "free_bytes": 128740904960,
+      "seconds": 0.140719624934718
+    },
+    "workdir": {
+      "status": "pass",
+      "reason": "/app"
+    },
+    "reverse": {
+      "status": "pass",
+      "reason": "两次均为零",
+      "attempts": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "seconds": 34.785836916882545
+    },
+    "clone": {
+      "status": "pass",
+      "reason": "克隆和清理完成",
+      "seconds": 1.8522537080571055
+    }
+  },
+  "status": "pass",
+  "lock_sha256": "67fbf64912840c1bad2863b178f52f21b9196e842e2cc4a660c169e16e1ce078",
+  "image_sha256": "af10bee4ad83ee9f4ad4f42b9ccc1335569a547a85317d15b3da0faa64ab9faf"
+}

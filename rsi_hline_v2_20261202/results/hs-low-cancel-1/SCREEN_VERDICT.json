@@ -1,0 +1,63 @@
+{
+  "cell": "hs-low-cancel-1",
+  "category": "clean",
+  "reasons": [],
+  "gates": [
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "passed": true,
+  "in_flight": 3,
+  "registered_in_flight": 3,
+  "wrong_in_flight": 0,
+  "source_first": 1,
+  "stable": true,
+  "haiku_usd": 0.16663449500000008,
+  "process_haiku_usd": 0.16811214500000007,
+  "seconds": 1493.368280172348,
+  "first_correct": 7,
+  "started_positions": [
+    "b01-sh-a1",
+    "b01-sh-a2",
+    "b01-sh-a3",
+    "b01-sh-a4",
+    "b01-sh-a5",
+    "b01-sh-a6",
+    "b01-sh-a7",
+    "b01-sh-a8"
+  ],
+  "missing_first": [],
+  "missing_second": [],
+  "group_cost_usd": 0.3321933309999999,
+  "process_costs": {
+    "rsi-hline2-hs-low-cancel-1-1": {
+      "muse": {
+        "requests": 137,
+        "count_requests": 0,
+        "tokens": 2374932,
+        "tokens_upper": 2374932,
+        "booked_tokens": 2374932,
+        "usd": 0.165635136,
+        "unknown": 0,
+        "resent": 0
+      },
+      "haiku": {
+        "requests": 198,
+        "count_requests": 99,
+        "tokens": 3079770,
+        "tokens_upper": 3079770,
+        "booked_tokens": 3079770,
+        "usd": 0.16811214500000007,
+        "unknown": 0,
+        "resent": 0
+      }
+    }
+  },
+  "status": "pending",
+  "second_pass": "stop",
+  "reason": "待第二个有效组",
+  "public_sha256": "855b7c1e3d9a9eaf73d2b196505dc0424336dad9f469654bec058eff8abeaae5"
+}

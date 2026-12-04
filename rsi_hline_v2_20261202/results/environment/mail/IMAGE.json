@@ -1,0 +1,10 @@
+{
+  "task": "mailman",
+  "ref": "alexgshaw/mailman:20251031",
+  "id": "sha256:04fac73db7e2b4f49d43f09fbc2266a94d70131f07efa1393d370abc059f4094",
+  "digests": [
+    "alexgshaw/mailman@sha256:04fac73db7e2b4f49d43f09fbc2266a94d70131f07efa1393d370abc059f4094"
+  ],
+  "bytes": 161827504,
+  "seconds": 0.4726618751883507
+}

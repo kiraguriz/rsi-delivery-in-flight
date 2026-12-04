@@ -1,0 +1,12 @@
+{
+  "task": "custom-memory-heap-crash",
+  "removed": [
+    {
+      "ref": "alexgshaw/custom-memory-heap-crash:20251031",
+      "id": "sha256:1895d7d6240d5fb2ec774d6bfdd1057d170f8d199c15c582e4585d3c63802557",
+      "task": "custom-memory-heap-crash",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

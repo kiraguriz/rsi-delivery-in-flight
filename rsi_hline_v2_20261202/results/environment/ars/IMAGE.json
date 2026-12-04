@@ -1,0 +1,10 @@
+{
+  "task": "adaptive-rejection-sampler",
+  "ref": "alexgshaw/adaptive-rejection-sampler:20251031",
+  "id": "sha256:985bed39e8448bc95f138b5f766b59003a95c4be171c96af8e76448338f3dd8f",
+  "digests": [
+    "alexgshaw/adaptive-rejection-sampler@sha256:985bed39e8448bc95f138b5f766b59003a95c4be171c96af8e76448338f3dd8f"
+  ],
+  "bytes": 29731756,
+  "seconds": 0.5039106658659875
+}

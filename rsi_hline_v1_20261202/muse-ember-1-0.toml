@@ -1,0 +1,61 @@
+# Muse Ember as a Checker. No live run is authorized by this file.
+schema = "research-muse/1"
+checked = "2026-11-18"
+base_url = "https://api.meta.ai/v1"
+# The anthropic-version header the Messages endpoint was probed and validated with.
+api_version = "2023-06-01"
+model = "muse-ember-1.0"
+effort = "high"
+service_tier = "standard_only"
+# The same envelope as the Haiku profile, so a Checker's requests and reservations keep their shape. The model itself
+# allows 1,048,576 tokens of context and 524,288 of output.
+max_output_tokens = 128000
+context_window = 1000000
+input_hard_cap = 872000
+# Messages format (the Haiku client's), not Responses. No temperature/top_p/top_k/seed.
+sources = [
+  "https://dev.meta.ai/docs/overview",
+  "https://dev.meta.ai/docs/models",
+  "https://dev.meta.ai/docs/muse-ember",
+  "https://dev.meta.ai/docs/pricing-rate-limits",
+  "https://dev.meta.ai/docs/reasoning",
+]
+
+[key]
+# Not the provider's generic MODEL_API_KEY: a key exported for something else must never be sent here.
+env = "MUSE_API_KEY"
+file = "~/.config/research-muse/api-key"
+
+[transport]
+timeout_seconds = 3600
+idle_seconds = 900
+retry_attempts = 5
+retry_initial_seconds = 30
+retry_max_seconds = 60
+# Only an explicit HTTP 429 rate limit is retried. No replay after ambiguous delivery.
+
+[budget]
+# The user's cap for Muse, 2026-11-18: "muse 上限定 140". A local ledger, not a live balance query.
+ceiling_usd = 140.0
+ledger_file = "/Volumes/Apple/ResearchRuntime/muse-platform-v1/usage.sqlite3"
+max_inflight = 8
+max_inflight_per_line = 5
+
+[prices]
+per_tokens = 1000000
+# A request with more than 200,000 input tokens is billed at the long rates for all its tokens.
+long_context_above = 200000
+
+[prices.short]
+input = 0.10
+output = 0.50
+cache_read = 0.004
+# The price page lists no cache-write price and no reply has reported written tokens; if one does, it is billed as
+# plain input.
+cache_write = 0.10
+
+[prices.long]
+input = 0.30
+output = 1.50
+cache_read = 0.012
+cache_write = 0.30

@@ -1,0 +1,10 @@
+{
+  "task": "mteb-retrieve",
+  "ref": "alexgshaw/mteb-retrieve:20251031",
+  "id": "sha256:99dd676a21fd3124b7b8164cd93e8f0c51f1fdab2f84a831c61049eff78d063d",
+  "digests": [
+    "alexgshaw/mteb-retrieve@sha256:99dd676a21fd3124b7b8164cd93e8f0c51f1fdab2f84a831c61049eff78d063d"
+  ],
+  "bytes": 8810536725,
+  "seconds": 121.2114918329753
+}

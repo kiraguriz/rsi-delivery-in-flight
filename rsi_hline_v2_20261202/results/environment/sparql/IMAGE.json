@@ -1,0 +1,10 @@
+{
+  "task": "sparql-university",
+  "ref": "alexgshaw/sparql-university:20251031",
+  "id": "sha256:92fa4304e51167f9fb4466144eba33ef9272a7df0ac1cab9fc3986bccd1ab708",
+  "digests": [
+    "alexgshaw/sparql-university@sha256:92fa4304e51167f9fb4466144eba33ef9272a7df0ac1cab9fc3986bccd1ab708"
+  ],
+  "bytes": 29727705,
+  "seconds": 0.5120348338969052
+}

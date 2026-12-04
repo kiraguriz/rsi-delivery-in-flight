@@ -1,0 +1,12 @@
+{
+  "epoch": 1796282946.093951,
+  "public_sha256": "4f729ba16a8de66ebb96079bcf0cfdbd52c445a44f58dc21ad40b064c5e19a0e",
+  "category": "infra",
+  "reasons": [
+    "Claude ruling (SCREEN_RULINGS.json)",
+    "function argument array does not match the schema",
+    "missing GROUP.json",
+    "missing or failed delivery audit"
+  ],
+  "ruling_sha256": "f15636b8b58064790ef89549e86e8844e39525d9f80c6451b006b8f789cd258f"
+}

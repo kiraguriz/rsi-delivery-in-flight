@@ -1,0 +1,10 @@
+{
+  "task": "configure-git-webserver",
+  "ref": "alexgshaw/configure-git-webserver:20251031",
+  "id": "sha256:9e48389b917fd4650dda1f64406bd7198bbf20dc1c6b0e5c4d81a3c16369f88c",
+  "digests": [
+    "alexgshaw/configure-git-webserver@sha256:9e48389b917fd4650dda1f64406bd7198bbf20dc1c6b0e5c4d81a3c16369f88c"
+  ],
+  "bytes": 72341286,
+  "seconds": 0.4863100410439074
+}

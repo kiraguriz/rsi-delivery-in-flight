@@ -1,0 +1,10 @@
+{
+  "task": "query-optimize",
+  "ref": "alexgshaw/query-optimize:20251031",
+  "id": "sha256:28de7da87004eab5b29bd5eaf1823579bc5b73ccea4b80349a5623185770da14",
+  "digests": [
+    "alexgshaw/query-optimize@sha256:28de7da87004eab5b29bd5eaf1823579bc5b73ccea4b80349a5623185770da14"
+  ],
+  "bytes": 120494963,
+  "seconds": 0.4731797920539975
+}

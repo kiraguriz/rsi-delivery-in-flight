@@ -1,0 +1,10 @@
+{
+  "task": "build-cython-ext",
+  "ref": "alexgshaw/build-cython-ext:20251031",
+  "id": "sha256:3612a38fadb89a96f74a1a951fb0b0af734198fd160571eeaba6401593234594",
+  "digests": [
+    "alexgshaw/build-cython-ext@sha256:3612a38fadb89a96f74a1a951fb0b0af734198fd160571eeaba6401593234594"
+  ],
+  "bytes": 303222492,
+  "seconds": 0.48596995905973017
+}

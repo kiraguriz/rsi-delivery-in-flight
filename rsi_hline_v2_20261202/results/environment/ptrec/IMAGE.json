@@ -1,0 +1,10 @@
+{
+  "task": "pytorch-model-recovery",
+  "ref": "alexgshaw/pytorch-model-recovery:20251031",
+  "id": "sha256:83efba8d1a163dfe62694789e271ed55010509b6deabbf2d7d6472b40ca8d69a",
+  "digests": [
+    "alexgshaw/pytorch-model-recovery@sha256:83efba8d1a163dfe62694789e271ed55010509b6deabbf2d7d6472b40ca8d69a"
+  ],
+  "bytes": 6103400993,
+  "seconds": 0.4632997920271009
+}

@@ -1,0 +1,12 @@
+{
+  "task": "modernize-scientific-stack",
+  "removed": [
+    {
+      "ref": "alexgshaw/modernize-scientific-stack:20251031",
+      "id": "sha256:64e69cee13bf6b0b9016e735b51891bce996a60f1e2d1a005bf12c949e221d71",
+      "task": "modernize-scientific-stack",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

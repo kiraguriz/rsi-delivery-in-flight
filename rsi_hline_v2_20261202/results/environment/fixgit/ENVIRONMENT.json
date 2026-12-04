@@ -1,0 +1,35 @@
+{
+  "task": "fix-git",
+  "short": "fixgit",
+  "checks": {
+    "disk": {
+      "status": "pass",
+      "reason": "Docker 磁盘",
+      "free_bytes": 124161196032,
+      "seconds": 0.1388726660516113
+    },
+    "workdir": {
+      "status": "pass",
+      "reason": "/app/personal-site"
+    },
+    "reverse": {
+      "status": "pass",
+      "reason": "两次均为零",
+      "attempts": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "seconds": 14.334155332995579
+    },
+    "clone": {
+      "status": "pass",
+      "reason": "克隆和清理完成",
+      "seconds": 3.961325333220884
+    }
+  },
+  "status": "pass",
+  "lock_sha256": "67fbf64912840c1bad2863b178f52f21b9196e842e2cc4a660c169e16e1ce078",
+  "image_sha256": "56cf518c6e86d59325c55bc74547036ce771163e1ad6cedc5f66a163f468822c"
+}

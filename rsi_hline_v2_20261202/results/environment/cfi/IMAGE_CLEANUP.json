@@ -1,0 +1,12 @@
+{
+  "task": "code-from-image",
+  "removed": [
+    {
+      "ref": "alexgshaw/code-from-image:20251031",
+      "id": "sha256:2be9cdb746ed18c1b2b1404032efae0b2235a1b8fc479ef17730c95409d89f76",
+      "task": "code-from-image",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

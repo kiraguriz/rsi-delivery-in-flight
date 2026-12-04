@@ -1,0 +1,12 @@
+{
+  "task": "pytorch-model-cli",
+  "removed": [
+    {
+      "ref": "alexgshaw/pytorch-model-cli:20251031",
+      "id": "sha256:c996884b5fb5fb2c0c07d67da2c4f974f271f07234ed28e1a868240375c57a67",
+      "task": "pytorch-model-cli",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

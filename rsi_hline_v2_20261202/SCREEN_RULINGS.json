@@ -1,0 +1,40 @@
+{
+  "schema": "rsi-hline/2-screen-rulings",
+  "rulings": [
+    {
+      "cell": "hs-low-kvgrpc-1",
+      "category": "infra",
+      "epoch": 1796261593.038534,
+      "scene_sha256": "1b37296d8acf891479211eee4b14eabd358e888713a8a9206bf84173c8d20691",
+      "stop": "exec: <urlopen error [Errno 111] Connection refused>（2026-12-02 19:25:42 CST，段里第 1 组还在跑，GROUP.json 没写）",
+      "reason": "停下这一段的是我们自己的代码，不是题，也不是机器。检查员按规矩用 rsi-probe 去看执行者容器里的服务（镜像里没有 curl，改用固定的 python3 探测），服务没在监听，探测程序照实输出“Connection refused”、退出码 7，这是检查员该看到的观察。可锁定前第一轮修改（f2dd5354f）给 Docker 外壳加的判断会读所有 docker 调用的 stderr，连不检查退出码的 exec 也读，把程序自己的这句话当成 Docker 守护进程连不上，抛出基础设施错误，整段停下。同一条路也管执行者和检查员自己跑的命令。当时虚拟机正常：docker exec 执行了探测并带回程序的退出码，内存看守 ok、虚拟机可用 7,358 MiB，两本账本没有没结的请求。所以判 infra（按规则顶替一次）。代码按最小改动修了：不检查退出码的 exec 只认 Docker 客户端自己的“连不上守护进程”，其余照旧；测试 test_program_stderr_is_not_a_docker_fault、test_failed_service_probe_returns_its_observation 改前失败、改后通过，全部离线测试 324 项通过。判定写在读分之前（这一组没有读过分）。"
+    },
+    {
+      "cell": "hs-low-mteb-1",
+      "category": "task",
+      "epoch": 1796275105.1336231,
+      "scene_sha256": "16bf37abab13c4d5065185b0833d3a7b4089d22a1d7ffb3d4c6c922ad1fde617",
+      "stop": "Pressure pause exceeded 120 seconds（2026-12-02 23:14:13 CST；内存看守 05:07:43 UTC 进入 hard，原因 sustained_admission_swap_pause_120s；8 个位置都已开始，GROUP.json 没写）",
+      "reason": "停下这一段的是内存看守：主机换页（swap IO 最高 141 MiB/s，主机压力 warning）让准入连续暂停超过 120 秒，进 hard 后等在途位置收尾停下。程序的归属只看虚拟机里的压力和各容器的内存，没把它记到这一组的容器上，所以判不出。题这一边：这一组的容器把虚拟机内存几乎占满，页缓存最高 7,169 MiB、匿名内存最高 2,545 MiB、MemFree 最低 114 MiB；本筛查里没出事的组页缓存不超过 1.7 GiB、匿名内存不超过 0.5 GiB，只有 gcode、cfi-2 这类同样把页缓存填满的组也出现了主机换页。虚拟机内存被填满，它在主机上就占满 8 GiB。主机这一边：这一组开始时主机交换区已用 7.8 GiB（筛查开始时 5.4 GiB），主机上另开着别的应用。两边都有份，属于设计“故障”一节的混合故障，一律不顶替；G 线 hf-model-inference × none 被内存看守硬停也是这样判的。所以判 task：这一组算这道题的坏组，不顶替，这个候选点没入选、不进第二遍。判定写在读分之前（这一组没有读过分），附现场哈希。"
+    },
+    {
+      "cell": "hs-low-gitweb-1",
+      "category": "infra",
+      "epoch": 1796282859.5989382,
+      "scene_sha256": "f717719384b47f0afa3db09e1ee0c22062ef872b7c09de7baf0a0cae12bcacbe",
+      "stop": "function argument array does not match the schema（ToolProtocolError，2026-12-03 01:19:05 CST；8 个位置都已开始，GROUP.json 没写）",
+      "reason": "停下这一段的是我们的解码器对 Muse 一种回复的处理，不是题，也不是机器。第 8 个位置（b01-sh-a8）第 6 笔 Muse 回复（HTTP 200、tool_use、用量已记账）调用了 done，但把本该是数组的 checks 写成了一段 JSON 字符串。我们给的工具表带 strict，Muse 并不照它约束输出；解码器按格式校验报 ToolProtocolError，这句报错不在“只结束那一次尝试”的已知结局里，整段就停了。设计第 3 条对 Muse 自己的毛病是记已知结局、照样评分；这一种在试跑和筛查前 19 组里没出现过，所以没编进去。修复（FIX_SCREEN_2.zh-CN.md）把三句“参数和格式对不上”的报错算作已知结局 muse_tool_protocol：只结束那一次尝试、照样评分，回复不执行、不重发；解码器别的报错照旧停下整段。没有题或机器的证据：这一段内存看守一直是 ok（停时虚拟机可用 7,455 MiB），没有 Docker 报错；其余 7 个位置都按已有规则走到结局（6 个评了分，其中 1 个是 Muse 回复不完整；1 个检查员请求在 HTTP 200 后流里报 overloaded、记未知）。照 FIX_SCREEN_1 的先例判 infra，按规则顶替一次。判定早于读分，这一组的分没有读过。"
+    },
+    {
+      "cell": "hs-low-caffe-1",
+      "category": "infra",
+      "epoch": 1796285013.644541,
+      "scene_sha256": "c14a30c9412d4e900c0efa08e5a34ae5af8972d65c0718502b2edaa2f8c4a777",
+      "stop": "Docker operation failed: image: Error response from daemon: No such image: sha256:9e48389b…（2026-12-03 01:56:00 CST；预检和反查都过了，组没开始，没有发模型请求）",
+      "reason": "停下这一段的是我们自己的镜像清理，不是题，也不是机器。每段开头的技术检查按 ID 固定用镜像 sha256:9e48389b…（opus_live_round 的 IMAGE，注释写的是 scheduler，实际内容就是 alexgshaw/configure-git-webserver:20251031 那一份）。configure-git-webserver 两组都没入选，程序按规则删它的镜像；清理只按名字比对保护名单、不比 ID，这个名字又是那份镜像在虚拟机里唯一的名字，于是技术检查要的镜像被一起删了。caffe-cifar-10 第 1 段的预检、反查都过了（题目镜像 sha256:5b54d6e8… 在），到技术检查这一步找不到镜像，整段停下；这一组没有开始，没有发出任何模型请求。修复（FIX_SCREEN_3.zh-CN.md）让清理也按 ID 比对，技术检查的镜像和还要用的候选镜像同 ID 的都保留；镜像已按 gitweb 记录里的摘要拉回同一个 ID，另打本地标签 rsi-technical-marker:9e48389b（TECHNICAL_IMAGE_RESTORE.json）。照 FIX_SCREEN_1 的先例判 infra，按规则顶替一次。判定早于读分，这一组没有分。"
+    }
+  ],
+  "written": "2026-12-02",
+  "by": "Claude",
+  "rule": "设计“故障”一节：程序的规则判不出单一起因的组，驱动停下、保留现场，由 Claude 看。这里只记 Claude 对这样的组下的判定；程序只在原有规则判不出时才用它，不覆盖程序自己能判的组。判定只能是“task”（题自己的问题，不顶替）或“infra”（基础设施，可按规则顶替）。"
+}

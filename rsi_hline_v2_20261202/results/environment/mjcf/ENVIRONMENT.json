@@ -1,0 +1,35 @@
+{
+  "task": "tune-mjcf",
+  "short": "mjcf",
+  "checks": {
+    "disk": {
+      "status": "pass",
+      "reason": "Docker 磁盘",
+      "free_bytes": 123204272128,
+      "seconds": 0.20394187490455806
+    },
+    "workdir": {
+      "status": "pass",
+      "reason": "/app"
+    },
+    "reverse": {
+      "status": "pass",
+      "reason": "两次均为零",
+      "attempts": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "seconds": 17.26920475019142
+    },
+    "clone": {
+      "status": "pass",
+      "reason": "克隆和清理完成",
+      "seconds": 2.3369675409048796
+    }
+  },
+  "status": "pass",
+  "lock_sha256": "67fbf64912840c1bad2863b178f52f21b9196e842e2cc4a660c169e16e1ce078",
+  "image_sha256": "ffcb51fe78d58b99b5dd447a840620cd956533c1f15396f216687ea3df54d7c4"
+}

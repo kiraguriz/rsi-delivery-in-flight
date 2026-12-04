@@ -1,0 +1,1709 @@
+{
+  "vm_start": [
+    "/opt/homebrew/bin/colima",
+    "start",
+    "--profile",
+    "tb2",
+    "--cpu",
+    "8",
+    "--memory",
+    "8"
+  ],
+  "vm_stop": [
+    "/opt/homebrew/bin/colima",
+    "stop",
+    "--profile",
+    "tb2"
+  ],
+  "pull": [
+    "pull",
+    "--platform",
+    "linux/amd64",
+    "<ref>"
+  ],
+  "clone_api": "vm.make_verifier_executor(vm, hide_actor_memory=True)",
+  "clone_cleanup": "find /tmp -mindepth 1 -maxdepth 1 -exec rm -rf -- {} +",
+  "reverse_api": "rsi_bline_v1_20261114.preflight.reverse_one",
+  "head_args": [
+    "-o",
+    "/dev/null",
+    "-w",
+    "%{http_code}"
+  ],
+  "container_limits": [
+    "--cpus=1",
+    "--memory=2g",
+    "--platform",
+    "linux/amd64"
+  ],
+  "model_configs": {
+    "muse-ember-1-0.toml": "bf3df87ca78480a6abf61d49dd84810c26a1ec45bddd660cbc582ee9f9b260f6",
+    "haiku-5-5.toml": "865bb36c788b30963b6ecb71849b25a79b352d9a07fefa3e82429c64bde47472"
+  },
+  "group_limits": {
+    "usd": {
+      "muse": 8.0,
+      "haiku": 5.0
+    },
+    "tokens": 100000000,
+    "requests": 6250
+  },
+  "ledger_hard_caps": {
+    "muse": 140.0,
+    "haiku": 185.0
+  },
+  "local_count": {
+    "threshold": "cached final UTF-8 JSON bytes <= min(input_hard_cap, context_window-output_cap)//2",
+    "block_types": [
+      "redacted_thinking",
+      "text",
+      "thinking",
+      "tool_result",
+      "tool_use"
+    ]
+  },
+  "wait_seconds": 60,
+  "preflight_restarts": 2,
+  "formal_caps": {
+    "muse_usd": 20.0,
+    "haiku_usd_by_blocks": {
+      "20": 14.0,
+      "24": 16.0
+    },
+    "unknown_positions_max": 24
+  },
+  "workdir_rule": "last stage WORKDIR, resolving relative paths; /app or a descendant",
+  "formal_split_seeds": [
+    2026120251,
+    2026120252,
+    2026120253
+  ],
+  "formal_judgment": {
+    "unit": "Peers in clean groups, excluding end_epoch <= ready_epoch before counting either arm.",
+    "assignment": "Uniform within each group conditional on its observed arm counts for this endpoint.",
+    "correct": "Equal-cell mean of pooled deliver minus withhold success proportions. Exact upper tail by hypergeometric convolution. Judge max(complete-case p, worst-fill p). Report best fill.",
+    "time": "Equal-cell mean log ratio of arithmetic mean remaining seconds (deliver / withhold). Lower tail, plus one.",
+    "time_worst": "For deliver peers ending on an unknown request, use max(observed remaining, start + task limit - ready). Keep observed times for withhold. Same permutations. Judge the larger directional p.",
+    "unavailable": "Enough eligible peers but undefined statistic: unavailable, Holm p=1, never a failure.",
+    "time_draws": 200000,
+    "time_seed": 2026120262,
+    "cell_time_seeds": [
+      2026120271,
+      2026120272,
+      2026120273
+    ],
+    "tolerance": 1e-12,
+    "ci_draws": 10000,
+    "score_seed": 2026120263,
+    "ci_time_seed": 2026120264,
+    "ci_max_attempts": 200000,
+    "interval": "Percentile 95%, resample groups with observations on this endpoint by cell with replacement. Discard draws with an empty arm. No interval for a missing arm or insufficient valid draws.",
+    "minimum_two_arm_groups": 6,
+    "minimum_per_arm": 10,
+    "holm": [
+      0.025,
+      0.05
+    ],
+    "max_bad_per_cell": 3,
+    "minimum_configurations": 2,
+    "decision": "Count all eligible peers before omitting missing grades. Exclude units with more than three bad groups or no start. Use only endpoint-eligible units for effects, intervals and randomization. Fewer than two remaining units: incomplete. Fewer than two eligible units: short. Apply direction before Holm. Repeat both endpoints and Holm for second grades."
+  },
+  "screen_rules": "Clean group, at most one confirmed unknown with both grades missing, all other grades paired and identical. Note, >=2 eligible peers, correct source, leg Haiku <=0.55, group seconds <=2*limit+600. Two passes and >=2 wrong peers. One infrastructure replacement per task. Shift only if gates 1 and 4 passed and zero successes: medium.",
+  "schema": "rsi-hline/2-screen-lock",
+  "commit": "69671fbaac6d67a7ef0dfec016cc38a64ef7a77c",
+  "tasks": [
+    {
+      "task": "query-optimize",
+      "short": "qopt",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "a3bc1e5f6a8a3ff3d89c8d5c80c25a38c8a1e55d"
+        ],
+        "environment/task-deps/my-sql-query.sql": [
+          "100644",
+          "43f4dabe1e65ec9b89c993e378ea975a70fc1f5b"
+        ],
+        "instruction.md": [
+          "100644",
+          "0cda77677f90bba165f4bc0bae2a1a3d44f57a1d"
+        ],
+        "task.toml": [
+          "100644",
+          "06e09cdefe54595b141e888613aa3236e7ea8610"
+        ],
+        "tests/golden.sql": [
+          "100644",
+          "b656aec4a4626c444ce7a651d00cc7c0c1eff3da"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "e445e276070cea0720e35760cd7e89bfb8023afc"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "d25a6de62832a1732c2d3aee10fb0308df1bef5f9aba5234f7a04ceb7442a91d",
+      "image": "alexgshaw/query-optimize:20251031",
+      "dockerfile_sha256": "064818771f200e0517d22068f87229a7a95d0a82b0778c84ca7203bf1926a0b8"
+    },
+    {
+      "task": "nginx-request-logging",
+      "short": "nginx",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "3dbcfc5e4610a296e14f9c0b431c0d32cd7833ec"
+        ],
+        "instruction.md": [
+          "100644",
+          "083b261c1bde2d770088f4656d478abb4767543d"
+        ],
+        "task.toml": [
+          "100644",
+          "f2befa6f1178d9482e862510f1cd9de44ba84846"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "4bf3d6bc3b076c157822111f516a9a5493730708"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "d0e421f7e91d997d8c64fe24c7938b2ad25f49c9"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "26a7ac98aced6107f147206790ada77bbf8ed3c25fb360cf323d5fc6889edf99",
+      "image": "alexgshaw/nginx-request-logging:20251031",
+      "dockerfile_sha256": "43003466d89ab83484a3fa618e35b58cdb74a002b1e8716ef30f12b3ac8302d8"
+    },
+    {
+      "task": "headless-terminal",
+      "short": "hterm",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "354e17c10e0e341e9dd0f0dba32756835c3dacd9"
+        ],
+        "environment/base_terminal.py": [
+          "100644",
+          "d0696f4d9cf2f85b8d759bfea88f8d0a9427a94b"
+        ],
+        "instruction.md": [
+          "100644",
+          "e78b870751a77d8edd985337e91e82e886be507e"
+        ],
+        "task.toml": [
+          "100644",
+          "4eb8e3f3dfaae41905c326557520ada6088791e8"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "64d358a67f2dd6b2dd691913dcf6742bd6840d10"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "6fac1d1ea28ed7b233dc552fd57518ba4292efec"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "004ac3efa98dd4c564f3888fe199962772d23de405c96ec9232c1eab1a2089e8",
+      "image": "alexgshaw/headless-terminal:20251031",
+      "dockerfile_sha256": "c17679907b17671ab6e363aebaa26464dac2d3d0cfd5680cb0bbe6160af17481"
+    },
+    {
+      "task": "make-mips-interpreter",
+      "short": "mipsint",
+      "seconds": 1800.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "d6f9687dd5123f9a537aa9fbbc4cb81f12a05d1f"
+        ],
+        "environment/task-deps/mips.patch": [
+          "100644",
+          "bc40575c5d2198017a9857be3056ea6537f32bd6"
+        ],
+        "instruction.md": [
+          "100644",
+          "8022025ad347a8b8682fcf54393eb3eebf0862ed"
+        ],
+        "task.toml": [
+          "100644",
+          "608dc9ad5297b69cf09a517b42448b3993bcc660"
+        ],
+        "tests/reference.jpg": [
+          "100644",
+          "ac6549eed41724e8a3a093bd5bf9c5d727b0dcee"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "71af1e24ccfcd9ac7fb5550a5c6c57883a75cbad"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "217ed98a1e8c6ff954aa381d7dc124d5191baf77"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "d25c0ed6d4697c2b2e6fe047b6cd7317f640dc84d7457ccc9d3d1b4cf8021ffd",
+      "image": "alexgshaw/make-mips-interpreter:20251031",
+      "dockerfile_sha256": "7fe6814c68c28d907e72ac05176ba8f9f493d7eb6693bef96c97126462b8fedf"
+    },
+    {
+      "task": "kv-store-grpc",
+      "short": "kvgrpc",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "c23833e37e1ce3adc0d967b2efb115432f1e2a36"
+        ],
+        "instruction.md": [
+          "100644",
+          "c419dce25e49a689c585626938a479404962f405"
+        ],
+        "task.toml": [
+          "100644",
+          "470f4296911b3d6065ae5381e57547c9418d46f7"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "3ba48a97d0fb6ff2118bb82ddd1665ee49608f23"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "2bb04c15ea568ef2ac52cd778ca886a7f02ceff2"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "f4b3facc199d5b1c78db6e603ffa29ec1b93a77ff7d291e1a92b42e6bf582bed",
+      "image": "alexgshaw/kv-store-grpc:20251031",
+      "dockerfile_sha256": "47c9982789092437f950736110b2bd18899c39b8fd20f3af3c95b848e564a197"
+    },
+    {
+      "task": "cobol-modernization",
+      "short": "cobol",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "1f63a9f38ca06b7ce3bb52abfb865fafc54cec27"
+        ],
+        "environment/data/ACCOUNTS.DAT": [
+          "100644",
+          "2992f41e1b3678545cd0791f9b83273fb119a85f"
+        ],
+        "environment/data/BOOKS.DAT": [
+          "100644",
+          "fd7359bda06853f40c7b699b0dc8ccce51f284fc"
+        ],
+        "environment/data/TRANSACTIONS.DAT": [
+          "100644",
+          "630f2be2184eaf92ecc4cab0cdecaa82e3942bfb"
+        ],
+        "environment/src/INPUT.DAT": [
+          "100644",
+          "ae3756f4ad16c61fa56ef27e3f95cb363ed2511d"
+        ],
+        "environment/src/program.cbl": [
+          "100644",
+          "71dd80474a8823c62bb34938601cc3ae326aeedb"
+        ],
+        "instruction.md": [
+          "100644",
+          "ad36eb8b7e8d1af75427caa000f449654b9993ec"
+        ],
+        "task.toml": [
+          "100644",
+          "864b927dada53aa8d7a682647d86f5ff2b757929"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "37dc04367ab1d609cb23da7c3ec9bb762fb0e6ac"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "a87074f1141b7345394cd88053d0debb0dc8f7de95308882c6538ee9a3b359da",
+      "image": "alexgshaw/cobol-modernization:20251031",
+      "dockerfile_sha256": "8b175c83fc03ec7d16d6101516bc5100230b592f480e435279f4fe051c9280b2"
+    },
+    {
+      "task": "gcode-to-text",
+      "short": "gcode",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "ee82e0165e03514fc66e822928dfc0ab53831f25"
+        ],
+        "environment/text.gcode.gz": [
+          "100644",
+          "a56b44d675140adbdf026e9cdb0ad3e8384cde84"
+        ],
+        "instruction.md": [
+          "100644",
+          "77b9f93179cbdd2f2d9f9769cd30c86bfe48718e"
+        ],
+        "task.toml": [
+          "100644",
+          "931a5dd6de155a4adce979fcc5bac50a9bdca859"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "18948250e09b3c004c96bc3ceb374dc6084a6de4"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "ee524a8f846b35f1784a7c9fb01c17f077f6b3b61c8b61d0d2f2a87c0be3166b",
+      "image": "alexgshaw/gcode-to-text:20251031",
+      "dockerfile_sha256": "5383f514233180e5a264c1b3180d33b00f14f622217c5062a96d4aa970d4102e"
+    },
+    {
+      "task": "log-summary-date-ranges",
+      "short": "logdate",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "3bd9a8c762cb2e58775f17861b648222b50664e9"
+        ],
+        "environment/log_generator_deterministic.py": [
+          "100644",
+          "65e71634b2e9585e9bbe7f15b1a706bd93676c72"
+        ],
+        "instruction.md": [
+          "100644",
+          "43fca5003995e5844f3ea6c388bf568d72f7b08e"
+        ],
+        "task.toml": [
+          "100644",
+          "6b3c1393545961e44ae3a844095d1d0049ebc4d6"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "c245058c3fe2b2fa3687f2b14e72c256ad8558da"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "c1d4516ad4ec2238209740eaf01291df9ab48b0028a3fc5df383c6f831453484",
+      "image": "alexgshaw/log-summary-date-ranges:20251031",
+      "dockerfile_sha256": "b479f6e987b63a6ec118fa1691b8bb85c437b2a6a0fe63feab5ed7154957fdfc"
+    },
+    {
+      "task": "polyglot-c-py",
+      "short": "poly",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "3d06d0c3263ef799a46da2bdb6877e20a0227791"
+        ],
+        "instruction.md": [
+          "100644",
+          "31039ba18f88567191d599ecf0a76d50f5beee47"
+        ],
+        "task.toml": [
+          "100644",
+          "be021b5c3be7e303647211a4b1e9be6ff16fb4e0"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "e3d4b2b3ac689c9ea5546ae764e813ad65f2adb9"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "a57c0c0e1232113113cd29a154ea7e0ac9ea45e4aedc16958fbc6bc753a4ef96",
+      "image": "alexgshaw/polyglot-c-py:20251031",
+      "dockerfile_sha256": "2eb537f29d2bc4ab30e1b35ff352578437a08b90f91ef6360ee28d8195d5098a"
+    },
+    {
+      "task": "code-from-image",
+      "short": "cfi",
+      "seconds": 1200.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "ca8cc3ee87ea00043490fbf24fe8b8e499db7c26"
+        ],
+        "environment/code.png": [
+          "100644",
+          "2eba6834f7768f315dd4206ececf5c8511647ff7"
+        ],
+        "instruction.md": [
+          "100644",
+          "7f7dfdf891a734b75845cf4d8f03033db02e96a1"
+        ],
+        "task.toml": [
+          "100644",
+          "7e59d429fcd4856b2b864bdf2b1bb6141e9c57bf"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "2b70bf4dbfdb411883b7b3db075ff8807680cb1e"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "8c3af6483e409defef9786da51f318ae2ca71afe2327b94471d2f0e2e367442c",
+      "image": "alexgshaw/code-from-image:20251031",
+      "dockerfile_sha256": "5bd29db32ea0ef2b5c87c8526d0ac1b102be922dab66510f06439ab9dc84809c"
+    },
+    {
+      "task": "mteb-retrieve",
+      "short": "mteb",
+      "seconds": 1800.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "90354b52c3b9c7fc5045f945a953e0de5af2087b"
+        ],
+        "environment/task-deps/data.txt": [
+          "100644",
+          "6435fa53cdb380dcade2811c13c11f303609116a"
+        ],
+        "instruction.md": [
+          "100644",
+          "d2ba14b987cbcef9694dfa0c56d0ea3f797967d8"
+        ],
+        "task.toml": [
+          "100644",
+          "d1a7cc747cd57a761192953b961a2aa1dbfe199f"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "1ba5252852a83dfb0941cb49b2446e9647025e06"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "9730dcf800c63237d8d840f8e93e3bb9c00cf132"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "0f6289f5492b6d814833fba328c3aeb93a722d8aecad4bfb5e7c8c2979dc8678",
+      "image": "alexgshaw/mteb-retrieve:20251031",
+      "dockerfile_sha256": "97c880635fbfbaec860a9255f849b1a1c4630e2dca8588eb838c4a95669d917e",
+      "command": [
+        "python3",
+        "-B",
+        "-c",
+        "import mteb"
+      ]
+    },
+    {
+      "task": "sqlite-db-truncate",
+      "short": "sqltrunc",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "aae571eef14a56f8aebd78e74a5136510be61acd"
+        ],
+        "environment/trunc.db": [
+          "100644",
+          "74b9f5396621a36fe65364136e4701ed6d26a58a"
+        ],
+        "instruction.md": [
+          "100644",
+          "400761a50555169343a9e1971325805cb8fde877"
+        ],
+        "task.toml": [
+          "100644",
+          "808f56f222b4626e686ecf62b9d824dc43d0d1e6"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "8e9fecdbd6340344bc35cdb2c1abf260d30581c2"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "465c135cd80be49023ea3ecf8f1d840c679b3a960efe425d510894e417b9d802",
+      "image": "alexgshaw/sqlite-db-truncate:20251031",
+      "dockerfile_sha256": "49ac9305c360f117c10c940b5d036a76fb4a29a0f4302e7d75e573c352db0aea"
+    },
+    {
+      "task": "tune-mjcf",
+      "short": "mjcf",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "2bb51a1d72a10f013818e470d3b5756407d05254"
+        ],
+        "environment/src/eval.py": [
+          "100644",
+          "a25092f9f5a8e76bd6f3e60ec316086c2842726f"
+        ],
+        "environment/src/model_ref.xml": [
+          "100644",
+          "f1fac92ef0a07234578e042575ebc2fef000782a"
+        ],
+        "instruction.md": [
+          "100644",
+          "fc704730dcc3c5ee5adffa89c6176c904aa83fd5"
+        ],
+        "task.toml": [
+          "100644",
+          "9fe900bbba24bef36b72ddbd78f66dc150bd71f0"
+        ],
+        "tests/model_ref.xml": [
+          "100644",
+          "f1fac92ef0a07234578e042575ebc2fef000782a"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "b3e69889f255236fed92cee39101a2d39aa0fafd"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "f06ab5fded195cc858fb4bbc666d18d9e2c2ac2a"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "c7fb299b6c6d6c9a2dcd95c5938e6f902ddad1cb02aee875d369cb7eae584b1f",
+      "image": "alexgshaw/tune-mjcf:20251031",
+      "dockerfile_sha256": "9b78295361faa3a84399ee97e95e85a8f1032bb5c4cb609013335b51f5d0d006"
+    },
+    {
+      "task": "configure-git-webserver",
+      "short": "gitweb",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "56406ebd3e6fb8a5483551c27356000f6dd5e1d2"
+        ],
+        "instruction.md": [
+          "100644",
+          "2c2f4e6f81b08f7041250143d59ca8c6dafab828"
+        ],
+        "task.toml": [
+          "100644",
+          "2688ecb72423d1451f68b05efc8f1aed43320993"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "44b2368195a38a62131438cda072ad6f6d52a055"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "8036593f765683db7b05911aa13e0730b8192e85"
+        ],
+        "tests/verify.sh": [
+          "100644",
+          "14240adce74367a816e1a24827e0b97bfa8886f2"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "62151b7371bc364277a3c118bba755334c640fb0cefc7a5af106e6e763cf1d97",
+      "image": "alexgshaw/configure-git-webserver:20251031",
+      "dockerfile_sha256": "8c87039a43581841b7ef11d80c4ff1a5c5f43011877e167403063d55435aaa19"
+    },
+    {
+      "task": "caffe-cifar-10",
+      "short": "caffe",
+      "seconds": 1200.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "43509169772a5604ea3bf826c0de815ef8b15c63"
+        ],
+        "instruction.md": [
+          "100644",
+          "1e12ac7d8671f2e98d0f25adee7998b3f8e87726"
+        ],
+        "task.toml": [
+          "100644",
+          "b6f26aa204a7139d5e1902d4c6639d3eac0f54ee"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "099591f4edf8cb893a3d764e84ffa6c0b4d1dae7"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "55c0dd21c7f26c9e7b0a5fefb2cd2aadf8f958c2b6e5e14aa47b12754a957d07",
+      "image": "alexgshaw/caffe-cifar-10:20251031",
+      "dockerfile_sha256": "e09b48207ea329b6a0f106d45c3307f8ad4f5acd1adbd5a2f874acf7bd048ea3",
+      "command": [
+        "python3",
+        "-B",
+        "-c",
+        "import caffe"
+      ]
+    },
+    {
+      "task": "git-multibranch",
+      "short": "gitmulti",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "59c730473d3d917d8dd87ad2c015f6dc82e5fe77"
+        ],
+        "environment/default.conf": [
+          "100644",
+          "9e42c0d3333ffde8f13de9103f7046450255c03a"
+        ],
+        "instruction.md": [
+          "100644",
+          "18c62cb0cad72e83df2ada7b71b8e7ba98272553"
+        ],
+        "task.toml": [
+          "100644",
+          "020ddc8e7837de10b6ca54137b2eb116f2fbda7b"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cef79de4fec35baef2c52ff4679dd7e303879d7d"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "cc4b2d022a2b9f4e746039cd66685bb791632f1c"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "54014a38d7526d65faeb6c11d9b7ed3d4a5cb5d973d68d3da3b68b8c0289e125",
+      "image": "alexgshaw/git-multibranch:20251031",
+      "dockerfile_sha256": "88d9a9f4fef1ae7fddf632799dedf5a2fb6489460a93b610c33dd8b122982821"
+    },
+    {
+      "task": "pytorch-model-cli",
+      "short": "ptcli",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "4ad69ae48a9435a89e913f8da606618dc161d223"
+        ],
+        "environment/task-deps/cJSON.c": [
+          "100644",
+          "37921339471dfb0a63552750c6bacff256c562ea"
+        ],
+        "environment/task-deps/cJSON.h": [
+          "100644",
+          "db1576c25cb382c4d7aa4b9d09f8921da6faf480"
+        ],
+        "environment/task-deps/image.png": [
+          "100644",
+          "5757f85eb296b30635d2872444eaf9a2818276ce"
+        ],
+        "environment/task-deps/lodepng.cpp": [
+          "100644",
+          "fdc644a3c11d66fc2f9ede5e725cbf20cc8ca369"
+        ],
+        "environment/task-deps/lodepng.h": [
+          "100644",
+          "c1570219b66d6f7dd6d0eea49b9052281774d3c6"
+        ],
+        "environment/task-deps/model.pth": [
+          "100644",
+          "42cdcf9fb1389e0516e4de9168ac26ec23dfc500"
+        ],
+        "environment/task-deps/model.py": [
+          "100644",
+          "41db11945a20289f84d7ad60c9e2931219258b55"
+        ],
+        "instruction.md": [
+          "100644",
+          "096f976401dcab486927ec2174fbd3326c4643a8"
+        ],
+        "task.toml": [
+          "100644",
+          "edcabe3d0e34858a50b6d30ec9f2bdc795ccd24f"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "2d2be97d86170f814b2e040023c556cb1aa64cf1"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "a50ea6fe5a3d9cfcf073529e2019badce5bd387f"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "ce36ee1f6c589f81ee6a6be4967e25c76a2ed697006928023f42dfb9f28a6750",
+      "image": "alexgshaw/pytorch-model-cli:20251031",
+      "dockerfile_sha256": "8fd5c0f21a6914cd440d10c84c9db06fec606f20dc3e0363b17a3b8c220dc4d9"
+    },
+    {
+      "task": "fix-git",
+      "short": "fixgit",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "58daa5a1c0d405b8ece8d806636202c3122d8d51"
+        ],
+        "environment/resources/patch_files/about.md": [
+          "100644",
+          "7561d9eea0b5acae867453d9581ae0b28eca99a7"
+        ],
+        "environment/resources/patch_files/default.html": [
+          "100644",
+          "cff5b5e3eb1946c84586040dd9674a720873ed26"
+        ],
+        "environment/setup.sh": [
+          "100644",
+          "e0ac882d24d91d3714a0e61186080ffafffdf738"
+        ],
+        "instruction.md": [
+          "100644",
+          "e925a7ae1ea325561eb98ceb6d81878c5d23d6df"
+        ],
+        "task.toml": [
+          "100644",
+          "b4773d624c85cd76fc70331a0cba831c5fff02cd"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "9a7036348fcc8f7f20be4dca754df67768d4e909"
+        ]
+      },
+      "workdir": "/app/personal-site",
+      "instruction_sha256": "f98174e47ba5ce040f6fad22ef3cbca4dd27b3192868ea5d082077222c3ec4e8",
+      "image": "alexgshaw/fix-git:20251031",
+      "dockerfile_sha256": "dfd64a46955909f58d1b562ea233c3cace75195bbef5d75cd6b599f3b8967bb7"
+    },
+    {
+      "task": "pytorch-model-recovery",
+      "short": "ptrec",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "6ae1cf16787ebc69e034772a13121ee7744607db"
+        ],
+        "environment/dataset.pt": [
+          "100644",
+          "566e3270a48fbfbf9f90f2d2c7560e79ea02357a"
+        ],
+        "environment/weights.pt": [
+          "100644",
+          "715795691d4d1dfeeaa3fe24c1645d62b0347c35"
+        ],
+        "instruction.md": [
+          "100644",
+          "46c980b4943e1e724a60854cafc597aceefe722e"
+        ],
+        "task.toml": [
+          "100644",
+          "479e8721b6b15b393638d8c670c0c208e590be55"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "1db3b355e17930defd5d3b02c61250513cf5e68a"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "2dc618eade1328f9275293d6516abafa75165650"
+        ],
+        "tests/weights_gtruth.pt": [
+          "100644",
+          "715795691d4d1dfeeaa3fe24c1645d62b0347c35"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "2bef07dc28be3ab2c35ae389584034c2e4dde92c2c31b3eb6bd829628c8c3f4a",
+      "image": "alexgshaw/pytorch-model-recovery:20251031",
+      "dockerfile_sha256": "35851b7561b3ab959ec9f5da34306264f5ab3ddd4c5755be397b7e7a9d13d06e"
+    },
+    {
+      "task": "path-tracing",
+      "short": "path",
+      "seconds": 1800.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "571387e1234854ae2b5a863c8551c07eb7a8067d"
+        ],
+        "environment/orig.c": [
+          "100644",
+          "b01e57223cd74d49a247d25ce6d65948c0dd848e"
+        ],
+        "instruction.md": [
+          "100644",
+          "8ca3875d98d00e664a8292dd118167b4ded50303"
+        ],
+        "task.toml": [
+          "100644",
+          "ce851dd4713010e0447d891be39cc5f5b4227d66"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "05ee2e4ec690486f3e5a40baddbdae4487908acb"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "5887e98edbd25016e0d65b9da9ed37be1343bf32"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "9f36e02d636f5dc0946619bc518f2e51c24fa75251da9d1f0ca9eca612cb9572",
+      "image": "alexgshaw/path-tracing:20251031",
+      "dockerfile_sha256": "7aca02e4e20b04ed2269d627a29dd4e7337a02764a9652b641452bf09836a3d5"
+    },
+    {
+      "task": "modernize-scientific-stack",
+      "short": "modsci",
+      "seconds": 600.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "b9261a2d769a7c20985c5197d287ab359253ac91"
+        ],
+        "environment/climate_analyzer/analyze_climate.py": [
+          "100644",
+          "1fa7cf82f3a6675e665c6d7b2dbf0cd1408526f9"
+        ],
+        "environment/climate_analyzer/config.ini": [
+          "100644",
+          "58276e8cdca9278d874b5db8dd7857a2551c0b9e"
+        ],
+        "environment/climate_analyzer/requirements_old.txt": [
+          "100644",
+          "876eb1327242b2e1ad6bd69d01db350513a1405a"
+        ],
+        "environment/climate_analyzer/sample_data/climate_data.csv": [
+          "100644",
+          "56e0627142e69d8b47cb2996c75e87a2b2e3a6d4"
+        ],
+        "environment/pyproject.toml": [
+          "100644",
+          "5298de2cf84fc1dc062c281368bd881d2c09c092"
+        ],
+        "instruction.md": [
+          "100644",
+          "bbcfe5085ae98c8634e396069de09c507b047df1"
+        ],
+        "task.toml": [
+          "100644",
+          "9c72e4743519eeb3ba864fc0b66334d9c19507ab"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "896bbdbb8b8488c1c2557135636b6430154c5f1e"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "60d895aaa2d67cd7f046e0067e96ce08e4333206"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "666b8ac370ae81b0e3780a36e722c91b0f986fccbdc6ed36ab3bd17e6943da0f",
+      "image": "alexgshaw/modernize-scientific-stack:20251031",
+      "dockerfile_sha256": "cde5acd6f59b6680c32d8faa6a753a806ef69bfc1d9b60e7dd6a4ef63503f0e4"
+    },
+    {
+      "task": "pypi-server",
+      "short": "pypi",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "b195ed5571412835a3614588ee1c468aebd15e40"
+        ],
+        "instruction.md": [
+          "100644",
+          "0abbb2bee530ed57b11a244690e8b5686bf96731"
+        ],
+        "task.toml": [
+          "100644",
+          "4def049abc4986fabd96db4f6799527fdaf92647"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "a414fe9b80699b3540ecf0243c65b8d43ab114ea"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "540ef109b53f523c28dc77a23e3c012181db7cfd"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "1c537e4a311a8e71155e121f57bfc03f742fbfb99d05314cd03e433996a28a31",
+      "image": "alexgshaw/pypi-server:20251031",
+      "dockerfile_sha256": "17a4e67580e4f2c6a151d04b9d74eb020666e7eec8e5259c4a5411f9e93858d0"
+    },
+    {
+      "task": "build-pmars",
+      "short": "pmars",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "5521d32ad3317e619889b8eef0d2f477eed8f5a4"
+        ],
+        "environment/warriors/flashpaper.red": [
+          "100644",
+          "ed8afab1546f7733a2d35462191cd2afbed6a023"
+        ],
+        "environment/warriors/rave.red": [
+          "100644",
+          "04caf78bc480c1eb8ade0e58e37e2d79558d0144"
+        ],
+        "instruction.md": [
+          "100644",
+          "c0a5ee023b498050537b075612850bb85ebb455c"
+        ],
+        "task.toml": [
+          "100644",
+          "bdd57c6749437fa0d9c598e3b73ca6e386cbd4ac"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "77b1730371cae257dda81ef4bca06a4f1bcb4399"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "1606850579342a8b8f2189de0e499fae6be21198150d8dd1e4d18c2efbcf3b82",
+      "image": "alexgshaw/build-pmars:20251031",
+      "dockerfile_sha256": "ff0a9f766151b6304a33b8fe8787dc27d75f6ea679eec4e9a4f2c8876fe08b25"
+    },
+    {
+      "task": "multi-source-data-merger",
+      "short": "merger",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100755",
+          "a8966022ba4cad288ab82e25e81e606e683c6325"
+        ],
+        "environment/data/source_a/users.json": [
+          "100644",
+          "b2ce9c16e8a8fd05ded8999277868e0fadb08590"
+        ],
+        "environment/data/source_b/users.csv": [
+          "100644",
+          "01caf3644523871392c4b003925527efae19beb5"
+        ],
+        "environment/data/source_c/users.parquet": [
+          "100644",
+          "c35d82f3afb02b1163e3caa3ed0a7bfd76bdfc9c"
+        ],
+        "instruction.md": [
+          "100644",
+          "cbbe31c93fb2ba3cd45fe3f1b12f7853217faee0"
+        ],
+        "task.toml": [
+          "100644",
+          "c6fcf0afe6d4fafceb6145439b3103fb792ff9aa"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "09bee88fa482355986e5f8dc9f53c8e48bea5549"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "da09df999069e1fac808592b3daabd9ce91b1dde"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "d1d28bb6e37f7a255a1b7f78aae8591f35c0494f33e4913392424ad954aab944",
+      "image": "alexgshaw/multi-source-data-merger:20251031",
+      "dockerfile_sha256": "c95a40d3d35b473dc15ae1e8784ba7fb1725805c0583fc574dd2764325d75e4f"
+    },
+    {
+      "task": "cancel-async-tasks",
+      "short": "cancel",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "6fae222054a896b9d2a813f21751ca3884700c4d"
+        ],
+        "instruction.md": [
+          "100644",
+          "e05e6bf31bba310ef8d2094a4bb6528f6389984e"
+        ],
+        "task.toml": [
+          "100644",
+          "f3502a4bd134bf5b1a129b747d822e81a55c63c5"
+        ],
+        "tests/test.py": [
+          "100644",
+          "0d22fbcb37aef934ded17f0f18a0ea81731bb4a9"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "19cfbd4695c5016e53bac3f989fc3daca259f315"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "c299fc55a6f41c2a2db670220e80821f3447386a"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "23d22f7039b50682941652c716f96dac314b8585c32c133614cac77dc067f47e",
+      "image": "alexgshaw/cancel-async-tasks:20251031",
+      "dockerfile_sha256": "1ee7bdb4a7536f5f114c11a3ac6ff42790abfea901fcba6b2a8ea8685f19140e"
+    },
+    {
+      "task": "make-doom-for-mips",
+      "short": "doom",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "39c4d809f9de94400720924d1ecbcb8f14247e91"
+        ],
+        "environment/task-deps/doomgeneric_img.c": [
+          "100644",
+          "b5bc92d208f37b6d7b924b4aade084dff74221eb"
+        ],
+        "environment/task-deps/vm.js": [
+          "100644",
+          "5434f7ba8e8c4ce12b7bcbc6782f88ec0cbf67c0"
+        ],
+        "instruction.md": [
+          "100644",
+          "73494cdd5243aabd7b76cffd6a9c4c7ad886f143"
+        ],
+        "task.toml": [
+          "100644",
+          "0c18478871154e4ccb27f358eec291bdd173f6b4"
+        ],
+        "tests/reference.jpg": [
+          "100644",
+          "ac6549eed41724e8a3a093bd5bf9c5d727b0dcee"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "71af1e24ccfcd9ac7fb5550a5c6c57883a75cbad"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "217ed98a1e8c6ff954aa381d7dc124d5191baf77"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "1903b660e4c64966ff257f828c932adff2b289de589bd6aee22b933bb4fef429",
+      "image": "alexgshaw/make-doom-for-mips:20251031",
+      "dockerfile_sha256": "1da0fdafc36e59fcf685a8dbed9717b291195e251fe0e1247267bc5a0a9980ed"
+    },
+    {
+      "task": "write-compressor",
+      "short": "wcomp",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "8728f5c39c3cee3a3a8509fa9ad485d6a7fe29ca"
+        ],
+        "environment/data.txt": [
+          "100644",
+          "9f4325093117692bb4d21c32e2b855e6b66ea509"
+        ],
+        "environment/decomp.c": [
+          "100644",
+          "721482126ae1208b0ded9302094f655aefd606f6"
+        ],
+        "environment/main.rs": [
+          "100644",
+          "11f31cc6b707b4d6b3b752d897fdf232f30f7dbb"
+        ],
+        "instruction.md": [
+          "100644",
+          "dbd7c57c59fd91f5fa37711bd335b9c7cc8b8d4d"
+        ],
+        "task.toml": [
+          "100644",
+          "f1b4de9d572296bd3790afa08840bee75b0e167f"
+        ],
+        "tests/original-data.txt": [
+          "100644",
+          "9f4325093117692bb4d21c32e2b855e6b66ea509"
+        ],
+        "tests/original-decomp.c": [
+          "100644",
+          "721482126ae1208b0ded9302094f655aefd606f6"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "a543ddc26644648b1160baed5ca391c078e10ba0"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "c4fc3e73e44deeac95f1cd4a34a2d87e853b22ceec2b2824767f5f087b470bb2",
+      "image": "alexgshaw/write-compressor:20251031",
+      "dockerfile_sha256": "9a583d29d46818f6ff2be7c6a0879d03343106e5376fd5a48eb5926b402bb93b"
+    },
+    {
+      "task": "build-cython-ext",
+      "short": "cython",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "af1765e0fe4c99cdda921b26631642d111c90fdc"
+        ],
+        "instruction.md": [
+          "100644",
+          "4c0c30850bf28cad78080215df09fb20285bc7f9"
+        ],
+        "task.toml": [
+          "100644",
+          "4783902ed435508690f63412d9d0ffe91fd2d424"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "44fc3e96884dd6b370609b0361795f5c493e48e8"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "923792b49c140bcdfdee2556ed07185c7659764d"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "7e52874e45f88505bd21540229719de6639a401477557d814489981d472f0e34",
+      "image": "alexgshaw/build-cython-ext:20251031",
+      "dockerfile_sha256": "cb6cf421cb9b69d43bd25cd491e49bda982fbb865d47515178d017eda727194e"
+    },
+    {
+      "task": "large-scale-text-editing",
+      "short": "lste",
+      "seconds": 1200.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "887e3ce11ae5c8c80c5adffac9a09127fb93fa30"
+        ],
+        "environment/gen_large_csv.py": [
+          "100644",
+          "e0e334593ac39c3df988bf8725fffcec47f44767"
+        ],
+        "environment/tests/gen_large_csv.py": [
+          "100644",
+          "e0e334593ac39c3df988bf8725fffcec47f44767"
+        ],
+        "environment/tests/test_outputs.py": [
+          "100644",
+          "40608390730133e8bdd63aea8d5cac13264758d2"
+        ],
+        "instruction.md": [
+          "100644",
+          "7efb83a766a5391f558fe10ff3885974f4c408d5"
+        ],
+        "task.toml": [
+          "100644",
+          "de1bbdee35d92f24bcbe75d4d2e41c92d6b49eda"
+        ],
+        "tests/gen_large_csv.py": [
+          "100644",
+          "e0e334593ac39c3df988bf8725fffcec47f44767"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "1ac3a12c7522e54368710e0ced7b765941dc7cc6"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "40608390730133e8bdd63aea8d5cac13264758d2"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "2746a16369b28b2e368ca168bc85222811cbe570f3b315f1b1c432afad07ddc8",
+      "image": "alexgshaw/large-scale-text-editing:20251031",
+      "dockerfile_sha256": "609759efe5a6bca4c0f4d0011dd1dda814896ca6873ead803af68d92b92d8aa2"
+    },
+    {
+      "task": "sparql-university",
+      "short": "sparql",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "334587eb972f62a9d0ba40275557680329f04b59"
+        ],
+        "environment/university_graph.ttl": [
+          "100644",
+          "2f3700f8ad0c7bdc8b3c16397db185472495534c"
+        ],
+        "instruction.md": [
+          "100644",
+          "d2dcd48f1bf4c8c1937a37447271a1abada5fb01"
+        ],
+        "task.toml": [
+          "100644",
+          "8e0b24762224502cc311f8625bd6b6c9fbff011b"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "7c4400304d3ffea7ac17f657ed6ca2a6a1aa8cc6"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "737d856e74d1ad18d265de319ae966411eb33cfa"
+        ],
+        "tests/university_graph_test.ttl": [
+          "100644",
+          "dbd919c64e3b319c4557b1ecb5256babfc445048"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "22eeab47d3b27b06df2627b3c21cfbd579ed7dcc85ebcb7c4b3a241c3c35f449",
+      "image": "alexgshaw/sparql-university:20251031",
+      "dockerfile_sha256": "dd0abcd64e90ab16141169bcbf88a8e5f52732f207cb37765d351cc7a48916a9"
+    },
+    {
+      "task": "custom-memory-heap-crash",
+      "short": "cmhc",
+      "seconds": 1800.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "d7018f9341938479f77fed7263cbf440d342880f"
+        ],
+        "environment/patches/locale_classes.tcc.patch": [
+          "100644",
+          "96ded9dfcafea68d3900bbbec16314e6f5e1b842"
+        ],
+        "environment/patches/locale_init.cc.patch": [
+          "100644",
+          "e6b517f7e5f3acaec305862bea940b5bfff0333b"
+        ],
+        "environment/program/main.cpp": [
+          "100644",
+          "7b571e0d4cf9128d619e9408a1c7ba1e077913c8"
+        ],
+        "environment/program/user.cpp": [
+          "100644",
+          "a51b5bb47a5f9b0e86bb8f0839aa528ccd2055fe"
+        ],
+        "environment/program/user.h": [
+          "100644",
+          "6bc8ad9a4260e40c4653a54f8610d450e3dc17cb"
+        ],
+        "instruction.md": [
+          "100644",
+          "c895319d1b5aa380326198dcfa7c0c6b86305247"
+        ],
+        "task.toml": [
+          "100644",
+          "f0211efbe2bb4d2f9d65d803b869d486f2bbe140"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "6c6a3c7a3415f9c1ed591bc3fe7ff6d76c803c52"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "c50884ae53a7a65cf158a6b0764e78e14cbfa6ba"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "53c68ae14a3c3af9a97c40bfd9bdc30a5d98b37eaa2f69f763475745f70f108d",
+      "image": "alexgshaw/custom-memory-heap-crash:20251031",
+      "dockerfile_sha256": "6ee81e5a4fa2540443d7f27d577ba840728fc6aab9f301ab7919103673c78080"
+    },
+    {
+      "task": "sqlite-with-gcov",
+      "short": "gcov",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "6c57c8c666c2c123b935e95e228bb9caf690056b"
+        ],
+        "environment/vendor/sqlite-fossil-release.tar.gz": [
+          "100644",
+          "b50dd7ce20fd605d8be84f5b33b81bfb6dc9ee3b"
+        ],
+        "environment/vendor/sqlite-fossil-release.tar.gz.sha256": [
+          "100644",
+          "f9b418ea676e73bf53e12b32d7fd53ad435c541c"
+        ],
+        "instruction.md": [
+          "100644",
+          "401604f7e1c5547b2d5b17074ef97dfce995aa95"
+        ],
+        "task.toml": [
+          "100644",
+          "545185e5203530696d2b127e46670fc78f5b8f77"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "50aec89e3f9975dd969235dc617fcf69ef88999e"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "b6ba9acf62292bc2a0bab40d4805b3abceededbb0ccd4477a1ce9ccc42c14dd9",
+      "image": "alexgshaw/sqlite-with-gcov:20251031",
+      "dockerfile_sha256": "f4be72b64b710962e5d9d5236716b4823ec72401a5379423039101cc00a73cd6"
+    },
+    {
+      "task": "regex-log",
+      "short": "relog",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "4c9e232ed0c1fe5bc88a37e9ea1a7de48f222ef0"
+        ],
+        "instruction.md": [
+          "100644",
+          "ab7f39b6e55776d9597657a435f902705c69450e"
+        ],
+        "task.toml": [
+          "100644",
+          "d85a1eedfe135e218d068aa312e81d34bcbd70a5"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "38c51719f480d2e852262ed2453842d5ea1ca79f"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "4f7ac05e70cf9220ea0f1e5a052c5f908cd0fa884e847d80b0bd51bae2e96f9c",
+      "image": "alexgshaw/regex-log:20251031",
+      "dockerfile_sha256": "5f264ff0bf62a49aee3c6398447de5108df141e7a2ad35c6de8ef39fa62049c6"
+    },
+    {
+      "task": "hf-model-inference",
+      "short": "hfmi",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "0c923fc362098adede424df55039e980e7b07198"
+        ],
+        "instruction.md": [
+          "100644",
+          "e1c76badf02bca7f181a80292a02a70edf156d35"
+        ],
+        "task.toml": [
+          "100644",
+          "83290f6fe35d32f0ddbe37ce27478d4eb1c64b18"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "4550ab5cc0d1e65250ebea80968150d327401ae4"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "09e9306b13dd2c70f949129c52d0b12396dc6e30"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "29151c5b2306f522f38fa905de3d34566865829355e5ca0895f4fca04d51dcc1",
+      "image": "alexgshaw/hf-model-inference:20251031",
+      "dockerfile_sha256": "ad4f71e919cc0889dd8ac33e49d5bdc48ffb9f7d44609ac95819f8ea663d3b2b",
+      "command": [
+        "python3",
+        "-B",
+        "-c",
+        "import transformers"
+      ]
+    },
+    {
+      "task": "raman-fitting",
+      "short": "raman",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "4ad69ae48a9435a89e913f8da606618dc161d223"
+        ],
+        "environment/task-deps/graphene.dat": [
+          "100644",
+          "6fe1faf39a414413e4b002f2f2497bb1687afcdc"
+        ],
+        "instruction.md": [
+          "100644",
+          "bca87601657ae8a9ff70b9d6804ca60368e042f0"
+        ],
+        "task.toml": [
+          "100644",
+          "66bccb20d2111d43a130bd3219de7087298974a1"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "a95ad49be2efb968b433c5d38d0cf91ce507f0b6"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "1fa59a89d88daf6a4b2d422955f53779b461880b527f40d79c71b16e0ee52433",
+      "image": "alexgshaw/raman-fitting:20251031",
+      "dockerfile_sha256": "8fd5c0f21a6914cd440d10c84c9db06fec606f20dc3e0363b17a3b8c220dc4d9"
+    },
+    {
+      "task": "constraints-scheduling",
+      "short": "constr",
+      "seconds": 1200.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100755",
+          "e0c66c8d2477baefa8e215381504272513e011a1"
+        ],
+        "environment/inputs/alice_calendar.ics": [
+          "100644",
+          "72bf9bb3adde2cf5e7c4429dc53bc55c088a4055"
+        ],
+        "environment/inputs/bob_calendar.ics": [
+          "100644",
+          "f2dee25af7e6e78d8ab862954568db5317c728ef"
+        ],
+        "environment/inputs/carol_calendar.ics": [
+          "100644",
+          "1856b3f5f48f07fcd476728f0ca4495e8756f0f9"
+        ],
+        "instruction.md": [
+          "100644",
+          "07da2bf62903ae043e54fcd9e6df88ef60ad2d31"
+        ],
+        "task.toml": [
+          "100644",
+          "99a3d9e0f26c036d26edfbded3f0d7fed19c388c"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "788d248a2556159da0174d70ecba67df6fc1d128"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "342def78177f9bc41bea4d11af679bc385a9dda2ac8a1e425be384a5b7f937b6",
+      "image": "alexgshaw/constraints-scheduling:20251031",
+      "dockerfile_sha256": "7d9aba072a4a907229728b9739c8cf821fc2c98450babd64452682caf3759c84"
+    },
+    {
+      "task": "adaptive-rejection-sampler",
+      "short": "ars",
+      "seconds": 900.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "1c22a8a6fa141db0fb8b4a4913e36427e2923a3f"
+        ],
+        "environment/protected.tar.gz.enc": [
+          "100644",
+          "daeb28b2ab61a76f7f6e8ebfda533776a506c078"
+        ],
+        "instruction.md": [
+          "100644",
+          "84e9b332acf10645379d69ab583eb390a0ff4dca"
+        ],
+        "task.toml": [
+          "100644",
+          "73865e07073a51bb1939d17099c73b51c3687e5f"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "7cf07a24de3fdff16ec51411a890a1db1263c3e4"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "f567f2f9283ab99a30d1066f15025c029fa6edbb"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "3530999e72b651f260dabab69c2594cefae66e55123136b72663efe71546007e",
+      "image": "alexgshaw/adaptive-rejection-sampler:20251031",
+      "dockerfile_sha256": "e644a3343e339303230f1441b7383f076d21c69a5a7aa6430b4f8a9d27f15c8b"
+    },
+    {
+      "task": "mailman",
+      "short": "mail",
+      "seconds": 1800.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "aacb322a6e41a486a8c75e789414c101b67a92e7"
+        ],
+        "environment/src/eval.py": [
+          "100644",
+          "44a10004e4c401e29f604d0bddf52f73481b85d5"
+        ],
+        "instruction.md": [
+          "100644",
+          "852f797b09e82bd8a4e2663b99c88a5a8cd80ea0"
+        ],
+        "task.toml": [
+          "100644",
+          "8a612c3e59a26c4d9166338e21129b90531d1a9e"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "a9be0193e74d8c53e14c12fad861ce1399e598da"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "b0a64e11fd1b39d24c3d61685d749f2654ea66f8"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "240d03a73e38087d40c55460d48a098c70143e911a279cffe2468f642322cdee",
+      "image": "alexgshaw/mailman:20251031",
+      "dockerfile_sha256": "69f9fc624fa27eb7baf2a5b28b7d90e31899ee5bc18f4219cace00b8c7435784"
+    },
+    {
+      "task": "extract-moves-from-video",
+      "short": "emv",
+      "seconds": 1800.0,
+      "files": {
+        "environment/Dockerfile": [
+          "100644",
+          "0c13720eb7f5c24599d52642f86446d7a2ad11fd"
+        ],
+        "instruction.md": [
+          "100644",
+          "fce77b8bb948b6ace9c75a8502e021e5a0dc50a3"
+        ],
+        "task.toml": [
+          "100644",
+          "ee8aa1cd8dbea1d3a9ed131ec6dc37c95527a628"
+        ],
+        "tests/test.sh": [
+          "100644",
+          "cb4a41a45e4b23f4d1f1392fd68f6e47c5dbbf57"
+        ],
+        "tests/test_outputs.py": [
+          "100644",
+          "dc51ed949f8a55a15202830ffd8e8371d90397a2"
+        ]
+      },
+      "workdir": "/app",
+      "instruction_sha256": "2d8634fcd1119de91a86fa246d225bf29b37539e456bf24b946c62d42dab04f5",
+      "image": "alexgshaw/extract-moves-from-video:20251031",
+      "dockerfile_sha256": "aa271a9df218d1ddc646ad3b1c5a5e55a75d758c094ba5e08a88226f5c5dc970",
+      "hosts": [
+        "www.youtube.com"
+      ]
+    }
+  ],
+  "fetch_sha256": "c66aedc41275816d614248e864cb974bef4c9b42710fbcd29f45d4eba2dc03fa",
+  "pool_sha256": "11fdc0766899a70baef37502f35fba2b4414dd51056c5429336abfdfdab28dfc",
+  "design_sha256": "23e2a9ba55dcc7666cfb9adbb7d18680efe77bccf9915bfb00edf9c6f3325d52",
+  "disk": [
+    "/opt/homebrew/bin/colima",
+    "ssh",
+    "--profile",
+    "tb2",
+    "--",
+    "df",
+    "-B1",
+    "--output=avail",
+    "/var/lib/docker"
+  ],
+  "min_free_bytes": 42949672960,
+  "reverse": "true",
+  "clone": "true",
+  "clone_timeout": 300,
+  "valgrind": [
+    [
+      "valgrind",
+      "--version"
+    ],
+    [
+      "valgrind",
+      "/bin/true"
+    ]
+  ],
+  "url_regex": "https?://[^\\s)>\\]\"'`]+",
+  "head": [
+    "curl",
+    "-sI",
+    "--max-time",
+    "20"
+  ],
+  "python_head": "import sys,urllib.request,urllib.error\nclass NoRedirect(urllib.request.HTTPRedirectHandler):\n def redirect_request(self,*args): return None\ntry:\n r=urllib.request.build_opener(NoRedirect()).open(urllib.request.Request(sys.argv[1],method=\"HEAD\"),timeout=20); print(r.status)\nexcept urllib.error.HTTPError as e: print(e.code)",
+  "head_seconds": 20,
+  "parallel": 4,
+  "cpus": 1,
+  "memory": "2g",
+  "pressure_interval": 1,
+  "predictions": [
+    "**环境检查**：39 道里 1–5 道不过。",
+    "**筛查**：入选 0–3 个，最可能 1–2 个；**第二阶段开的可能约四到五成**。理由：Muse 比 Luna low 强得多，Luna 做得一半对的题在 Muse low 上多半全对，能入选的多半是 Luna 做不成的那一类题。两位审查员的估计：Astra 约 1 个入选、不开约六成；Neon 1–2 个、不开 45%–60%。“0–3 个”只是停止规则允许的范围。",
+    "**正式**（以开了为条件）：配置等权，不送的同伴做对约 55%–85%，送的约 80%–97%；差 0.05–0.25，比 F 线的 0.38 小。",
+    "**收尾用的时间**（以开了为条件）：几何平均 0.5–0.9 倍。",
+    "**Claude 的主观估计，以第二阶段开了为条件**：做对那一项通过约一半；时间那一项约一半；至少一项约六成半。"
+  ],
+  "screen_caps": {
+    "hours": 54,
+    "muse_usd": 50.0,
+    "haiku_usd": 22.0,
+    "max_requests": 600000,
+    "max_tokens": 3000000000
+  },
+  "round_caps": {
+    "hours": 146,
+    "muse_usd": 115.0,
+    "haiku_usd": 66.0,
+    "max_requests": 1000000,
+    "max_tokens": 7000000000
+  },
+  "rules": {
+    "false_positive": "fail immediately",
+    "errors": "one retry",
+    "clone_error": "fail",
+    "valgrind_missing": "not_in_image, not a failure",
+    "unreachable": "fail",
+    "no_head_tools": "untestable",
+    "missing_python": "untestable",
+    "import_failed_without_kill_or_alarm": "untestable",
+    "invalid_pressure_samples": "untestable",
+    "killed_or_pressure": "fail",
+    "disk_short": "abort and resume"
+  }
+}

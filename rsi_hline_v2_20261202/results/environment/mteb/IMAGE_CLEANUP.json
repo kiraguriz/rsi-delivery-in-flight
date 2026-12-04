@@ -1,0 +1,12 @@
+{
+  "task": "mteb-retrieve",
+  "removed": [
+    {
+      "ref": "alexgshaw/mteb-retrieve:20251031",
+      "id": "sha256:99dd676a21fd3124b7b8164cd93e8f0c51f1fdab2f84a831c61049eff78d063d",
+      "task": "mteb-retrieve",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

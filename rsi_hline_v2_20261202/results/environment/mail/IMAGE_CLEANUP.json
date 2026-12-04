@@ -1,0 +1,12 @@
+{
+  "task": "mailman",
+  "removed": [
+    {
+      "ref": "alexgshaw/mailman:20251031",
+      "id": "sha256:04fac73db7e2b4f49d43f09fbc2266a94d70131f07efa1393d370abc059f4094",
+      "task": "mailman",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

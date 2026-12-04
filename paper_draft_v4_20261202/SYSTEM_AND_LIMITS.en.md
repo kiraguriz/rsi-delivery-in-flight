@@ -112,7 +112,8 @@ in flight in 5 of 7 blocks (p = 0.109). We withdrew the split.
   in flight helps only when a stuck peer cannot leave did not hold. The development task's whole-group effect was not
   reproduced elsewhere.
 - Whether the effect on peers holds on configurations chosen by a rule committed in advance was not tested: Round 6
-  selected none of 14 points. Round 6 says nothing against the effect either.
+  selected none of 14 points, and Round 7, with Muse Ember as Actor and Writer, one of 43 where two were needed.
+  Neither says anything against the effect, and neither tells how common such configurations are.
 - With the stop tool, a shorter time to end was not confirmed.
 - The model's locked prediction that a note would be as useful on new tasks as on the development task was refuted
   (Appendix D).
@@ -137,6 +138,7 @@ choices and are not error rates of the whole sequence.
   which the later attempts matter, such as a memory that keeps being revised or a budget spread over several tasks.
   We did not test those settings.
 - One Actor model, one Checker model, one benchmark (Terminal-Bench 2.0; later versions exist and were not used).
+  Round 7's screen used a second Actor, Muse Ember, and tested nothing.
 - The stop tool is ours; RSIAgent has none.
 
 **Measurement.**
@@ -151,7 +153,7 @@ choices and are not error rates of the whole sequence.
   only and did not ask that an asynchronous group yield a note). They are counted as they are.
 - Token ratios of whole groups are imprecise at these sample sizes: in Round 1 the 95% intervals are 0.91–1.13 for the
   primary contrast and 0.89–1.23 against wave, so a saving smaller than about a tenth cannot be told from none.
-- All six rounds and the system-level cells used Haiku as the Checker. In a separate comparison on one task
+- All seven rounds and the system-level cells used Haiku as the Checker. In a separate comparison on one task
   (Appendix G), Muse Ember at low effort accepted more attempts than Haiku and ended groups sooner, while the share of
   accepted attempts that were right did not differ detectably. Two earlier trial groups with Muse at high effort had
   accepted 8 attempts, of which 3 were right; the comparison did not reproduce this. Cells checked by different
@@ -164,11 +166,11 @@ choices and are not error rates of the whole sequence.
 **Conduct of the runs.**
 
 - Blocks and groups broken by infrastructure are reported and not replaced, so several comparisons have fewer pairs
-  or peers than planned (Appendix E lists every started position). The exception is Round 6's screen, whose rules
-  replace one broken group per task.
-- Repairs were made between legs of a run (Appendix A). In the six rounds, repairs of infrastructure changed no rule
-  of judging; in Rounds 1 to 5 they were made before any score of the round was read, and in Round 6 between screening
-  groups whose verdicts had been read. The change to the Writer's check in Round 2 changed a rule after scores had
+  or peers than planned (Appendix E lists every started position). The exceptions are the screens of Rounds 6 and 7,
+  whose rules replace one broken group per task.
+- Repairs were made between legs of a run (Appendix A). In the seven rounds, repairs of infrastructure changed no rule
+  of judging; in Rounds 1 to 5 they were made before any score of the round was read, and in Rounds 6 and 7 between
+  screening groups whose verdicts had been read. The change to the Writer's check in Round 2 changed a rule after scores had
   been read (3.10). In the system-level cells, rules were also changed while practice times were visible and block
   limits were extended on request; those cells are not strictly confirmatory.
 - In Round 6 one leg was ended when the session that had launched it closed, and stayed unattended for about 40 hours.
@@ -176,6 +178,10 @@ choices and are not error rates of the whole sequence.
   and the program could not name a single cause; we committed a ruling (the task's own containers at their limits)
   before its public review and verdict were written. Either ruling ends the same way, because the task's one
   replacement had been used.
+- In Round 7 three repairs were to our own code, and each broken group was ruled an infrastructure fault before its
+  verdict and replaced once. In one of them (`configure-git-webserver`) the public record already showed a Checker
+  cost above gate 5, so the replacement gave that task a second group it would not otherwise have had; it was not
+  selected. A stop with causes on both sides was ruled the task's own and not replaced (Appendix A.12).
 - In sparql × max the order of the parts followed a fixed Williams square. After parts were lost the positions were
   no longer balanced, and the exchangeability the unpaired test assumes is not guaranteed.
 - In that cell the port's leakage guard read the public statements of three tasks on our exclusion list in order to
@@ -191,13 +197,14 @@ our Checker and time limit, cut their time to the end of the attempt to 0.35 (ge
 configurations chosen the same
 way, with a stop tool, the share right of assigned peers was 44 points higher, 34 among peers partway through, and a
 shorter time was not confirmed. Delivering the note in flight did not change the totals of whole groups detectably in
-two rounds with tests fixed in advance, and a screen with rules committed in advance found no new configuration on
-which to test it. The one saving observed for whole groups was in wall-clock time and came with the asynchronous
+two rounds with tests fixed in advance, and two screens with rules committed in advance, with two Actor models,
+found one new configuration on which to test it where two were needed. The one saving observed for whole groups was in wall-clock time and came with the asynchronous
 schedule in Round 1; delivery alone was not shown to change it. Two questions remain open. The first is whether the effect on peers holds on
 configurations chosen by rules written down in advance, and whether it adds up to a gain for the group. Answering it
-needs enough configurations on which attempts without help succeed about half of the time, so that a screen can
-select some, and then whole groups randomized on a pool that took no part in choosing, with grading checked in
-advance and about 200 pairs for half a success at the variation we saw. The second is how common such configurations
+needs, first, enough configurations on which attempts without help succeed about half of the time, so that a screen
+can select some (changing the Actor did not supply them in Round 7: at the lowest effort we could use, Muse Ember
+solved most tasks outright), and then whole groups randomized on a pool that took no part in choosing, with grading
+checked in advance and about 200 pairs for half a success at the variation we saw. The second is how common such configurations
 are in a given pool of tasks and models: configurations in which some attempts fail, the source can be trusted and
 grading is stable. That needs an unbiased sample of the pool, which none of our screens was.
 
@@ -220,3 +227,5 @@ grading is stable. That needs an unbiased sample of the pool, which none of our 
 
 核对后改的（12/02）：Neon、Astra 各做了一次只读核对，Claude 逐条对着原始文件核过再改；逐条的意见、核对结果和改在哪里见 [REVIEW_CHECK.zh-CN.md](REVIEW_CHECK.zh-CN.md)，两份原报告在 [review_20261202/](review_20261202/)。
 这一节改的主要是：7.1 补 max 的配对读法和偏离筛查补记；7.2 和结论的排法归因收窄；第 8 节的评分不一致改成 9.4%–20.6%（检查员对照 26% 单列）、补 Muse high 试跑、冒烟题、G 线筛查顶替的例外、C 线第一格的偏离；“凡有复用都只在同一道题上”。
+
+H 线写进来（12/04，用户：“好，写进去吧”）：第 8 节“没有确认的”加 Round 7（1/43）、“范围”写明 Round 7 换了执行者但没检验任何东西、“测量”的检查员改成七轮、“运行”加 Round 7 的三处代码修复和 configure-git-webserver 照公开记录已过不了门槛 5；第 9 节两处：两次筛查、换执行者没能凑出居中的配置。口径照 [H 线补充 1](../rsi_hline_result_v1_20261204/SUMMARY_ADDENDUM_1.zh-CN.md) 第 3、4 节和[轮末核对](../hline_endreview_check_v1_20261204/README.zh-CN.md)第 15、23 条。

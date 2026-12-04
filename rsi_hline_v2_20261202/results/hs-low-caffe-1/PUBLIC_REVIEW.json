@@ -1,0 +1,162 @@
+{
+  "cell_id": "hs-low-caffe-1",
+  "rows": [],
+  "groups": [],
+  "blocks": [],
+  "processes": [
+    {
+      "process": "rsi-hline2-hs-low-caffe-1-1",
+      "leg": 1,
+      "terminal": true,
+      "abandoned": false,
+      "elapsed_seconds": 99.8233151435852,
+      "vm_stopped": true,
+      "failure": "Docker operation failed: image: Error response from daemon: No such image: sha256:9e48389b917fd4650dda1f64406bd7198bbf20dc1c6b0e5c4d81a3c16369f88c\n",
+      "fixes": [],
+      "unsent_retries": [],
+      "requests_without_result": [],
+      "lock_sha256": "b6fd9e5bcbda70cf63751b3250f1e939584c6eeed62eaa24771978e977f6ef3f",
+      "known_reply_cuts": [],
+      "checker_cuts": {
+        "log_lines": 0,
+        "replies": 0
+      },
+      "muse_error_resends": [],
+      "reverse_check": {
+        "model_calls": 0,
+        "passed": true,
+        "rows": [
+          {
+            "candidate": "empty",
+            "command": "true",
+            "passed": true,
+            "rewards": [
+              0.0,
+              0.0
+            ],
+            "seconds": 17.2,
+            "task": "caffe-cifar-10",
+            "utc": "2026-12-03T07:56:00.203655+00:00"
+          }
+        ],
+        "rule": "Every grading of every candidate must give native reward exactly 0; otherwise the run stops before any model request",
+        "utc": "2026-12-03T07:56:00.203894+00:00"
+      },
+      "failure_type": "InfrastructureFailure",
+      "secured": true,
+      "admission_refusal": {},
+      "stop_reason": null,
+      "storage_fault": {},
+      "infrastructure_faults": [],
+      "abandoned_reason": null,
+      "preflight_fault": {},
+      "pressure": null,
+      "transport": {
+        "COUNT_SKIPPED.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "MUSE_ERROR_RESENDS.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "COMPACTIONS_SKIPPED.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "MUSE_WITHOUT_TOOL_CALL.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "HAIKU_ERROR_RESENDS.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "CAP_TRUNCATIONS.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "PRESSURE_STALE_WAITS.jsonl": {
+          "count": 0,
+          "by": []
+        }
+      },
+      "count_decisions": {
+        "skipped": 0,
+        "counted": 0
+      },
+      "pressure_groups": null,
+      "muse_usage": {
+        "requests": 0,
+        "count_requests": 0,
+        "tokens": 0,
+        "tokens_upper": 0,
+        "booked_tokens": 0,
+        "usd": 0.0,
+        "unknown": 0,
+        "resent": 0,
+        "input_tokens": 0,
+        "output_tokens": 0,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0,
+        "missing_usage": 0,
+        "rate_limits": 0,
+        "rate_limit_retries": 0
+      },
+      "cost_by_provider": {
+        "muse": {
+          "requests": 0,
+          "count_requests": 0,
+          "tokens": 0,
+          "tokens_upper": 0,
+          "booked_tokens": 0,
+          "usd": 0.0,
+          "unknown": 0,
+          "resent": 0
+        },
+        "haiku": {
+          "requests": 0,
+          "count_requests": 0,
+          "tokens": 0,
+          "tokens_upper": 0,
+          "booked_tokens": 0,
+          "usd": 0.0,
+          "unknown": 0,
+          "resent": 0
+        }
+      }
+    }
+  ],
+  "phases": [],
+  "sections": [],
+  "utc": "2026-12-03T08:04:20Z",
+  "scores_read": false,
+  "reviewer_comment": "公开故障分类 infra",
+  "summary": {
+    "gave_up": 0,
+    "stop_refusals": 0,
+    "barrier": {
+      "groups": 0,
+      "unreleased": 0,
+      "reasons": {
+        "note": 0,
+        "no_note": 0,
+        "timeout": 0
+      },
+      "seconds": null
+    },
+    "blocks_started": [],
+    "clean_groups": 0,
+    "ended_before_ready": [],
+    "note_groups": 0,
+    "randomized_peers": 0,
+    "unclean_peers": [],
+    "deliver": 0,
+    "withhold": 0,
+    "unclean_groups": [],
+    "positions": 0,
+    "graded": 0,
+    "ended_without_score": []
+  },
+  "files_opened": "START, PUBLIC_LOCK, GROUP, phase-result, phase*_INTERRUPTED, BLOCK, LEG, SCHEDULE, TERMINAL, CLEANUP, ABANDONED and the names of the ending markers; never a score, delivery inputs and receipt, BOARD, SOURCE, known reply cut logs, transport log counts and the WORK_START lock digest, SPLIT, BARRIER, LATE_NOTE, writer reply markers, attempt audit seals, stop refusal counts and provider ledgers"
+}

@@ -1,0 +1,10 @@
+{
+  "task": "cobol-modernization",
+  "ref": "alexgshaw/cobol-modernization:20251031",
+  "id": "sha256:593ab9df3d83f771e927888b2d9436b380cdf7ec4d0af2a9f0802d541edebba0",
+  "digests": [
+    "alexgshaw/cobol-modernization@sha256:593ab9df3d83f771e927888b2d9436b380cdf7ec4d0af2a9f0802d541edebba0"
+  ],
+  "bytes": 162020401,
+  "seconds": 0.4789405409246683
+}

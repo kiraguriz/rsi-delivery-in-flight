@@ -1,0 +1,12 @@
+{
+  "task": "nginx-request-logging",
+  "removed": [
+    {
+      "ref": "alexgshaw/nginx-request-logging:20251031",
+      "id": "sha256:693e64431a0dbf45952e8b91a298d54fd60247e501c6623fb8fa3ebc07fc3d3d",
+      "task": "nginx-request-logging",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

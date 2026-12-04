@@ -1,0 +1,12 @@
+{
+  "task": "adaptive-rejection-sampler",
+  "removed": [
+    {
+      "ref": "alexgshaw/adaptive-rejection-sampler:20251031",
+      "id": "sha256:985bed39e8448bc95f138b5f766b59003a95c4be171c96af8e76448338f3dd8f",
+      "task": "adaptive-rejection-sampler",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

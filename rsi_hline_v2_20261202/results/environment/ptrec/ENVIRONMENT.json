@@ -1,0 +1,35 @@
+{
+  "task": "pytorch-model-recovery",
+  "short": "ptrec",
+  "checks": {
+    "disk": {
+      "status": "pass",
+      "reason": "Docker 磁盘",
+      "free_bytes": 124290023424,
+      "seconds": 0.319763874867931
+    },
+    "workdir": {
+      "status": "pass",
+      "reason": "/app"
+    },
+    "reverse": {
+      "status": "pass",
+      "reason": "两次均为零",
+      "attempts": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "seconds": 45.730956833809614
+    },
+    "clone": {
+      "status": "pass",
+      "reason": "克隆和清理完成",
+      "seconds": 15.028336999937892
+    }
+  },
+  "status": "pass",
+  "lock_sha256": "67fbf64912840c1bad2863b178f52f21b9196e842e2cc4a660c169e16e1ce078",
+  "image_sha256": "ce46a7f0e3b1c9844e0cff3b26cd61c77cceae18f5fe975534a25c00e12da5ff"
+}

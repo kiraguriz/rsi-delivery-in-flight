@@ -1,0 +1,12 @@
+{
+  "task": "caffe-cifar-10",
+  "removed": [
+    {
+      "ref": "alexgshaw/caffe-cifar-10:20251031",
+      "id": "sha256:5b54d6e8f1b392cdeb819e28215853f500b72b8e08b91270c7a3693bf44d1fe2",
+      "task": "caffe-cifar-10",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

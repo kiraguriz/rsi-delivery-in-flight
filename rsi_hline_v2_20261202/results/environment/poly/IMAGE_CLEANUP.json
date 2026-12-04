@@ -1,0 +1,12 @@
+{
+  "task": "polyglot-c-py",
+  "removed": [
+    {
+      "ref": "alexgshaw/polyglot-c-py:20251031",
+      "id": "sha256:0f1c3b7816d70cf5551573fd6aeef76893f2ae3000be2419997b6871b5d987ed",
+      "task": "polyglot-c-py",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

@@ -1,0 +1,12 @@
+{
+  "task": "query-optimize",
+  "removed": [
+    {
+      "ref": "alexgshaw/query-optimize:20251031",
+      "id": "sha256:28de7da87004eab5b29bd5eaf1823579bc5b73ccea4b80349a5623185770da14",
+      "task": "query-optimize",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

@@ -1,0 +1,19 @@
+{
+  "epoch": 1796260582.590579,
+  "public_sha256": "163a9b4b7d578d7f4eefeeae9855250b514889bfb7c9773e4339b7d53497aa3a",
+  "category": "task",
+  "reasons": [
+    {
+      "level": "group",
+      "ledger": "muse",
+      "item": "tokens",
+      "group": "b01-sh",
+      "reason": "Group request/token/cost guard reached",
+      "epoch": 1796260531.4247282
+    },
+    "Group request/token/cost guard reached",
+    "group admission guard reached",
+    "missing or failed delivery audit"
+  ],
+  "ruling_sha256": null
+}

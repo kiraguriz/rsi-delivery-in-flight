@@ -1,0 +1,12 @@
+{
+  "task": "multi-source-data-merger",
+  "removed": [
+    {
+      "ref": "alexgshaw/multi-source-data-merger:20251031",
+      "id": "sha256:8b32782078ff7383a1b4e5d3cecca8ce287e30f50bb4c0e5db009a18064e666e",
+      "task": "multi-source-data-merger",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

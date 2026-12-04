@@ -1,0 +1,12 @@
+{
+  "task": "headless-terminal",
+  "removed": [
+    {
+      "ref": "alexgshaw/headless-terminal:20251031",
+      "id": "sha256:eb7e209672bf6cef2785fafd9e13509b10626c327bcc2b37f5bf40ca83eaf3aa",
+      "task": "headless-terminal",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

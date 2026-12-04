@@ -1,0 +1,12 @@
+{
+  "task": "build-pmars",
+  "removed": [
+    {
+      "ref": "alexgshaw/build-pmars:20251031",
+      "id": "sha256:57a82706f7491e0b2d1ff7e927e97ae5339892dd09c47ac43290b4ba1f5abc6f",
+      "task": "build-pmars",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

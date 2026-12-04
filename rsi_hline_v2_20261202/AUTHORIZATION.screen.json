@@ -1,0 +1,45 @@
+{
+  "approved_by_user": true,
+  "run_family": "rsi-ladder",
+  "cell_id": "screen",
+  "user_approval_text": "用户 12/02：“1和2都可以试试。换模型可以换那个Muse 我之前说可以跟Haiku互相换的那个模型”。Claude 的理解是 Muse Ember 换掉 Luna 当执行者和写手、检查员仍用 Haiku high，已在回复里告诉用户。这一轮的筛查（39 道题按锁里的次序，low 起、只往 medium 挪；上限 54 小时、Muse $50、Haiku $22、60 万请求、30 亿 token；整轮 146 小时、Muse $115、Haiku $66）按用户 11/10、11/23 的交托由 Claude 定预算发起，用户没有逐项批准。Claude 开筛前已告诉用户。",
+  "lock_sha256": "67fbf64912840c1bad2863b178f52f21b9196e842e2cc4a660c169e16e1ce078",
+  "source_sha256": "a1835f5a1d48555d85a828671bf5c77871b4119ac9cca8580283722047e19da4",
+  "screen_caps": {
+    "hours": 54,
+    "muse_usd": 50.0,
+    "haiku_usd": 22.0,
+    "max_requests": 600000,
+    "max_tokens": 3000000000
+  },
+  "round_caps": {
+    "hours": 146,
+    "muse_usd": 115.0,
+    "haiku_usd": 66.0,
+    "max_requests": 1000000,
+    "max_tokens": 7000000000
+  },
+  "source_changes": [
+    {
+      "date": "2026-12-02",
+      "previous_source_sha256": "fc1de52b086c911ce8597c1d0f22aa8dd10e7f1534c49125fce05ea1e6c23475",
+      "source_sha256": "9dc05a26db2bad18d6766f7d3f4fa6969dd0aacb34326891fce5d8319d41cca0",
+      "note": "FIX_SCREEN_1.zh-CN.md",
+      "why": "筛查中途 hs-low-kvgrpc-1 被我们自己的代码停下：Docker 外壳把检查员探测服务时程序自己输出的“Connection refused”当成 Docker 守护进程故障。按最小改动修了 cleanup.py 的这一条判断，别的规则、上限、锁都没动；按用户 11/10、11/23 的交托由 Claude 改绑新的代码哈希。"
+    },
+    {
+      "date": "2026-12-03",
+      "previous_source_sha256": "9dc05a26db2bad18d6766f7d3f4fa6969dd0aacb34326891fce5d8319d41cca0",
+      "source_sha256": "eca72dcd6e450e51d10baf7bca0c077f3af63f1724082b3ebeafd2868337f6c8",
+      "note": "FIX_SCREEN_2.zh-CN.md",
+      "why": "筛查中途 hs-low-gitweb-1 被我们的解码器停下：Muse 回的 done 把数组参数写成了 JSON 字符串，这句格式报错不在已知结局里。按最小改动把三句“参数和格式对不上”的报错算作只结束那一次尝试的已知结局（muse_actor.py、endings.py），别的规则、上限、锁都没动；按用户 11/10、11/23 的交托由 Claude 改绑新的代码哈希。"
+    },
+    {
+      "date": "2026-12-03",
+      "previous_source_sha256": "eca72dcd6e450e51d10baf7bca0c077f3af63f1724082b3ebeafd2868337f6c8",
+      "source_sha256": "a1835f5a1d48555d85a828671bf5c77871b4119ac9cca8580283722047e19da4",
+      "note": "FIX_SCREEN_3.zh-CN.md",
+      "why": "筛查中途 hs-low-caffe-1 在开组前停下：我们的镜像清理只按名字比对，删 configure-git-webserver 的镜像时把技术检查按 ID 固定用的同一份镜像一起删了。按最小改动让清理也按 ID 比对（images.py），镜像按原摘要拉回；别的规则、上限、锁都没动；按用户 11/10、11/23 的交托由 Claude 改绑新的代码哈希。"
+    }
+  ]
+}

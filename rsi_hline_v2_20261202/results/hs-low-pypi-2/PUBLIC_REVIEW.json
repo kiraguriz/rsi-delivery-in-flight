@@ -1,0 +1,901 @@
+{
+  "cell_id": "hs-low-pypi-2",
+  "rows": [
+    {
+      "id": "b01-sh-a1",
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 1,
+      "started": true,
+      "start_epoch": 1796301937.655931,
+      "ended": true,
+      "actor_status": "done",
+      "state": "actor_ended",
+      "active_seconds": 129.10401797294617,
+      "turns": null,
+      "round": 1,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "muse_dispatch_epochs": [
+        1796301937.9460568,
+        1796301940.594383,
+        1796301944.0834508,
+        1796301947.818342,
+        1796301952.249739,
+        1796301957.500135,
+        1796301963.5764961,
+        1796301965.375492,
+        1796301974.7461069,
+        1796301977.346038,
+        1796301979.292522
+      ],
+      "muse_longest_no_tool": 0,
+      "muse_output_full": 0,
+      "muse_no_tool": 0,
+      "muse_unknown": false,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "submitted",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1796302066.759949,
+      "requests_after_note_ready": 0,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a2",
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 2,
+      "started": true,
+      "start_epoch": 1796301977.668915,
+      "ended": true,
+      "actor_status": "done",
+      "state": "actor_ended",
+      "active_seconds": 102.98501706123352,
+      "turns": null,
+      "round": 1,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "muse_dispatch_epochs": [
+        1796301978.029542,
+        1796301979.5870342,
+        1796301981.1364381,
+        1796301982.46295,
+        1796301988.707962,
+        1796301994.191726,
+        1796301995.208951,
+        1796302004.33309,
+        1796302008.6902468
+      ],
+      "muse_longest_no_tool": 0,
+      "muse_output_full": 0,
+      "muse_no_tool": 0,
+      "muse_unknown": false,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "submitted",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1796302080.653932,
+      "requests_after_note_ready": 0,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a3",
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 3,
+      "started": true,
+      "start_epoch": 1796302017.679507,
+      "ended": true,
+      "actor_status": "done",
+      "state": "actor_ended",
+      "active_seconds": 116.68594980239868,
+      "turns": null,
+      "round": 1,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "muse_dispatch_epochs": [
+        1796302018.0061781,
+        1796302019.682921,
+        1796302029.903373,
+        1796302034.295857,
+        1796302039.5705018,
+        1796302041.165751,
+        1796302043.576181,
+        1796302049.3773508,
+        1796302051.7715251,
+        1796302052.375096,
+        1796302053.4646661
+      ],
+      "muse_longest_no_tool": 1,
+      "muse_output_full": 0,
+      "muse_no_tool": 1,
+      "muse_unknown": false,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "submitted",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1796302134.3654568,
+      "requests_after_note_ready": 0,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a4",
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 4,
+      "started": true,
+      "start_epoch": 1796302057.680802,
+      "ended": true,
+      "actor_status": "done",
+      "state": "actor_ended",
+      "active_seconds": 111.67297792434692,
+      "turns": null,
+      "round": 1,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "muse_dispatch_epochs": [
+        1796302058.001336,
+        1796302060.2547488,
+        1796302061.128196,
+        1796302063.364825,
+        1796302064.659595,
+        1796302071.740418,
+        1796302073.863832,
+        1796302079.823307,
+        1796302083.151885,
+        1796302085.225089
+      ],
+      "muse_longest_no_tool": 0,
+      "muse_output_full": 0,
+      "muse_no_tool": 0,
+      "muse_unknown": false,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "submitted",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1796302169.35378,
+      "requests_after_note_ready": 4,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a5",
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 5,
+      "started": true,
+      "start_epoch": 1796302097.691274,
+      "ended": true,
+      "actor_status": null,
+      "state": "interrupted",
+      "active_seconds": 227.57906198501587,
+      "turns": null,
+      "round": 2,
+      "marks": [
+        "INTERRUPTED_KNOWN"
+      ],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "muse_dispatch_epochs": [
+        1796302098.2257988,
+        1796302100.843006,
+        1796302106.407042
+      ],
+      "muse_longest_no_tool": 0,
+      "muse_output_full": 1,
+      "muse_no_tool": 0,
+      "muse_unknown": false,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "other",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1796302325.270336,
+      "requests_after_note_ready": 3,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a6",
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 6,
+      "started": true,
+      "start_epoch": 1796302137.700393,
+      "ended": true,
+      "actor_status": "done",
+      "state": "actor_ended",
+      "active_seconds": 96.73110914230347,
+      "turns": null,
+      "round": 2,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "muse_dispatch_epochs": [
+        1796302138.055088,
+        1796302139.731957,
+        1796302140.347908,
+        1796302141.555731,
+        1796302142.577726,
+        1796302143.196665,
+        1796302145.919619,
+        1796302147.129299,
+        1796302147.833855,
+        1796302150.560249,
+        1796302157.6316411,
+        1796302165.3370361,
+        1796302168.523959,
+        1796302169.903647,
+        1796302172.634613
+      ],
+      "muse_longest_no_tool": 2,
+      "muse_output_full": 0,
+      "muse_no_tool": 5,
+      "muse_unknown": false,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "submitted",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1796302234.431502,
+      "requests_after_note_ready": 15,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a7",
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 7,
+      "started": true,
+      "start_epoch": 1796302177.70128,
+      "ended": true,
+      "actor_status": "done",
+      "state": "actor_ended",
+      "active_seconds": 106.61903285980225,
+      "turns": null,
+      "round": 2,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "muse_dispatch_epochs": [
+        1796302178.0818849,
+        1796302180.6855628,
+        1796302190.098173,
+        1796302195.579865,
+        1796302200.293026,
+        1796302210.622035,
+        1796302213.3949518,
+        1796302216.528022
+      ],
+      "muse_longest_no_tool": 0,
+      "muse_output_full": 0,
+      "muse_no_tool": 0,
+      "muse_unknown": false,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "submitted",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1796302284.320313,
+      "requests_after_note_ready": 8,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    },
+    {
+      "id": "b01-sh-a8",
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "part": "sh",
+      "kind": "attempt",
+      "n": 8,
+      "started": true,
+      "start_epoch": 1796302217.7103481,
+      "ended": true,
+      "actor_status": "done",
+      "state": "actor_ended",
+      "active_seconds": 118.95235776901245,
+      "turns": null,
+      "round": 2,
+      "marks": [],
+      "memory": null,
+      "note_delivered": false,
+      "graded": true,
+      "block": 1,
+      "muse_dispatch_epochs": [
+        1796302218.047201,
+        1796302220.742101,
+        1796302224.8217402,
+        1796302230.927219,
+        1796302236.652378,
+        1796302238.134939,
+        1796302245.6154351,
+        1796302249.070685,
+        1796302251.101896,
+        1796302253.828513,
+        1796302256.428525
+      ],
+      "muse_longest_no_tool": 0,
+      "muse_output_full": 0,
+      "muse_no_tool": 0,
+      "muse_unknown": false,
+      "position_faults": [],
+      "mode": "screen_hold",
+      "stop_tool": false,
+      "stop_refusals": 0,
+      "ending": "submitted",
+      "received": false,
+      "receipt_epoch": null,
+      "saw_note": false,
+      "end_epoch": 1796302336.662706,
+      "requests_after_note_ready": 11,
+      "delivery_request": null,
+      "delivery_seconds": null,
+      "audit_passed": true
+    }
+  ],
+  "groups": [
+    {
+      "group": "b01-sh",
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "mode": "screen_hold",
+      "block": 1,
+      "source_position": "b01-sh-a1",
+      "practice_seconds": 399.00704884529114,
+      "note_ready_seconds": 136.10912895202637,
+      "seconds": 399.00704884529114,
+      "source_seconds": 129.10429191589355,
+      "early_items": 0,
+      "memory_wait_seconds": 0.0,
+      "statuses": {
+        "done": 7,
+        "null": 1
+      },
+      "attempt_seconds": [
+        129.10429191589355,
+        102.98745512962341,
+        116.68812394142151,
+        111.67402291297913,
+        227.58075189590454,
+        96.7317430973053,
+        106.62012887001038,
+        118.9528877735138
+      ],
+      "writer": {
+        "ready_epoch": 1796302073.764786,
+        "replies": 2,
+        "seconds": 7.006,
+        "sha256": "f6dab23e842242c5c26708107f22d9ec907e122fe1093c1af77f606263c6275d",
+        "state": "note"
+      },
+      "first_start_epoch": 1796301937.655657,
+      "note_ready_epoch": 1796302073.764786,
+      "finished": true,
+      "split": {
+        "cell": "hs-low-pypi-2",
+        "group": "b01-sh",
+        "in_flight": [
+          "b01-sh-a2",
+          "b01-sh-a3",
+          "b01-sh-a4"
+        ],
+        "ready_epoch": 1796302073.764786,
+        "registered_epoch": 1796302066.759967,
+        "schema": "rsi-hline/2-hold",
+        "source_epoch": 1796302066.759949,
+        "starts": {
+          "b01-sh-a2": 1796301977.666477,
+          "b01-sh-a3": 1796302017.6773329,
+          "b01-sh-a4": 1796302057.679757
+        },
+        "utc": "2026-12-03T12:47:53.764803+00:00",
+        "withhold": [
+          "b01-sh-a2",
+          "b01-sh-a3",
+          "b01-sh-a4"
+        ]
+      },
+      "hold": {
+        "cell": "hs-low-pypi-2",
+        "group": "b01-sh",
+        "in_flight": [
+          "b01-sh-a2",
+          "b01-sh-a3",
+          "b01-sh-a4"
+        ],
+        "ready_epoch": 1796302073.764786,
+        "registered_epoch": 1796302066.759967,
+        "schema": "rsi-hline/2-hold",
+        "source_epoch": 1796302066.759949,
+        "starts": {
+          "b01-sh-a2": 1796301977.666477,
+          "b01-sh-a3": 1796302017.6773329,
+          "b01-sh-a4": 1796302057.679757
+        },
+        "utc": "2026-12-03T12:47:53.764803+00:00",
+        "withhold": [
+          "b01-sh-a2",
+          "b01-sh-a3",
+          "b01-sh-a4"
+        ]
+      },
+      "has_note": true,
+      "barrier": {
+        "cell": "hs-low-pypi-2",
+        "deadline": 1796302126.759967,
+        "free_slots": 1,
+        "group": "b01-sh",
+        "held_starts": 0,
+        "reason": "note",
+        "registered_epoch": 1796302066.759967,
+        "released_epoch": 1796302073.764786,
+        "running_at_release": [
+          "b01-sh-a2",
+          "b01-sh-a3",
+          "b01-sh-a4"
+        ],
+        "schema": "rsi-hline/2-barrier",
+        "source": "b01-sh-a1",
+        "source_epoch": 1796302066.759949,
+        "source_to_registered_seconds": 1.811981201171875e-05,
+        "started_before_source": [
+          "b01-sh-a1",
+          "b01-sh-a2",
+          "b01-sh-a3",
+          "b01-sh-a4"
+        ],
+        "unstarted": 4,
+        "waited_seconds": 7.004827999975532
+      },
+      "barrier_start": {
+        "deadline": 1796302126.759967,
+        "epoch": 1796302066.759967,
+        "group": "b01-sh",
+        "kind": "barrier_start",
+        "registered_epoch": 1796302066.759967,
+        "source": "b01-sh-a1",
+        "source_epoch": 1796302066.759949,
+        "utc": "2026-12-03T12:47:46.760052+00:00"
+      },
+      "late_note": false,
+      "registered_starts": {
+        "b01-sh-a1": 1796301937.655657,
+        "b01-sh-a2": 1796301977.666477,
+        "b01-sh-a3": 1796302017.6773329,
+        "b01-sh-a4": 1796302057.679757,
+        "b01-sh-a5": 1796302097.689584,
+        "b01-sh-a6": 1796302137.699759,
+        "b01-sh-a7": 1796302177.700184,
+        "b01-sh-a8": 1796302217.7098181
+      },
+      "peers": [
+        {
+          "id": "b01-sh-a2",
+          "group": "b01-sh",
+          "block": 1,
+          "arm": "withhold",
+          "start_epoch": 1796301977.666477,
+          "end_epoch": 1796302080.653932,
+          "ready_epoch": 1796302073.764786,
+          "remaining_seconds": 6.889146089553833,
+          "age_at_ready": 96.09830904006958,
+          "started_after_source": false,
+          "met_later_start": false,
+          "met_deliver_then_start": false,
+          "ending": "done",
+          "actor_status": "done",
+          "unknown_request": false,
+          "received": false,
+          "received_after_seconds": null,
+          "requests_after_ready": 0,
+          "ended_before_ready": false,
+          "boundary_within_2s": false
+        },
+        {
+          "id": "b01-sh-a3",
+          "group": "b01-sh",
+          "block": 1,
+          "arm": "withhold",
+          "start_epoch": 1796302017.6773329,
+          "end_epoch": 1796302134.3654568,
+          "ready_epoch": 1796302073.764786,
+          "remaining_seconds": 60.60067081451416,
+          "age_at_ready": 56.08745312690735,
+          "started_after_source": false,
+          "met_later_start": true,
+          "met_deliver_then_start": false,
+          "ending": "done",
+          "actor_status": "done",
+          "unknown_request": false,
+          "received": false,
+          "received_after_seconds": null,
+          "requests_after_ready": 0,
+          "ended_before_ready": false,
+          "boundary_within_2s": false
+        },
+        {
+          "id": "b01-sh-a4",
+          "group": "b01-sh",
+          "block": 1,
+          "arm": "withhold",
+          "start_epoch": 1796302057.679757,
+          "end_epoch": 1796302169.35378,
+          "ready_epoch": 1796302073.764786,
+          "remaining_seconds": 95.58899402618408,
+          "age_at_ready": 16.085028886795044,
+          "started_after_source": false,
+          "met_later_start": true,
+          "met_deliver_then_start": false,
+          "ending": "done",
+          "actor_status": "done",
+          "unknown_request": false,
+          "received": false,
+          "received_after_seconds": null,
+          "requests_after_ready": 4,
+          "ended_before_ready": false,
+          "boundary_within_2s": false
+        }
+      ],
+      "timing_boundaries": [],
+      "audit_inputs_sha256": "90e9ec79e46479ab1081d9a600f016fc883ea8a20ce5cab92e56eff140d63062",
+      "starts_before_registration": [
+        "b01-sh-a1",
+        "b01-sh-a2",
+        "b01-sh-a3",
+        "b01-sh-a4"
+      ],
+      "in_flight_count": 3,
+      "writer_replies": 2,
+      "empty_retries": 0,
+      "no_note_reason": null,
+      "writer_rejections": [
+        {
+          "reason": "its note had 2015 characters, over the 2000-character limit",
+          "request_id": "2ea0fac072254f0ca2d4ec4debcc01c5",
+          "retry": true,
+          "utc": "2026-12-03T12:47:50.334022+00:00"
+        }
+      ],
+      "faults": [],
+      "checker_cuts": {
+        "log_lines": 0,
+        "replies": 0
+      },
+      "task_faults": [],
+      "reasons": [],
+      "clean": true,
+      "haiku_usage": {
+        "requests": 204,
+        "count_requests": 102,
+        "tokens": 1436667,
+        "tokens_upper": 1436667,
+        "booked_tokens": 1436667,
+        "usd": 0.06576414500000001,
+        "unknown": 0,
+        "resent": 0
+      },
+      "muse_usage": {
+        "requests": 80,
+        "count_requests": 0,
+        "tokens": 759399,
+        "tokens_upper": 759399,
+        "booked_tokens": 759399,
+        "usd": 0.09774316400000001,
+        "unknown": 0,
+        "resent": 0,
+        "input_tokens": 157039,
+        "output_tokens": 160544,
+        "cache_read_input_tokens": 441816,
+        "cache_creation_input_tokens": 0,
+        "missing_usage": 0,
+        "rate_limits": 0,
+        "rate_limit_retries": 0
+      },
+      "muse_usd": 0.09774316400000001,
+      "haiku_usd": 0.06576414500000001,
+      "total_usd": 0.16350730900000005
+    }
+  ],
+  "blocks": [
+    {
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "leg": 1,
+      "block": 1,
+      "planned": [
+        "screen_hold"
+      ],
+      "finished": true,
+      "order": [
+        "screen_hold"
+      ],
+      "part_seconds": {
+        "screen_hold": 433
+      },
+      "groups": {
+        "screen_hold": "b01-sh"
+      },
+      "groups_started_order": [
+        "screen_hold"
+      ],
+      "attempt_states": {
+        "screen_hold": {
+          "b01-sh-a1": "completed",
+          "b01-sh-a2": "completed",
+          "b01-sh-a3": "completed",
+          "b01-sh-a4": "completed",
+          "b01-sh-a5": "interrupted_known",
+          "b01-sh-a6": "completed",
+          "b01-sh-a7": "completed",
+          "b01-sh-a8": "completed"
+        }
+      },
+      "clean": {
+        "screen_hold": true
+      },
+      "whole": true
+    }
+  ],
+  "processes": [
+    {
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "leg": 1,
+      "terminal": true,
+      "abandoned": false,
+      "elapsed_seconds": 564.9763300418854,
+      "vm_stopped": true,
+      "failure": null,
+      "fixes": [
+        "rsi_ladder_v2_20261110",
+        "rsi_ladder_v2_20261110",
+        "rsi_ladder_v2_20261110",
+        "haiku_cap_closed_v1_20261111",
+        "original_curriculum_output_v1_20261111",
+        "rsi_hline_v2_20261202",
+        "ledger_read_wait_v1_20261124",
+        "writer_concrete_v3_20261124",
+        "task_limit_stall_v1_20261126",
+        "rsi_hline_v2_20261202",
+        "rsi_hline_v2_20261202"
+      ],
+      "unsent_retries": [],
+      "requests_without_result": [],
+      "lock_sha256": "7c0e256dac21df6eb03efcac860fd076464a06a443cc5ea88e9853fa0505e9bf",
+      "known_reply_cuts": [],
+      "checker_cuts": {
+        "log_lines": 0,
+        "replies": 0
+      },
+      "muse_error_resends": [],
+      "reverse_check": {
+        "model_calls": 0,
+        "passed": true,
+        "rows": [
+          {
+            "candidate": "empty",
+            "command": "true",
+            "passed": true,
+            "rewards": [
+              0.0,
+              0.0
+            ],
+            "seconds": 29.6,
+            "task": "pypi-server",
+            "utc": "2026-12-03T12:45:16.826927+00:00"
+          }
+        ],
+        "rule": "Every grading of every candidate must give native reward exactly 0; otherwise the run stops before any model request",
+        "utc": "2026-12-03T12:45:16.827163+00:00"
+      },
+      "failure_type": null,
+      "secured": true,
+      "admission_refusal": {},
+      "stop_reason": null,
+      "storage_fault": {},
+      "infrastructure_faults": [],
+      "abandoned_reason": null,
+      "preflight_fault": {},
+      "pressure": null,
+      "transport": {
+        "COUNT_SKIPPED.jsonl": {
+          "count": 81,
+          "by": [
+            {
+              "block": 1,
+              "part": "sh",
+              "count": 80
+            },
+            {
+              "block": null,
+              "part": null,
+              "count": 1
+            }
+          ]
+        },
+        "MUSE_ERROR_RESENDS.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "COMPACTIONS_SKIPPED.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "MUSE_WITHOUT_TOOL_CALL.jsonl": {
+          "count": 6,
+          "by": [
+            {
+              "block": 1,
+              "part": "sh",
+              "count": 6
+            }
+          ]
+        },
+        "HAIKU_ERROR_RESENDS.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "CAP_TRUNCATIONS.jsonl": {
+          "count": 0,
+          "by": []
+        },
+        "PRESSURE_STALE_WAITS.jsonl": {
+          "count": 3,
+          "by": [
+            {
+              "block": null,
+              "part": null,
+              "count": 3
+            }
+          ]
+        }
+      },
+      "count_decisions": {
+        "skipped": 81,
+        "counted": 0
+      },
+      "pressure_groups": null,
+      "muse_usage": {
+        "requests": 81,
+        "count_requests": 0,
+        "tokens": 759922,
+        "tokens_upper": 759922,
+        "booked_tokens": 759922,
+        "usd": 0.09781946400000001,
+        "unknown": 0,
+        "resent": 0,
+        "input_tokens": 157502,
+        "output_tokens": 160604,
+        "cache_read_input_tokens": 441816,
+        "cache_creation_input_tokens": 0,
+        "missing_usage": 0,
+        "rate_limits": 0,
+        "rate_limit_retries": 0
+      },
+      "cost_by_provider": {
+        "muse": {
+          "requests": 81,
+          "count_requests": 0,
+          "tokens": 759922,
+          "tokens_upper": 759922,
+          "booked_tokens": 759922,
+          "usd": 0.09781946400000001,
+          "unknown": 0,
+          "resent": 0
+        },
+        "haiku": {
+          "requests": 210,
+          "count_requests": 105,
+          "tokens": 1453265,
+          "tokens_upper": 1453265,
+          "booked_tokens": 1453265,
+          "usd": 0.06707894500000001,
+          "unknown": 0,
+          "resent": 0
+        }
+      }
+    }
+  ],
+  "phases": [],
+  "sections": [
+    {
+      "process": "rsi-hline2-hs-low-pypi-2-1",
+      "section": "b01-sh practice",
+      "seconds": 399.0
+    }
+  ],
+  "utc": "2026-12-03T12:52:54Z",
+  "scores_read": false,
+  "reviewer_comment": "公开故障分类 clean",
+  "summary": {
+    "gave_up": 0,
+    "stop_refusals": 0,
+    "barrier": {
+      "groups": 1,
+      "unreleased": 0,
+      "reasons": {
+        "note": 1,
+        "no_note": 0,
+        "timeout": 0
+      },
+      "seconds": {
+        "min": 7.004827999975532,
+        "median": 7.004827999975532,
+        "max": 7.004827999975532
+      }
+    },
+    "blocks_started": [
+      1
+    ],
+    "clean_groups": 1,
+    "ended_before_ready": [],
+    "note_groups": 1,
+    "randomized_peers": 3,
+    "unclean_peers": [],
+    "deliver": 0,
+    "withhold": 3,
+    "unclean_groups": [],
+    "positions": 8,
+    "graded": 8,
+    "ended_without_score": []
+  },
+  "files_opened": "START, PUBLIC_LOCK, GROUP, phase-result, phase*_INTERRUPTED, BLOCK, LEG, SCHEDULE, TERMINAL, CLEANUP, ABANDONED and the names of the ending markers; never a score, delivery inputs and receipt, BOARD, SOURCE, known reply cut logs, transport log counts and the WORK_START lock digest, SPLIT, BARRIER, LATE_NOTE, writer reply markers, attempt audit seals, stop refusal counts and provider ledgers"
+}

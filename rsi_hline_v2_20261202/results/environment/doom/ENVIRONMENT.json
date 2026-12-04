@@ -1,0 +1,35 @@
+{
+  "task": "make-doom-for-mips",
+  "short": "doom",
+  "checks": {
+    "disk": {
+      "status": "pass",
+      "reason": "Docker 磁盘",
+      "free_bytes": 126576824320,
+      "seconds": 0.14494983293116093
+    },
+    "workdir": {
+      "status": "pass",
+      "reason": "/app"
+    },
+    "reverse": {
+      "status": "pass",
+      "reason": "两次均为零",
+      "attempts": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "seconds": 83.0904594999738
+    },
+    "clone": {
+      "status": "pass",
+      "reason": "克隆和清理完成",
+      "seconds": 2.4051299588754773
+    }
+  },
+  "status": "pass",
+  "lock_sha256": "67fbf64912840c1bad2863b178f52f21b9196e842e2cc4a660c169e16e1ce078",
+  "image_sha256": "b65c84bea88931a95ced66f4de25b8b70e41d9c4341c1db45570e9298e2db9b0"
+}

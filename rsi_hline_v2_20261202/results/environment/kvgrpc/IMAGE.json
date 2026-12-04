@@ -1,0 +1,10 @@
+{
+  "task": "kv-store-grpc",
+  "ref": "alexgshaw/kv-store-grpc:20251031",
+  "id": "sha256:3399400800dcb207634daa42bc1b052e831e285cc9d221eea66c47bc0fc79791",
+  "digests": [
+    "alexgshaw/kv-store-grpc@sha256:3399400800dcb207634daa42bc1b052e831e285cc9d221eea66c47bc0fc79791"
+  ],
+  "bytes": 44171671,
+  "seconds": 0.44934733398258686
+}

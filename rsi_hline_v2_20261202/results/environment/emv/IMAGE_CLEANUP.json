@@ -1,0 +1,12 @@
+{
+  "task": "extract-moves-from-video",
+  "removed": [
+    {
+      "ref": "alexgshaw/extract-moves-from-video:20251031",
+      "id": "sha256:14a9dcca7d08ce53c5a0ed9fbd663a996ef28f207c199ed69d9ccf6064f8b184",
+      "task": "extract-moves-from-video",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

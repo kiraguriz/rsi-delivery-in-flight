@@ -1,0 +1,10 @@
+{
+  "epoch": 1796261145.610244,
+  "files": {
+    "rsi-hline2-hs-low-kvgrpc-1-1/FAILURE.json": "03463ff99f71f27b6c6e20a0f05e770b687e6c0d784d4e93ff800b4e46092f77",
+    "rsi-hline2-hs-low-kvgrpc-1-1/TERMINAL.json": "2b0a9c7a47d83d3a1317bb22468d52de363d4f1fc41ccba62b3932ed5ffcfa21",
+    "rsi-hline2-hs-low-kvgrpc-1-1/PRESSURE.json": "130e6b6de286c046a84992c83492f3517323ebd5ba1f1f8ed9277cd3440ca3c7",
+    "rsi-hline2-hs-low-kvgrpc-1-1/SCHEDULE.jsonl": "51d6c909197830d91decb9250e7fcc190ece744268d79c37ee0bc1ac113f4029"
+  },
+  "public_sha256": "48f70cef51b4c77f5549f5270cb802671d3353b8eec15ff8c07de00e6756acd8"
+}

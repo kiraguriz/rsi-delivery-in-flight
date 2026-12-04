@@ -1,0 +1,10 @@
+{
+  "task": "path-tracing",
+  "ref": "alexgshaw/path-tracing:20251031",
+  "id": "sha256:4b44725102cd627dfa895191a5a30d16dae3c5623bb43da6459f79135db6b482",
+  "digests": [
+    "alexgshaw/path-tracing@sha256:4b44725102cd627dfa895191a5a30d16dae3c5623bb43da6459f79135db6b482"
+  ],
+  "bytes": 399390468,
+  "seconds": 0.4897476672194898
+}

@@ -1,0 +1,10 @@
+{
+  "task": "make-mips-interpreter",
+  "ref": "alexgshaw/make-mips-interpreter:20251031",
+  "id": "sha256:082fc8821b317f30fdfbf8d08d528874ce331c03e8083aef0406d48cdd7132a2",
+  "digests": [
+    "alexgshaw/make-mips-interpreter@sha256:082fc8821b317f30fdfbf8d08d528874ce331c03e8083aef0406d48cdd7132a2"
+  ],
+  "bytes": 518975750,
+  "seconds": 0.513248834060505
+}

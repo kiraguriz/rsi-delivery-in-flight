@@ -1,0 +1,12 @@
+{
+  "task": "git-multibranch",
+  "removed": [
+    {
+      "ref": "alexgshaw/git-multibranch:20251031",
+      "id": "sha256:5bc449921c138295f6ddd8dca2977319fee2ce523811dbe56cec4ca663385fb5",
+      "task": "git-multibranch",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

@@ -400,6 +400,47 @@ scored 0 at `/workspace`. We report the corrected scores beside the original one
 task been corrected, it would have moved to none and been screened there; even if selected, one configuration would
 not have opened the formal round. Each snapshot was graded once in each directory.
 
+### Round 7: Muse Ember as Actor and Writer
+
+Round 7 asked the same question with Muse Ember in place of Luna as Actor and Writer, on configurations chosen by
+Round 6's rules adapted to the new Actor (3.7). The Checker stayed Haiku at high effort. All 39 tasks passed step 0.
+The screen tried 43 points in two passes and selected one, `regex-log` at low effort; two were needed, so the formal
+round did not open. The program's sentence: by the rules written down in advance, of 39 tasks Muse had not run as
+Actor, none failed the environment check, two passes screened 43 points, and only 1 configuration was selected, too
+few to open the formal round; the question of this round was not tested.
+
+The screen ran 62 groups (57 clean, 3 broken by infrastructure and replaced, 2 broken by the task itself) and 486
+positions, of which 466 have a first grade, in 29.5 hours of leg time. The Muse ledger (Actor and Writer) booked
+$15.05 and 500 M tokens, the Haiku ledger $15.88 and 191 M tokens; both include requests with unknown outcomes at
+their reservations (Appendix A.12). Table 12 sums up where the points went; each group is in Appendix F.4.
+
+**Table 12. Round 7: where the points went.** Groups broken by infrastructure were replaced once per task.
+
+| Outcome | Tasks | Groups |
+|---|---|---|
+| selected (`regex-log` at low: 7/8 in each group, 3 peers in each, 1 of them wrong) | 1 | 2 |
+| both groups passed all five gates; fewer than two wrong peers | 12 | 24 (66 peers, all right), plus 1 replaced |
+| a valid group at low effort failed a gate | 20 | 23, plus 1 replaced |
+| none right at low effort or at medium | 4 | 8, plus 1 replaced |
+| the task's own broken group | 2 | 2 |
+
+- **Where the points fell.** At low effort Muse solved most tasks outright. Of the 53 clean groups at low effort, 27
+  had all eight attempts right; taking each task's first clean group, 18 of 37 had all eight right and 24 at least
+  seven. A second group ran only after a first group passed, so these counts do not estimate the difficulty of the
+  pool. In the 29 groups that passed all five gates, 4 of 80 peers were wrong without the note.
+- **Not only difficulty.** Of the 11 clean groups with a wrong peer, 4 passed all five gates (both groups of
+  `regex-log`, and one group each of `nginx-request-logging` and `adaptive-rejection-sampler`, whose other groups
+  failed a gate). The other 7 failed another gate: the source was wrong in five groups on four tasks (on three of
+  them other attempts were right), grades disagreed, or the Checker cost too much. Among the 57 clean groups, gates 1
+  to 5 failed in 2, 17, 13, 6 and 7 groups.
+- **A flaw in the gates.** A Checker request whose outcome is unknown is booked at its reservation of $1.08, above
+  gate 5's limit of $0.55. Gate 1's allowance for one position without a grade therefore helped only when the
+  unknown request was the Actor's. The two reviews before the lock did not catch this. It changed no outcome: the
+  groups it touched had too few wrong peers or failed gate 1 anyway.
+- **What it leaves open.** Round 7 did not test the effect with Muse, and it says nothing against it. The change of
+  Actor and the choice by rule came together and cannot be separated. One selection from 43 points describes this
+  pool and these gates; it is not a rate.
+
 ---
 
 出处（核对用）：
@@ -415,6 +456,7 @@ not have opened the formal round. Each snapshot was graded once in each director
 - 5.3、表 9：[D 线总结](../rsi_dline_result_v1_20261126/SUMMARY.zh-CN.md)“结论”“每个点”；“26 对时只测得出约 1.4 次”同一总结第 100 行。
 - 5.4：D 线总结（54 个跑完的组、来源对错和没有笔记三类的做对率、16 组）；来源：首次评分 E 线 38/39、F 线 36/40，合 74/79；任一次评分算对 E 线 39/39（`b01-sp-a5` 第二次翻成对，E 线分析文件）、F 线 39/40（另 3 个第二次翻成对，第 14 组两次都错，F 线补充 1 第 5 节），合 78/79。这份出处原来写的 77/79 少算了 E 线那一个，Astra 核对时指出。sparql、tune-mjcf 见第 3 稿结果 6.2。
 - 5.5：第 3 稿结果 5.2、表 4、5.4。
+- 第 6 节 Round 7、表 12：[H 线总结](../rsi_hline_result_v1_20261204/SUMMARY.zh-CN.md)和[补充 1](../rsi_hline_result_v1_20261204/SUMMARY_ADDENDUM_1.zh-CN.md)（第 1 节的更正：分母按有分的位置、low 的 53 个干净组、每题第一个干净组 18/37 和 24/37、在途有人做错的 11 组；第 2 节：干净组的门槛数、token；第 3 节：门槛 1 和 5 的冲突）；程序那一句是 `analyze --no-formal` 输出的英译；表 12 的组数由 `SELECTION.json` 数出（12 道题 24 组、20 道题 23 组、4 道题 8 组，各另有 1 个顶替）。
 - 第 6 节、表 11：[G 线总结](../rsi_gline_result_v1_20261201/SUMMARY.zh-CN.md)和[补充 1](../rsi_gline_result_v1_20261201/SUMMARY_ADDENDUM_1.zh-CN.md)；逐组的格式照 [Astra 的轮末审查报告](../gline_endreview_check_v1_20261201/ASTRA_REPORT.md)的逐点表，次序照补充 1 更正后的锁定次序；ppc 对照见 [ppc_workdir_control_v1_20261201](../ppc_workdir_control_v1_20261201/README.zh-CN.md)。“21 个探查点”= C 线第一批 12 + 第二批 9。
 
 第 4 稿改了什么（对第 3 稿）：
@@ -426,3 +468,5 @@ not have opened the formal round. Each snapshot was graded once in each director
 
 核对后改的（12/02）：Neon、Astra 各做了一次只读核对，Claude 逐条对着原始文件核过再改；逐条的意见、核对结果和改在哪里见 [REVIEW_CHECK.zh-CN.md](REVIEW_CHECK.zh-CN.md)，两份原报告在 [review_20261202/](review_20261202/)。
 这一节改的主要是：区间和合计的口径；写手时刻从调度器登记起算；E 线 eig 不送的 12 人放弃、2 人对；补实际送达的分母、token、不到 60 秒的一层、写手再问、严格的干扰顺序、随机同伴的评分不一致、来源任一次评分算对 78/79；5.1 补到笔记为止的对照、排法归因收窄；5.2 补停止工具本身和到笔记为止的对照、交互的正负方向、第 1 块的笔记；5.3 补 D 线两类点和填法；5.4 sparql 改用中位数；第 6 节花费口径、表 11 门槛编号、ppc 的时间线。
+
+H 线写进来（12/04，用户：“好，写进去吧”）：第 6 节加 Round 7 一段和表 12，口径照 H 线补充 1 第 4 节；Round 6 的部分不改。

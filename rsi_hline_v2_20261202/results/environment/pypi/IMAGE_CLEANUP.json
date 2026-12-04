@@ -1,0 +1,12 @@
+{
+  "task": "pypi-server",
+  "removed": [
+    {
+      "ref": "alexgshaw/pypi-server:20251031",
+      "id": "sha256:d18bb30f47c7dcaa3acdbc31ac7413c98eadca2ea16540bbd380f2f063b95276",
+      "task": "pypi-server",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

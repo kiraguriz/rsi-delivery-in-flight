@@ -1,0 +1,12 @@
+{
+  "task": "make-mips-interpreter",
+  "removed": [
+    {
+      "ref": "alexgshaw/make-mips-interpreter:20251031",
+      "id": "sha256:082fc8821b317f30fdfbf8d08d528874ce331c03e8083aef0406d48cdd7132a2",
+      "task": "make-mips-interpreter",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

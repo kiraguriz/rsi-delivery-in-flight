@@ -1,0 +1,10 @@
+{
+  "task": "multi-source-data-merger",
+  "ref": "alexgshaw/multi-source-data-merger:20251031",
+  "id": "sha256:8b32782078ff7383a1b4e5d3cecca8ce287e30f50bb4c0e5db009a18064e666e",
+  "digests": [
+    "alexgshaw/multi-source-data-merger@sha256:8b32782078ff7383a1b4e5d3cecca8ce287e30f50bb4c0e5db009a18064e666e"
+  ],
+  "bytes": 220880128,
+  "seconds": 0.46337999985553324
+}

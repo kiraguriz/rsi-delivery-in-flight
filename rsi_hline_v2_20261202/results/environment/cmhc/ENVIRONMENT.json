@@ -1,0 +1,41 @@
+{
+  "task": "custom-memory-heap-crash",
+  "short": "cmhc",
+  "checks": {
+    "disk": {
+      "status": "pass",
+      "reason": "Docker 磁盘",
+      "free_bytes": 122847764480,
+      "seconds": 0.27665795921348035
+    },
+    "workdir": {
+      "status": "pass",
+      "reason": "/app"
+    },
+    "reverse": {
+      "status": "pass",
+      "reason": "两次均为零",
+      "attempts": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "seconds": 40.17106945812702
+    },
+    "clone": {
+      "status": "pass",
+      "reason": "克隆和清理完成",
+      "seconds": 5.154959124978632
+    },
+    "valgrind": {
+      "status": "pass",
+      "reason": "valgrind /bin/true",
+      "exit_code": 0,
+      "seconds": 1.1862400418613106
+    }
+  },
+  "status": "pass",
+  "lock_sha256": "67fbf64912840c1bad2863b178f52f21b9196e842e2cc4a660c169e16e1ce078",
+  "image_sha256": "f4af6dce73721b42ff83e30b941dfb7ba16762b6dcb30b7bb8a86f8cac6a0817"
+}

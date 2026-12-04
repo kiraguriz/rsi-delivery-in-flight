@@ -1,0 +1,10 @@
+{
+  "task": "pypi-server",
+  "ref": "alexgshaw/pypi-server:20251031",
+  "id": "sha256:d18bb30f47c7dcaa3acdbc31ac7413c98eadca2ea16540bbd380f2f063b95276",
+  "digests": [
+    "alexgshaw/pypi-server@sha256:d18bb30f47c7dcaa3acdbc31ac7413c98eadca2ea16540bbd380f2f063b95276"
+  ],
+  "bytes": 83726049,
+  "seconds": 0.49948716606013477
+}

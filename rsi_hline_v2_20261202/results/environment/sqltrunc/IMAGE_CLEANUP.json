@@ -1,0 +1,12 @@
+{
+  "task": "sqlite-db-truncate",
+  "removed": [
+    {
+      "ref": "alexgshaw/sqlite-db-truncate:20251031",
+      "id": "sha256:aabac93c93bd1f310e6a6fb893911d7735026ed18491c72133c9196a09092ca4",
+      "task": "sqlite-db-truncate",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

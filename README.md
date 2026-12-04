@@ -11,6 +11,7 @@ to receive the note with their next request were right 38 percentage points more
 against 58.2%), and their time from the note to the end of their attempt was 0.35 times as long. On whole groups of
 eight attempts, two rounds with tests fixed in advance detected no difference. Whether the effect holds on
 configurations chosen by a rule committed in advance could not be tested: a screen selected none of 14 new points.
+A second screen, with Muse Ember as Actor and Writer and the Checker unchanged, selected one of 43; two were needed.
 
 ## Where to start
 
@@ -19,7 +20,7 @@ configurations chosen by a rule committed in advance could not be tested: a scre
   and the provenance notes at the end of each file are in Chinese. Relative links such as `../rsi_fline_result_v1_20261128/`
   point to directories of this repository.
 - Each round has a design, a run package (code, locks, authorization files) and a result directory (summary, addenda,
-  `ANALYSIS.json`, locked public records). The paper calls the rounds 1 to 6; the directory names use the letters B to G.
+  `ANALYSIS.json`, locked public records). The paper calls the rounds 1 to 7; the directory names use the letters B to H.
 
 | Paper | Directories |
 |---|---|
@@ -29,6 +30,7 @@ configurations chosen by a rule committed in advance could not be tested: a scre
 | Round 4 | `rsi_eline_design_v1_20261127`, `rsi_eline_v1_20261127`, `rsi_eline_result_v1_20261127` |
 | Round 5 | `rsi_fline_design_v1_20261127`, `rsi_fline_v1_20261127`, `rsi_fline_result_v1_20261128` |
 | Round 6 | `rsi_gline_design_v1_20261129`, `rsi_gline_v1_20261129`, `rsi_gline_result_v1_20261201`, `ppc_workdir_control_v1_20261201` |
+| Round 7 | `rsi_hline_design_v1_20261202`, `rsi_hline_v2_20261202`, trial `rsi_hline_trial_result_v1_20261202`, result `rsi_hline_result_v1_20261204` |
 | System-level cells (the port of RSIAgent) | `rsi_original_v1_20261109`, `rsi_ours_v1_20261109`, `rsi_ladder_v2_20261110`, `rsi_ladder_v3_20261113`, results `rsi_ladder_low_sched_first9_20261111`, `rsi_ladder_xhigh_trial_result_v2_20261113`, `rsi_ladder_v3_low_sched_result_v1_20261115`, `rsi_ladder_v3_max_sparql_result_v1_20261118` |
 | Checker comparison | `checker_compare_design_v1_20261125`, `rsi_checker_compare_v1_20261125`, `checker_compare_result_v1_20261125` |
 
@@ -50,8 +52,8 @@ are here only to keep the imports complete. The code was written for one machine
 model access through local endpoints) and is not packaged to run elsewhere as it is. Paths in some files are those of
 that machine.
 
-Most records were written in Chinese. `public_release_v1_20261202/build.py` is the script that selected and scanned
-these files; `MANIFEST.json` lists them.
+Most records were written in Chinese. `public_release_v2_20261204/build.py` is the script that selected and scanned
+these files; `MANIFEST.json` in that directory lists them (`public_release_v1_20261202/` holds the first release's).
 
 ## License
 

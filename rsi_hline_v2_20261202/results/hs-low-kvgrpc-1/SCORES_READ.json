@@ -1,0 +1,13 @@
+{
+  "epoch": 1796261692.2859619,
+  "public_sha256": "93d7835ab0590284190702791e49b4024e88a929dc5127637b9dbf25eca42c5c",
+  "category": "infra",
+  "reasons": [
+    "Claude ruling (SCREEN_RULINGS.json)",
+    "exec: <urlopen error [Errno 111] Connection refused> {}",
+    "missing GROUP.json",
+    "missing public attempt locks or end times",
+    "missing or failed delivery audit"
+  ],
+  "ruling_sha256": "b1cec39cfed2c3ed8ea7e61c15a386447b3878370f42360995260544d721d4b1"
+}

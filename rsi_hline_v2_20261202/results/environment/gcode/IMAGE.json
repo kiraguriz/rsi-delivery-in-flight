@@ -1,0 +1,10 @@
+{
+  "task": "gcode-to-text",
+  "ref": "alexgshaw/gcode-to-text:20251031",
+  "id": "sha256:0979ef40c6a3e8c4e7ab5b6c2524c74625a84799e15cd45dd98dcf83b11efd4d",
+  "digests": [
+    "alexgshaw/gcode-to-text@sha256:0979ef40c6a3e8c4e7ab5b6c2524c74625a84799e15cd45dd98dcf83b11efd4d"
+  ],
+  "bytes": 45044606,
+  "seconds": 0.46152020897716284
+}

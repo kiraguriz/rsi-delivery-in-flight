@@ -1,0 +1,76 @@
+{
+  "cell": "hs-low-mteb-1",
+  "category": "task",
+  "reasons": [
+    "Claude ruling (SCREEN_RULINGS.json)",
+    "Pressure pause exceeded 120 seconds",
+    "missing GROUP.json",
+    "missing or failed delivery audit"
+  ],
+  "gates": [
+    false,
+    true,
+    false,
+    true,
+    false
+  ],
+  "passed": false,
+  "in_flight": 3,
+  "registered_in_flight": 3,
+  "wrong_in_flight": 2,
+  "source_first": 0,
+  "stable": true,
+  "haiku_usd": 0.12388645000000004,
+  "process_haiku_usd": 0.12545920000000002,
+  "seconds": null,
+  "first_correct": 1,
+  "started_positions": [
+    "b01-sh-a1",
+    "b01-sh-a2",
+    "b01-sh-a3",
+    "b01-sh-a4",
+    "b01-sh-a5",
+    "b01-sh-a6",
+    "b01-sh-a7",
+    "b01-sh-a8"
+  ],
+  "missing_first": [
+    "b01-sh-a5",
+    "b01-sh-a7",
+    "b01-sh-a8"
+  ],
+  "missing_second": [
+    "b01-sh-a5",
+    "b01-sh-a7",
+    "b01-sh-a8"
+  ],
+  "group_cost_usd": 0.20370713799999995,
+  "process_costs": {
+    "rsi-hline2-hs-low-mteb-1-1": {
+      "muse": {
+        "requests": 138,
+        "count_requests": 0,
+        "tokens": 2399155,
+        "tokens_upper": 2399155,
+        "booked_tokens": 2399155,
+        "usd": 0.07990098799999999,
+        "unknown": 0,
+        "resent": 0
+      },
+      "haiku": {
+        "requests": 240,
+        "count_requests": 120,
+        "tokens": 2541894,
+        "tokens_upper": 2541894,
+        "booked_tokens": 2541894,
+        "usd": 0.12545920000000002,
+        "unknown": 0,
+        "resent": 0
+      }
+    }
+  },
+  "status": "rejected",
+  "second_pass": "stop",
+  "reason": "题自身故障或环境不过",
+  "public_sha256": "f4962479378f64481d8a31ed0baf693cfa853dd76c6a83613e4703cd40e39226"
+}

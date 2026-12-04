@@ -1,0 +1,10 @@
+{
+  "task": "tune-mjcf",
+  "ref": "alexgshaw/tune-mjcf:20251031",
+  "id": "sha256:56c197739db2db79562384581fcc9d3d71e6c171bf052104b1a7ee0282e7c3cf",
+  "digests": [
+    "alexgshaw/tune-mjcf@sha256:56c197739db2db79562384581fcc9d3d71e6c171bf052104b1a7ee0282e7c3cf"
+  ],
+  "bytes": 80263536,
+  "seconds": 0.48333679093047976
+}

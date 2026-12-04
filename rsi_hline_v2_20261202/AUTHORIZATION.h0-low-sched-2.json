@@ -1,0 +1,12 @@
+{
+  "approved_by_user": true,
+  "run_family": "rsi-ladder",
+  "cell_id": "h0-low-sched-2",
+  "user_approval_text": "用户 12/02：“1和2都可以试试。换模型可以换那个Muse 我之前说可以跟Haiku互相换的那个模型”。Claude 的理解是 Muse Ember 换掉 Luna 当执行者和写手、检查员仍用 Haiku，已在回复里告诉用户。这个改动后的开发组（scheduler × Muse low，一个组，验证本地估上界；上限 3 小时、Muse $3、Haiku $5）按用户 11/10、11/23 的交托由 Claude 定预算发起，用户没有逐项批准。",
+  "cell_limits": {
+    "budget_usd": 8.0,
+    "max_requests": 6250,
+    "max_tokens": 100000000,
+    "work_seconds": 9000
+  }
+}

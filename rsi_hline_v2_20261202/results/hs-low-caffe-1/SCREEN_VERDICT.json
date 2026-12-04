@@ -1,0 +1,58 @@
+{
+  "cell": "hs-low-caffe-1",
+  "category": "infra",
+  "reasons": [
+    "Claude ruling (SCREEN_RULINGS.json)",
+    "Docker operation failed: image: Error response from daemon: No such image: sha256:9e48389b917fd4650dda1f64406bd7198bbf20dc1c6b0e5c4d81a3c16369f88c\n",
+    "group did not start"
+  ],
+  "gates": [
+    false,
+    false,
+    false,
+    true,
+    false
+  ],
+  "passed": false,
+  "in_flight": 0,
+  "registered_in_flight": 0,
+  "wrong_in_flight": 0,
+  "source_first": null,
+  "stable": true,
+  "haiku_usd": null,
+  "process_haiku_usd": 0.0,
+  "seconds": null,
+  "first_correct": 0,
+  "started_positions": [],
+  "missing_first": [],
+  "missing_second": [],
+  "group_cost_usd": 0,
+  "process_costs": {
+    "rsi-hline2-hs-low-caffe-1-1": {
+      "muse": {
+        "requests": 0,
+        "count_requests": 0,
+        "tokens": 0,
+        "tokens_upper": 0,
+        "booked_tokens": 0,
+        "usd": 0.0,
+        "unknown": 0,
+        "resent": 0
+      },
+      "haiku": {
+        "requests": 0,
+        "count_requests": 0,
+        "tokens": 0,
+        "tokens_upper": 0,
+        "booked_tokens": 0,
+        "usd": 0.0,
+        "unknown": 0,
+        "resent": 0
+      }
+    }
+  },
+  "status": "pending",
+  "second_pass": "stop",
+  "reason": "待第一个有效组",
+  "public_sha256": "c22a36a6ceffe4cd0197fbb0ebbad2c13302573859aedab7296679d75cf7bf6c"
+}

@@ -13,7 +13,8 @@ probed).
 Three roles take part in practice:
 
 - **Actor.** GPT-6 Luna at one reasoning effort per cell (none to max in the cells we report). It works in the
-  container through a shell tool.
+  container through a shell tool. In Round 7's screen Muse Ember (`muse-ember-1.0`) took Luna's place as Actor and as
+  Writer (3.7).
 - **Checker.** Claude Haiku 5.5 at high effort. When the Actor declares the task done, the Checker starts with a
   fresh context. It sees only the task instruction and the live container, and the container is read-only to it. It
   works out the requirements on its own, probes the container, and either accepts or rejects. A rejection's findings
@@ -325,6 +326,27 @@ no part in choosing it.
   with two points, 20 with three), with eligible points, missing grades and broken groups handled per configuration by
   rules fixed in advance.
 
+**Round 7: the screen with another Actor.** Round 7 asks Round 6's question with Muse Ember in place of Luna as Actor
+and Writer; the Checker stays Haiku at high effort. It changes the Actor and the way configurations are chosen
+together, and cannot separate the two.
+
+- *Pool*: Round 6's rules without "not run by Luna": not on the exclusion list; the task's own resources at most 1 CPU
+  and 2 GB with a time limit of at most 1,800 s; not marked as lacking a verified solution. We then removed the three
+  tasks of the formal configurations of Rounds 4 and 5, where the effect had been measured, and `prove-plus-comm`,
+  whose environment defect Round 6 had found. Thirty-nine tasks remained; Muse had run none of them as Actor in this
+  study. Their order came from shuffling the sorted names with a fixed seed.
+- *Before the lock*: two trial groups and one development group on two development tasks, used as development data
+  only. They set the starting effort and the changes below.
+- *Step 0*: an environment check of each task without model requests, as in Round 6.
+- *Screen*: as in Round 6, with three differences. Effort starts at low, the lowest Muse accepted through the
+  interface we used (`minimal` was refused), and a task moves once, to medium, only if no attempt of its valid groups
+  was right. Gate 1 allows one position without a grade if its request ended unknown. Gate 5's limit on Checker cost
+  is $0.55.
+- *Faults*: a group broken by infrastructure is replaced once per task. A stop with evidence on the task's side and
+  on the infrastructure's is not replaced. A stop with no evidence on the task's side and an error not seen before is
+  handed to us, and our ruling is committed with a hash of the scene before the group's verdict is written.
+- *Formal round*: as in Round 6, with the readings of Appendix C.8.
+
 ## 3.8 System-level reference: a locally ported RSIAgent
 
 Two cells compare our groups with RSIAgent as ported to Terminal-Bench on this machine from its released code
@@ -346,7 +368,8 @@ its gap to asynchrony.
 
 ## 3.9 Accounting
 
-Every request, token and second is booked on one of two ledgers (Luna, Haiku).
+Every request, token and second is booked on one of two ledgers (Luna, Haiku). In Round 7 Muse took Luna's place, on
+a ledger of its own.
 
 - A request whose result is unknown is recorded as unknown, never as a success or a failure, and its cost is booked at
   its reservation. A group with an unknown request enters no whole-group comparison; we report whether the best and
@@ -354,21 +377,23 @@ Every request, token and second is booked on one of two ledgers (Luna, Haiku).
 - Resending is allowed only in fixed cases:
   - a Luna request that ended without a result: up to three times, once after a cut at its deadline;
   - a Luna reply cut short by the provider: up to twice;
-  - a Haiku request answered with 500, 502, 503 or 529: up to three times.
+  - a Haiku request answered with 500, 502, 503 or 529: up to three times;
+  - a Muse request answered with 500, 502, 503 or 529, in Round 7: up to three times.
 - A resent request's failed attempt stays booked as failed, and its time counts in the practice.
 - In token comparisons, a failed request counts at its input bound. The comparison is also computed with the
   provider's output cap added, and a token test passes only if it passes both ways.
 - Every resend is counted and reported per cell, by kind.
 - A repair made during a cell is listed with what it changes and the block or group from which it applies
   (Appendix A). A cell's scores are read only after the cell has ended and its public record is locked; a probe
-  batch's after its records are locked; in Round 6's screen, each group's after its own record is locked.
+  batch's after its records are locked; in the screens of Rounds 6 and 7, each group's after its own record is locked.
 - Savings that come only from scheduling are not counted as gains of sharing.
 
 ## 3.10 The order of the rounds, and what was known when
 
 Each round was designed after the scores of the round before it had been read. Inside a round, the rules, the
 readings and the minimum numbers were committed before its first request; public records were locked and committed
-before the scores they cover were read (per cell, per probe batch, and per group in Round 6's screen), and each score
+before the scores they cover were read (per cell, per probe batch, and per group in the screens of Rounds 6 and 7),
+and each score
 was read once. The exceptions are these.
 
 - Round 2's first probe batch admitted no task, and its rule then said not to open the formal round. We ran the task
@@ -383,6 +408,11 @@ was read once. The exceptions are these.
   skip its second pass; a judgment of the program that read an unknown position as a failed audit was corrected to
   match the design; and one stop with no single cause was settled by a ruling committed before that group's verdict
   (Appendix A.11).
+- In Round 7, three faults in our own code (a Docker wrapper that read a program's output as a daemon fault, a decoder
+  that stopped the whole group on a malformed tool argument, an image cleanup that deleted a pinned image) were
+  repaired during the screen with the smallest change we could find. Each broken group was ruled an infrastructure
+  fault before its verdict and replaced once. One stop with causes on both sides was ruled the task's own and not
+  replaced. No rule of selection changed (Appendix A.12).
 
 Across rounds this is a sequence of decisions, and the choices it contains are part of the result.
 
@@ -395,6 +425,7 @@ Across rounds this is a sequence of decisions, and the choices it contains are p
 | 4 | Nov 27 | Round 3 | earlier results on both arms: points where peers without the note often failed |
 | 5 | Nov 27–28 | Round 4 | two of Round 4's three points, after seeing how each fared |
 | 6 | Nov 29–Dec 1 | Round 5 | four rules and a seed, written down before any new score |
+| 7 | Dec 2–4 | Round 6 | Round 6's rules for a new Actor: 39 tasks and a seed, written down before any new score |
 
 Two things follow. First, every round ran new groups; no group of an earlier round was reused. Given a named
 configuration, the randomization test of Rounds 4 and 5 keeps its error rate against the null hypothesis that the
@@ -402,7 +433,8 @@ split affects no peer there. Second, choosing configurations from earlier result
 sequence as a whole, tends to overstate the size of an effect on the configurations chosen, and favours the task the
 procedure was developed on. Rounds 4 and 5 are therefore tests of a mechanism on named configurations, not estimates
 of how often or how strongly the effect occurs elsewhere. Round 6 was built to break this chain: a pool fixed by
-written rules, an order fixed by a seed, gates judged by the program, and new groups for the formal round.
+written rules, an order fixed by a seed, gates judged by the program, and new groups for the formal round. Round 7
+repeated it with another Actor.
 
 ---
 
@@ -424,3 +456,5 @@ written rules, an order fixed by a seed, gates judged by the program, and new gr
 
 核对后改的（12/02）：Neon、Astra 各做了一次只读核对，Claude 逐条对着原始文件核过再改；逐条的意见、核对结果和改在哪里见 [REVIEW_CHECK.zh-CN.md](REVIEW_CHECK.zh-CN.md)，两份原报告在 [review_20261202/](review_20261202/)。
 这一节改的主要是：3.2 加“cut”和“没有来源”；3.3 写明同一套规则不保证同一秒写好笔记（B 线 14 对、C 线各 9 对的数）；3.5 写明 Round 4 锁定的两个统计量、两轮缺分的处理、“总共超过 6 个”；3.7 写清 C 线第一格的偏离和第二批改检查的时间、G 线门槛 2 和正式轮；3.9、3.10 按实际批次写锁和读分，逐条列例外。
+
+H 线写进来（12/04，用户：“好，写进去吧”）：3.1 写明 Round 7 的执行者和写手是 Muse；3.7 加 Round 7（出处：[H 线设计第 4 稿](../rsi_hline_design_v1_20261202/DESIGN.zh-CN.md)“候选池”“第 0 步”“和 F、G 线的区别”“故障”，[试跑总结](../rsi_hline_trial_result_v1_20261202/SUMMARY.zh-CN.md)；`minimal` 被拒见 [Muse 平台说明](../muse_platform_v1_20261118/README.zh-CN.md)第 54 行）；3.9 加 Muse 的账本和重发例外（用户 11/24 的例外三）；3.10 加 Round 7 的例外和表里一行（出处：H 线补充 1 第 3 节、FIX_SCREEN_1–3、SCREEN_RULINGS.json）。

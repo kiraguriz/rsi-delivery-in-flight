@@ -1,0 +1,12 @@
+{
+  "task": "pytorch-model-recovery",
+  "removed": [
+    {
+      "ref": "alexgshaw/pytorch-model-recovery:20251031",
+      "id": "sha256:83efba8d1a163dfe62694789e271ed55010509b6deabbf2d7d6472b40ca8d69a",
+      "task": "pytorch-model-recovery",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

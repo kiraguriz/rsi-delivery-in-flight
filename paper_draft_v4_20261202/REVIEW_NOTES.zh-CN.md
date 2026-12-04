@@ -4,17 +4,18 @@
 
 ## 要您定的
 
-1. **代码和记录公不公开。** 论文里还没有“代码和数据在哪”这一句，仓库是私有的。
-   - 我的建议照旧：投稿时附一个整理过的公开包（运行包、锁定文件、公开记录、分析文件；不含题目的隐藏测试，不含任何 key）。公开和推送都要您亲口说。
-2. **题目、投到哪、署名。**
-   - 工作用的题目：“Handing the Recipe to Peers Still at Work: What Delivery in Flight Is and Is Not Worth in Parallel Agent Practice”。
-   - 另一个候选：“Who Gains When a Peer Succeeds? Delivery in Flight in Parallel Practice of Self-Improving Agents”。
+1. **代码和记录公不公开：已定（12/02）。** 您说“公开，推送到github”，选了“另建公开仓库放整理包”，又选了“都保留”“MIT + CC BY 4.0”“现在建仓库并推送”。公开仓库是 https://github.com/kiraguriz/rsi-delivery-in-flight （[清单和自查](../public_release_v1_20261202/CHECKLIST.zh-CN.md)）；引言末尾加了“代码和记录在哪”一句。论文定稿后要再出一版公开包（现在公开的是这一版第 4 稿，不含这一句）。
+2. **题目：已定（12/02）；投到哪、署名：还没定。**
+   - 您说“题目你想一个，署名我看看情况”。Claude 定的题目：“Should a Note Reach Attempts Still in Flight? Randomized Evidence from Parallel Practice of Self-Improving Agents”。
+   - 为什么这样取：前半句就是论文问的问题，不替读者下结论，因为答案只在两个选定配置的在途同伴上成立，整组没测出、新配置没检验；后半句说明证据是随机分配来的，场景是自我改进 agent 的并行练习。“in flight”是正文里那一组的名字。
+   - 不再用的：工作题目“Handing the Recipe to Peers Still at Work: What Delivery in Flight Is and Is Not Worth in Parallel Agent Practice”（比喻多、偏长）；候选“Who Gains When a Peer Succeeds? Delivery in Flight in Parallel Practice of Self-Improving Agents”（问的是谁得益，和随机分配的比较对不上）。
+   - 公开仓库名 `rsi-delivery-in-flight` 不改；下一版公开包的说明里换成这个题目。
    - 附录 A 里有十来处写着某项改动是“user”定的（第 4 稿又多了一处：删外置盘上的旧快照），换成什么说法取决于署名。
 
 ## 我定了的取舍（您不同意可以改）
 
 3. **主表放在引言里（表 1）**，每一项事先定的判断一行，和移植版比的两格也在里面（照您选项里的“放在主表”）。方法里的两张表顺延成表 2、表 3。
-4. **各轮在正文里叫 Round 1–6**，按先后排；仓库里的 B–G 线只在出处里出现。方法 3.10 专门列了各轮的先后和选点时已经知道什么。
+4. **各轮在正文里叫 Round 1–7**，按先后排；仓库里的 B–H 线只在出处里出现（H 线是 12/04 加的 Round 7）。方法 3.10 专门列了各轮的先后和选点时已经知道什么。
 5. **排法（0.78 倍）不进摘要**，留在引言的发现列表和 5.1。它是计划里点名的比较，但不是这一稿的主句。
 6. **Round 4（带停止工具）和 Round 5 并列放在主结果里**，不放附录：它是事先定的检验，做对过了、时间没过，而且约四分之一的同伴是刚补位的，这些都照写。
 7. **第 3 稿第 6 节（“送达什么时候有用”的事后描述）删了大半**，留下的进了 5.2、5.4。那些描述现在有 Round 4、5 的随机比较替代；留着反而让读者把事后的归纳和检验混在一起。

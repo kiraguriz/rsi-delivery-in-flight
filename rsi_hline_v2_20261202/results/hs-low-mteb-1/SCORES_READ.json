@@ -1,0 +1,12 @@
+{
+  "epoch": 1796275208.058749,
+  "public_sha256": "f4962479378f64481d8a31ed0baf693cfa853dd76c6a83613e4703cd40e39226",
+  "category": "task",
+  "reasons": [
+    "Claude ruling (SCREEN_RULINGS.json)",
+    "Pressure pause exceeded 120 seconds",
+    "missing GROUP.json",
+    "missing or failed delivery audit"
+  ],
+  "ruling_sha256": "c7fd434ab6f01e4b461aa19560d68696c6cae7135284838cb70d572c476355ad"
+}

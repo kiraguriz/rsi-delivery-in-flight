@@ -1,0 +1,10 @@
+{
+  "task": "polyglot-c-py",
+  "ref": "alexgshaw/polyglot-c-py:20251031",
+  "id": "sha256:0f1c3b7816d70cf5551573fd6aeef76893f2ae3000be2419997b6871b5d987ed",
+  "digests": [
+    "alexgshaw/polyglot-c-py@sha256:0f1c3b7816d70cf5551573fd6aeef76893f2ae3000be2419997b6871b5d987ed"
+  ],
+  "bytes": 148543403,
+  "seconds": 0.47457554214634
+}

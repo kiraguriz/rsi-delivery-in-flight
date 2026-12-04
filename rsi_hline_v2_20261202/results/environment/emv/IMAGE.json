@@ -1,0 +1,10 @@
+{
+  "task": "extract-moves-from-video",
+  "ref": "alexgshaw/extract-moves-from-video:20251031",
+  "id": "sha256:14a9dcca7d08ce53c5a0ed9fbd663a996ef28f207c199ed69d9ccf6064f8b184",
+  "digests": [
+    "alexgshaw/extract-moves-from-video@sha256:14a9dcca7d08ce53c5a0ed9fbd663a996ef28f207c199ed69d9ccf6064f8b184"
+  ],
+  "bytes": 29725529,
+  "seconds": 0.46803254121914506
+}

@@ -1,0 +1,12 @@
+{
+  "task": "raman-fitting",
+  "removed": [
+    {
+      "ref": "alexgshaw/raman-fitting:20251031",
+      "id": "sha256:401fa95d5d491f44a473eda9d2c52930f9565cc889c796eabcb6e20fec26852e",
+      "task": "raman-fitting",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

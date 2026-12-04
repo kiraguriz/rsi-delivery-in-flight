@@ -1,0 +1,10 @@
+{
+  "task": "raman-fitting",
+  "ref": "alexgshaw/raman-fitting:20251031",
+  "id": "sha256:401fa95d5d491f44a473eda9d2c52930f9565cc889c796eabcb6e20fec26852e",
+  "digests": [
+    "alexgshaw/raman-fitting@sha256:401fa95d5d491f44a473eda9d2c52930f9565cc889c796eabcb6e20fec26852e"
+  ],
+  "bytes": 44212938,
+  "seconds": 0.49939083284698427
+}

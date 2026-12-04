@@ -1,0 +1,423 @@
+{
+  "rules": [
+    "共用排除清单",
+    "超过资源或时限",
+    "no-verified-solution 标签",
+    "E、F 线正式配置",
+    "已知工作目录缺陷"
+  ],
+  "counts": [
+    72,
+    69,
+    44,
+    43,
+    40,
+    39
+  ],
+  "removed": [
+    {
+      "task": "bn-fit-modify",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "build-pov-ray",
+      "seconds": 12000.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "chess-best-move",
+      "seconds": 900.0,
+      "reason": "E、F 线正式配置"
+    },
+    {
+      "task": "circuit-fibsqrt",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "distribution-search",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "dna-assembly",
+      "seconds": 1800.0,
+      "reason": "共用排除清单"
+    },
+    {
+      "task": "dna-insert",
+      "seconds": 1800.0,
+      "reason": "共用排除清单"
+    },
+    {
+      "task": "financial-document-processor",
+      "seconds": 1200.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "fix-ocaml-gc",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "gpt2-codegolf",
+      "seconds": 900.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "install-windows-3.11",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "largest-eigenval",
+      "seconds": 900.0,
+      "reason": "E、F 线正式配置"
+    },
+    {
+      "task": "llm-inference-batching-scheduler",
+      "seconds": 1800.0,
+      "reason": "E、F 线正式配置"
+    },
+    {
+      "task": "mcmc-sampling-stan",
+      "seconds": 1800.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "merge-diff-arc-agi-task",
+      "seconds": 900.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "mteb-leaderboard",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "overfull-hbox",
+      "seconds": 750.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "polyglot-rust-c",
+      "seconds": 900.0,
+      "reason": "no-verified-solution 标签"
+    },
+    {
+      "task": "portfolio-optimization",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "protein-assembly",
+      "seconds": 1800.0,
+      "reason": "共用排除清单"
+    },
+    {
+      "task": "prove-plus-comm",
+      "seconds": 900.0,
+      "reason": "已知工作目录缺陷"
+    },
+    {
+      "task": "qemu-alpine-ssh",
+      "seconds": 900.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "qemu-startup",
+      "seconds": 900.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "regex-chess",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "reshard-c4-data",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "rstan-to-pystan",
+      "seconds": 1800.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "sam-cell-seg",
+      "seconds": 7200.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "schemelike-metacircular-eval",
+      "seconds": 2400.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "torch-pipeline-parallelism",
+      "seconds": 900.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "torch-tensor-parallelism",
+      "seconds": 900.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "train-fasttext",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "video-processing",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    },
+    {
+      "task": "winning-avg-corewars",
+      "seconds": 3600.0,
+      "reason": "超过资源或时限"
+    }
+  ],
+  "seed": 20261202,
+  "order": [
+    "query-optimize",
+    "nginx-request-logging",
+    "headless-terminal",
+    "make-mips-interpreter",
+    "kv-store-grpc",
+    "cobol-modernization",
+    "gcode-to-text",
+    "log-summary-date-ranges",
+    "polyglot-c-py",
+    "code-from-image",
+    "mteb-retrieve",
+    "sqlite-db-truncate",
+    "tune-mjcf",
+    "configure-git-webserver",
+    "caffe-cifar-10",
+    "git-multibranch",
+    "pytorch-model-cli",
+    "fix-git",
+    "pytorch-model-recovery",
+    "path-tracing",
+    "modernize-scientific-stack",
+    "pypi-server",
+    "build-pmars",
+    "multi-source-data-merger",
+    "cancel-async-tasks",
+    "make-doom-for-mips",
+    "write-compressor",
+    "build-cython-ext",
+    "large-scale-text-editing",
+    "sparql-university",
+    "custom-memory-heap-crash",
+    "sqlite-with-gcov",
+    "regex-log",
+    "hf-model-inference",
+    "raman-fitting",
+    "constraints-scheduling",
+    "adaptive-rejection-sampler",
+    "mailman",
+    "extract-moves-from-video"
+  ],
+  "candidates": [
+    {
+      "task": "query-optimize",
+      "short": "qopt",
+      "seconds": 900.0
+    },
+    {
+      "task": "nginx-request-logging",
+      "short": "nginx",
+      "seconds": 900.0
+    },
+    {
+      "task": "headless-terminal",
+      "short": "hterm",
+      "seconds": 900.0
+    },
+    {
+      "task": "make-mips-interpreter",
+      "short": "mipsint",
+      "seconds": 1800.0
+    },
+    {
+      "task": "kv-store-grpc",
+      "short": "kvgrpc",
+      "seconds": 900.0
+    },
+    {
+      "task": "cobol-modernization",
+      "short": "cobol",
+      "seconds": 900.0
+    },
+    {
+      "task": "gcode-to-text",
+      "short": "gcode",
+      "seconds": 900.0
+    },
+    {
+      "task": "log-summary-date-ranges",
+      "short": "logdate",
+      "seconds": 900.0
+    },
+    {
+      "task": "polyglot-c-py",
+      "short": "poly",
+      "seconds": 900.0
+    },
+    {
+      "task": "code-from-image",
+      "short": "cfi",
+      "seconds": 1200.0
+    },
+    {
+      "task": "mteb-retrieve",
+      "short": "mteb",
+      "seconds": 1800.0
+    },
+    {
+      "task": "sqlite-db-truncate",
+      "short": "sqltrunc",
+      "seconds": 900.0
+    },
+    {
+      "task": "tune-mjcf",
+      "short": "mjcf",
+      "seconds": 900.0
+    },
+    {
+      "task": "configure-git-webserver",
+      "short": "gitweb",
+      "seconds": 900.0
+    },
+    {
+      "task": "caffe-cifar-10",
+      "short": "caffe",
+      "seconds": 1200.0
+    },
+    {
+      "task": "git-multibranch",
+      "short": "gitmulti",
+      "seconds": 900.0
+    },
+    {
+      "task": "pytorch-model-cli",
+      "short": "ptcli",
+      "seconds": 900.0
+    },
+    {
+      "task": "fix-git",
+      "short": "fixgit",
+      "seconds": 900.0
+    },
+    {
+      "task": "pytorch-model-recovery",
+      "short": "ptrec",
+      "seconds": 900.0
+    },
+    {
+      "task": "path-tracing",
+      "short": "path",
+      "seconds": 1800.0
+    },
+    {
+      "task": "modernize-scientific-stack",
+      "short": "modsci",
+      "seconds": 600.0
+    },
+    {
+      "task": "pypi-server",
+      "short": "pypi",
+      "seconds": 900.0
+    },
+    {
+      "task": "build-pmars",
+      "short": "pmars",
+      "seconds": 900.0
+    },
+    {
+      "task": "multi-source-data-merger",
+      "short": "merger",
+      "seconds": 900.0
+    },
+    {
+      "task": "cancel-async-tasks",
+      "short": "cancel",
+      "seconds": 900.0
+    },
+    {
+      "task": "make-doom-for-mips",
+      "short": "doom",
+      "seconds": 900.0
+    },
+    {
+      "task": "write-compressor",
+      "short": "wcomp",
+      "seconds": 900.0
+    },
+    {
+      "task": "build-cython-ext",
+      "short": "cython",
+      "seconds": 900.0
+    },
+    {
+      "task": "large-scale-text-editing",
+      "short": "lste",
+      "seconds": 1200.0
+    },
+    {
+      "task": "sparql-university",
+      "short": "sparql",
+      "seconds": 900.0
+    },
+    {
+      "task": "custom-memory-heap-crash",
+      "short": "cmhc",
+      "seconds": 1800.0
+    },
+    {
+      "task": "sqlite-with-gcov",
+      "short": "gcov",
+      "seconds": 900.0
+    },
+    {
+      "task": "regex-log",
+      "short": "relog",
+      "seconds": 900.0
+    },
+    {
+      "task": "hf-model-inference",
+      "short": "hfmi",
+      "seconds": 900.0
+    },
+    {
+      "task": "raman-fitting",
+      "short": "raman",
+      "seconds": 900.0
+    },
+    {
+      "task": "constraints-scheduling",
+      "short": "constr",
+      "seconds": 1200.0
+    },
+    {
+      "task": "adaptive-rejection-sampler",
+      "short": "ars",
+      "seconds": 900.0
+    },
+    {
+      "task": "mailman",
+      "short": "mail",
+      "seconds": 1800.0
+    },
+    {
+      "task": "extract-moves-from-video",
+      "short": "emv",
+      "seconds": 1800.0
+    }
+  ]
+}

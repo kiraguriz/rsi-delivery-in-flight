@@ -1,0 +1,10 @@
+{
+  "task": "caffe-cifar-10",
+  "ref": "alexgshaw/caffe-cifar-10:20251031",
+  "id": "sha256:5b54d6e8f1b392cdeb819e28215853f500b72b8e08b91270c7a3693bf44d1fe2",
+  "digests": [
+    "alexgshaw/caffe-cifar-10@sha256:5b54d6e8f1b392cdeb819e28215853f500b72b8e08b91270c7a3693bf44d1fe2"
+  ],
+  "bytes": 209538723,
+  "seconds": 0.4483322079759091
+}

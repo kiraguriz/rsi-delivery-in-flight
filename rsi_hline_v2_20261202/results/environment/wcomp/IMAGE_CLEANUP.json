@@ -1,0 +1,12 @@
+{
+  "task": "write-compressor",
+  "removed": [
+    {
+      "ref": "alexgshaw/write-compressor:20251031",
+      "id": "sha256:3618e1f8a997b437c09cd3dbaac736705809c05f6f12f584b65722175970ebe1",
+      "task": "write-compressor",
+      "already_absent": false
+    }
+  ],
+  "retained_shared_ref": false
+}

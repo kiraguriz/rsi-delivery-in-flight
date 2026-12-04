@@ -1,0 +1,35 @@
+{
+  "task": "adaptive-rejection-sampler",
+  "short": "ars",
+  "checks": {
+    "disk": {
+      "status": "pass",
+      "reason": "Docker 磁盘",
+      "free_bytes": 128831705088,
+      "seconds": 0.15546520799398422
+    },
+    "workdir": {
+      "status": "pass",
+      "reason": "/app"
+    },
+    "reverse": {
+      "status": "pass",
+      "reason": "两次均为零",
+      "attempts": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "seconds": 35.998140749987215
+    },
+    "clone": {
+      "status": "pass",
+      "reason": "克隆和清理完成",
+      "seconds": 0.9335600410122424
+    }
+  },
+  "status": "pass",
+  "lock_sha256": "67fbf64912840c1bad2863b178f52f21b9196e842e2cc4a660c169e16e1ce078",
+  "image_sha256": "0bd67d21fea002ee3ca68b4b056688507cb74f8e7e803c2a50dde4134d7d41ff"
+}
